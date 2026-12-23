@@ -1,0 +1,186 @@
+;; ============================================================================
+;; Minsky v0.4 — Standalone Weight-Space Program (`BioYearPureAttn`)
+;; 100% Self-Contained: Vocabulary, Unembedding, Geometric Charts, & 6-Layer Circuit
+;; Compiles from scratch via `minskyc build` to `Qwen3ForCausalLM` (.safetensors)
+;; ============================================================================
+
+(defmodule BioYearPureAttn
+  (:target qwen3-dense
+    :vocab-size 64
+    :d-model 256
+    :num-layers 6
+    :num-heads 8
+    :num-kv-heads 2
+    :head-dim 64
+    :intermediate-size 1536))
+
+;; 1. Geometric Chart Declarations (Simplex, Metric Polytope PSD-checked, Spherical JL Enum)
+(defsimplex LifeEvent (Born Died))
+(defsimplex Digit10   (D0 D1 D2 D3 D4 D5 D6 D7 D8 D9))
+(defsimplex Year100   (range-poles "Y" 0 99 :pad 2))
+
+(defpolytope RoleTag (:dim 7)
+  (OtherTok PrepMarker MainSubject DistractorEntity
+   EventVerb YearKeyword CenturyDigitTok TensCursorTok)
+  (:cluster 0.45 (MainSubject DistractorEntity))
+  (:cluster 0.70 (CenturyDigitTok TensCursorTok)))
+
+(defenum SubwordLex (:max-entries 32 :min-margin 0.35)
+  (SubOther
+   SubAlan SubTuring SubAlbert SubEinstein SubMarie SubCur SubIe
+   SubJohn SubRobert SubF SubKennedy SubRichard SubFeynman
+   SubMargaret SubThatcher SubCarl SubSagan
+   SubLondon SubWarsaw SubBoston))
+
+(defenum PersonId (:max-entries 32 :min-margin 0.40)
+  (AlanTuring AlbertEinstein MarieCurie JohnFKennedy
+   RobertFKennedy RichardFeynman MargaretThatcher CarlSagan))
+
+(defenum BoundBioKey (:max-entries 64 :min-margin 0.35)
+  (BK_Turing_Died   BK_Turing_Born   BK_Einstein_Died BK_Einstein_Born
+   BK_Curie_Died    BK_Curie_Born    BK_JFK_Died      BK_JFK_Born
+   BK_RFK_Died      BK_RFK_Born      BK_Feynman_Died  BK_Feynman_Born
+   BK_Thatcher_Died BK_Thatcher_Born BK_Sagan_Died    BK_Sagan_Born))
+
+;; 2. Orthogonal Residual Frame Schema (with Dependent Fiber Refinement on `outDigit`)
+(defschema
+  (req subword        SubwordLex  :gain 1.0)
+  (opt prevSub1       SubwordLex  :gain 1.0)
+  (opt prevSub2       SubwordLex  :gain 1.0)
+  (req role           RoleTag     :gain 1.2)
+  (opt hasPrepLeft    LifeEvent   :gain 0.9)
+  (opt afterCentury   LifeEvent   :gain 0.9)
+  (opt selfEntity     PersonId    :gain 1.2)
+  (opt selfDigit      Digit10     :gain 1.0)
+  (opt eventPolarity  LifeEvent   :gain 1.0)
+  (opt fetchedSubject PersonId    :gain 1.4)
+  (opt fetchedEvent   LifeEvent   :gain 1.0)
+  (opt queryKey       BoundBioKey :gain 1.4)
+  (opt yearWork       Year100     :gain 1.8)
+  (opt outDigit       Digit10     :gain 2.0 :when (pole= role TensCursorTok)))
+
+;; 3. Declarative Vocabulary & Output Unembedding (Zero Vocab Hardcoding in Compiler!)
+(defvocab
+  (:bos "<bos>" :default ((subword SubOther) (role OtherTok)))
+  (("," "." "in" "the" "was" "Active" "active") ((role OtherTok)))
+  (("Unlike" "unlike" "Beside" "with")          ((role PrepMarker)))
+  ("born"                                       ((role EventVerb) (eventPolarity Born)))
+  ("died"                                       ((role EventVerb) (eventPolarity Died)))
+  ("year"                                       ((role YearKeyword)))
+  (("18" "19" "20")                             ((role CenturyDigitTok)))
+  ("0" ((selfDigit D0))) ("1" ((selfDigit D1))) ("2" ((selfDigit D2)))
+  ("3" ((selfDigit D3))) ("4" ((selfDigit D4))) ("5" ((selfDigit D5)))
+  ("6" ((selfDigit D6))) ("7" ((selfDigit D7))) ("8" ((selfDigit D8)))
+  ("9" ((selfDigit D9)))
+  ("Alan"     ((subword SubAlan)))     ("Turing"   ((subword SubTuring)))
+  ("Albert"   ((subword SubAlbert)))   ("Einstein" ((subword SubEinstein)))
+  ("Marie"    ((subword SubMarie)))    ("Cur"      ((subword SubCur)))
+  ("ie"       ((subword SubIe)))       ("John"     ((subword SubJohn)))
+  ("Robert"   ((subword SubRobert)))   ("F"        ((subword SubF)))
+  ("Kennedy"  ((subword SubKennedy)))  ("Richard"  ((subword SubRichard)))
+  ("Feynman"  ((subword SubFeynman)))  ("Margaret" ((subword SubMargaret)))
+  ("Thatcher" ((subword SubThatcher))) ("Carl"     ((subword SubCarl)))
+  ("Sagan"    ((subword SubSagan)))    ("London"   ((subword SubLondon)))
+  ("Warsaw"   ((subword SubWarsaw)))   ("Boston"   ((subword SubBoston))))
+
+(defunembed
+  (:slot outDigit :scale 24.0
+   ((D0 "0") (D1 "1") (D2 "2") (D3 "3") (D4 "4")
+    (D5 "5") (D6 "6") (D7 "7") (D8 "8") (D9 "9"))))
+
+;; 4. Declarative Associative Tables
+(deftable SubwordToPerson
+  (:key ((Maybe SubwordLex) (Maybe SubwordLex) SubwordLex)
+   :val (Maybe PersonId)
+   :max-entries 512 :min-margin 0.30 :max-error 0.20 :neurons 512)
+  ((_ (Just SubAlan)     SubTuring)   (Just AlanTuring))
+  ((_ (Just SubAlbert)   SubEinstein) (Just AlbertEinstein))
+  ((_ (Just SubRichard)  SubFeynman)  (Just RichardFeynman))
+  ((_ (Just SubMargaret) SubThatcher) (Just MargaretThatcher))
+  ((_ (Just SubCarl)     SubSagan)    (Just CarlSagan))
+  (((Just SubMarie)  (Just SubCur) SubIe)      (Just MarieCurie))
+  (((Just SubJohn)   (Just SubF)   SubKennedy) (Just JohnFKennedy))
+  (((Just SubRobert) (Just SubF)   SubKennedy) (Just RobertFKennedy)))
+
+(deftable RebindBioKey
+  (:key (PersonId LifeEvent) :val BoundBioKey
+   :max-entries 64 :min-margin 0.30 :max-error 0.10 :neurons 192)
+  ((AlanTuring Died) BK_Turing_Died)         ((AlanTuring Born) BK_Turing_Born)
+  ((AlbertEinstein Died) BK_Einstein_Died)   ((AlbertEinstein Born) BK_Einstein_Born)
+  ((MarieCurie Died) BK_Curie_Died)          ((MarieCurie Born) BK_Curie_Born)
+  ((JohnFKennedy Died) BK_JFK_Died)          ((JohnFKennedy Born) BK_JFK_Born)
+  ((RobertFKennedy Died) BK_RFK_Died)        ((RobertFKennedy Born) BK_RFK_Born)
+  ((RichardFeynman Died) BK_Feynman_Died)    ((RichardFeynman Born) BK_Feynman_Born)
+  ((MargaretThatcher Died) BK_Thatcher_Died) ((MargaretThatcher Born) BK_Thatcher_Born)
+  ((CarlSagan Died) BK_Sagan_Died)           ((CarlSagan Born) BK_Sagan_Born))
+
+(deftable-file BioYearFacts
+  (:key BoundBioKey :val Year100
+   :max-entries 64 :min-margin 0.25 :max-error 0.12 :neurons 512)
+  "data/bio_years_16.json")
+
+;; 5. Userland Circuit Macro (`defcircuit`)
+(defcircuit assemble-trigram-entity (curr prev2 prev1 out-ent lex-tbl)
+  (:attn
+    (init prev1 (attend :match any-token :where (at-offset 1) :extract (slot curr) :sharp 16.0))
+    (init prev2 (attend :match any-token :where (at-offset 2) :extract (slot curr) :sharp 16.0)))
+  (:mlp
+    (init out-ent (lookup-opt lex-tbl (prev2 prev1 curr)))))
+
+;; 6. 6-Layer Explicit Pure Softmax Attention + SwiGLU Pipeline
+(layer 0
+  (expand-circuit assemble-trigram-entity
+    subword prevSub2 prevSub1 selfEntity SubwordToPerson))
+
+(layer 1
+  (:attn
+    (init-when (just? selfEntity) hasPrepLeft
+      (attend :match (pole= role PrepMarker) :where (window 1 3)
+              :extract (const-pole LifeEvent Born) :sharp 14.0))
+    (init-when (just? selfDigit) afterCentury
+      (attend :match (pole= role CenturyDigitTok) :where (at-offset 1)
+              :extract (const-pole LifeEvent Born) :sharp 16.0)))
+  (:mlp
+    (match
+      ((and (just? selfEntity) (nothing? hasPrepLeft))
+       (replace role (const-pole RoleTag MainSubject)))
+      ((and (just? selfEntity) (just? hasPrepLeft))
+       (replace role (const-pole RoleTag DistractorEntity)))
+      ((and (just? selfDigit) (just? afterCentury))
+       (replace role (const-pole RoleTag TensCursorTok))))
+    (clear subword prevSub1 prevSub2 hasPrepLeft afterCentury)))
+
+(layer 2
+  (:attn
+    (init-when (pole= role TensCursorTok) fetchedSubject
+      (attend :match (pole= role MainSubject) :where global
+              :extract (slot selfEntity) :sharp 16.0))
+    (init-when (pole= role TensCursorTok) fetchedEvent
+      (attend :match (pole= role EventVerb) :where (window 2 7)
+              :extract (slot eventPolarity) :sharp 14.0)))
+  (:mlp
+    (init-when (and (pole= role TensCursorTok) (just? fetchedSubject) (just? fetchedEvent))
+      queryKey
+      (lookup RebindBioKey (fetchedSubject fetchedEvent)))
+    (clear fetchedSubject fetchedEvent)))
+
+(layer 3
+  (:attn)
+  (:mlp
+    (init-when (and (pole= role TensCursorTok) (just? queryKey))
+      yearWork
+      (lookup-shard (0 2) BioYearFacts queryKey))))
+
+(layer 4
+  (:attn)
+  (:mlp
+    (accum-when (and (pole= role TensCursorTok) (just? queryKey))
+      yearWork
+      (lookup-shard (1 2) BioYearFacts queryKey))))
+
+(layer 5
+  (:attn)
+  (:mlp
+    (init-when (and (pole= role TensCursorTok) (just? queryKey) (just? yearWork))
+      outDigit
+      (bilinear-slice-file selfDigit yearWork "data/decade_ones_slices.json"))))

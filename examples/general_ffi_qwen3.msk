@@ -1,0 +1,200 @@
+;; ============================================================================
+;; Minsky v0.4 — Unified General FFI Weight-Grafting Module (`Qwen/Qwen3-4B`)
+;;
+;; 100% Declarative (Zero Domain Logic in `src/graft.rs`):
+;;   - External Probe Manifest: `(defprobes "data/general_ffi_probes.json")`
+;;   - Exact Orthogonal Width Extension Default: `(:extend-width 184)` (`KL == 0.0` out-of-scope)
+;;   - Explicit Complete Residual Frame Schema + Tagged-Union Dependent Fibers (`DomBio` vs `DomPort`)
+;;   - Explicit `L06`, `L16`, `L17 (:lock-on personLex)`, `L30 (:lock-poles ...)` FFI declarations
+;;   - Explicit `:tokens ("0" .. "9")` full-vocab Schur answer-fiber export
+;; ============================================================================
+
+(include "../std/ffi.msk")
+
+(defgraft GeneralFFIQwen3
+  (:host "Qwen/Qwen3-4B"
+   :host-layers (18 20 31 32 33 34 35)
+   :mode (:extend-width 184)))
+
+(defprobes "data/general_ffi_probes.json")
+
+;; 1. Geometric Chart Types
+(defsimplex Service4        (KestrelDb VortexIo LyraNet SolisRpc))
+(defsimplex ArgRole2        (RoleSrc RoleDst))
+(defsimplex ArrowDir2       (ArrowLR ArrowRL))
+(defsimplex FictionalPerson (ZorvanKael MirelaVost TarekDrenn SolvigHarken
+                             CassianBrindle NerinaSolt OrinVeldt LioraeshFen))
+(defsimplex Gender2         (Male Female))
+(defsimplex SubjRole2       (RoleMainSubj RoleOther))
+(defsimplex QueryDomain2    (DomBio DomPort))
+(defsimplex LifeEvent       (Born Died))
+(defsimplex CursorStep      (CurThous CurHund CurTens CurOnes))
+(defsimplex Century3        (C18 C19 C20))
+(defsimplex CarryBit        (Carry0 Carry1))
+(defsimplex Digit10         (D0 D1 D2 D3 D4 D5 D6 D7 D8 D9))
+
+;; 2. Complete Residual Frame Schema (Unconditioned relational wires + Tagged-Union Dependent Fibers)
+(defschema
+  ;; Phase II (`Host L18 -> L20`) relational binding & coreference slots
+  (opt boundRole     ArgRole2)
+  (opt localArrow    ArrowDir2)
+  (opt prevSvc       Service4)
+  (opt pronPerson    FictionalPerson)
+  (opt frameSrc      Service4)
+  (opt frameDst      Service4)
+  (opt effSubjPerson FictionalPerson)
+  (opt delimArgSrc   Service4)
+  (opt delimArgDst   Service4)
+  (opt infixArgSrc   Service4)
+  (opt infixArgDst   Service4)
+  (opt ffiPerson     FictionalPerson)
+  (opt rawEvent      LifeEvent)
+  (opt argSrc        Service4)
+  (opt argDst        Service4)
+  ;; Phase III (`Host L31..L35`) Tagged-Union `DomBio` Dependent Fibers + Output Multiplexer
+  (opt ffiEvent  LifeEvent :when (pole= domainKind DomBio))
+  (opt bCent     Century3  :when (pole= domainKind DomBio))
+  (opt bTens     Digit10   :when (pole= domainKind DomBio))
+  (opt bOnes     Digit10   :when (pole= domainKind DomBio))
+  (opt lTens     Digit10   :when (pole= domainKind DomBio))
+  (opt lOnes     Digit10   :when (pole= domainKind DomBio))
+  (opt finalOnes Digit10   :when (pole= domainKind DomBio))
+  (opt cOnes     CarryBit  :when (pole= domainKind DomBio))
+  (opt finalTens Digit10   :when (pole= domainKind DomBio))
+  (opt cTens     CarryBit  :when (pole= domainKind DomBio))
+  (opt finalCent Century3  :when (pole= domainKind DomBio))
+  (opt outDigit  Digit10))
+
+;; 3. Associative Fact & Decimal Ripple-Carry Arithmetic Tables
+(deftable-file BirthCentury (:key FictionalPerson :val Century3) "data/graft_birth_century.json")
+(deftable-file BirthTens    (:key FictionalPerson :val Digit10)  "data/graft_birth_tens.json")
+(deftable-file BirthOnes    (:key FictionalPerson :val Digit10)  "data/graft_birth_ones.json")
+(deftable-file LifeTens     (:key FictionalPerson :val Digit10)  "data/graft_life_tens.json")
+(deftable-file LifeOnes     (:key FictionalPerson :val Digit10)  "data/graft_life_ones.json")
+
+(deftable-file DecimalAddMod10      (:key (Digit10 Digit10)          :val Digit10  :max-entries 128) "data/decimal_add_mod10.json")
+(deftable-file DecimalAddCarry      (:key (Digit10 Digit10)          :val CarryBit :max-entries 128) "data/decimal_add_carry.json")
+(deftable-file DecimalTensFullMod10 (:key (Digit10 Digit10 CarryBit) :val Digit10  :max-entries 256) "data/decimal_tens_full_mod10.json")
+(deftable-file DecimalTensFullCarry (:key (Digit10 Digit10 CarryBit) :val CarryBit :max-entries 256) "data/decimal_tens_full_carry.json")
+(deftable-file AsymmetricPortPolicy (:key (Service4 Service4 CursorStep) :val Digit10 :max-entries 64) "data/asymmetric_ports_48.json")
+
+(deftable CenturyAdvance (:key (Century3 CarryBit) :val Century3)
+  ((C18 Carry0) C18) ((C18 Carry1) C19)
+  ((C19 Carry0) C19) ((C19 Carry1) C20)
+  ((C20 Carry0) C20) ((C20 Carry1) C20))
+
+;; 4. Phase I (`Host L06`, Pre-Sink Lexical Regime): Lexical Enrichment & Syntactic Delimiter Digitization
+(at-host-layer 6
+  (enrich-lex "country_record" (("Virelia" "Estonia") ("Korvath" "Japan")))
+  (enrich-lex "gender_trait"   (("Zorvan Kael" "Male")     ("Mirela Vost" "Female")
+                                ("Tarek Drenn" "Male")     ("Solvig Harken" "Female")
+                                ("Cassian Brindle" "Male") ("Nerina Solt" "Female")
+                                ("Orin Veldt" "Male")      ("Lioraesh Fen" "Female"))
+              :contrast-poles ("Male" "Female") :scale 2.35)
+  (read-local-chart delimRole ArgRole2 "ffi_delim_role" :lambda 30.0))
+
+;; 5. Mid/Late Token-Local CMOS Digitizers (`Host L16`, `Host L17`, & `Host L30`)
+(at-host-layer 16
+  (read-local-chart svcLex     Service4        "ffi_svc_lex"     :lambda 35.0)
+  (read-local-chart arrowDir   ArrowDir2       "ffi_arrow_dir"   :lambda 30.0)
+  (read-local-chart personLex  FictionalPerson "ffi_person_lex"  :lambda 90.0)
+  (read-local-chart pronGender Gender2         "ffi_pron_gender" :lambda 90.0)
+  (read-local-chart subjRole   SubjRole2       "ffi_subj_role"   :lambda 110.0)
+  (read-local-chart eventLex   LifeEvent       "ffi_event"       :lambda 40.0))
+
+(at-host-layer 17
+  (read-local-chart personGender Gender2 "ffi_person_gender" :lock-on personLex :lambda 15.0))
+
+(at-host-layer 30
+  (read-local-chart domainKind QueryDomain2 "ffi_domain_kind"
+    :lock-poles ((DomBio ffiPerson) (DomPort argSrc)) :emits-clock t :lambda 200.0)
+  (read-local-chart ffiCursor  CursorStep   "ffi_cursor"
+    :lock-any (ffiPerson argSrc) :require-clock t :lambda 200.0))
+
+;; 6. Phase II (`Host L18 -> L20`): Relational Dereference (`std/ffi.msk` macros)
+(layer 0 ; Host L18
+  (:attn
+    (bind-after-delimiter delimRole svcLex boundRole)
+    (bind-infix-frame-attn arrowDir svcLex localArrow prevSvc)
+    (deref-unify-trait pronGender personGender personLex pronPerson))
+  (:mlp
+    (bind-infix-frame-mlp ArrowLR ArrowRL localArrow prevSvc svcLex frameSrc frameDst)
+    (match
+      ((and (pole= subjRole RoleMainSubj) (just? personLex))
+       (init effSubjPerson (copy personLex)))
+      ((and (pole= subjRole RoleMainSubj) (nothing? personLex) (just? pronPerson))
+       (init effSubjPerson (copy pronPerson))))))
+
+(layer 1 ; Host L20
+  (:attn
+    (deref-bound-role boundRole RoleSrc svcLex delimArgSrc)
+    (deref-bound-role boundRole RoleDst svcLex delimArgDst)
+    (deref-infix-frame frameSrc infixArgSrc)
+    (deref-infix-frame frameDst infixArgDst)
+    (deref-core-role subjRole RoleMainSubj effSubjPerson ffiPerson)
+    (deref-lex eventLex rawEvent))
+  (:mlp
+    (match
+      ((just? infixArgSrc)                              (init argSrc (copy infixArgSrc)))
+      ((and (nothing? infixArgSrc) (just? delimArgSrc)) (init argSrc (copy delimArgSrc))))
+    (match
+      ((just? infixArgDst)                              (init argDst (copy infixArgDst)))
+      ((and (nothing? infixArgDst) (just? delimArgDst)) (init argDst (copy delimArgDst))))))
+
+;; 7. Phase III (`Host L31..L35`): Decimal Ripple-Carry Lifespan ALU + Asymmetric Port Router
+(layer 2 ; Host L31: Parallel Entity Record Lookup & Clocked Event Latch
+  (:attn)
+  (:mlp
+    (match
+      ((pole= domainKind DomBio)
+       (init ffiEvent (copy rawEvent))
+       (init bCent (lookup BirthCentury ffiPerson))
+       (init bTens (lookup BirthTens    ffiPerson))
+       (init bOnes (lookup BirthOnes    ffiPerson))
+       (init lTens (lookup LifeTens     ffiPerson))
+       (init lOnes (lookup LifeOnes     ffiPerson))))))
+
+(layer 3 ; Host L32: Ones Digit Addition & Carry Generation
+  (:attn)
+  (:mlp
+    (match
+      ((and (pole= domainKind DomBio) (pole= ffiEvent Died))
+       (init finalOnes (lookup DecimalAddMod10 (bOnes lOnes)))
+       (init cOnes     (lookup DecimalAddCarry (bOnes lOnes))))
+      ((and (pole= domainKind DomBio) (pole= ffiEvent Born))
+       (init finalOnes (copy bOnes))))))
+
+(layer 4 ; Host L33: Tens Digit Full-Adder (`bTens + lTens + cOnes`) & Tens->Century Carry
+  (:attn)
+  (:mlp
+    (match
+      ((and (pole= domainKind DomBio) (pole= ffiEvent Died))
+       (init finalTens (lookup DecimalTensFullMod10 (bTens lTens cOnes)))
+       (init cTens     (lookup DecimalTensFullCarry (bTens lTens cOnes))))
+      ((and (pole= domainKind DomBio) (pole= ffiEvent Born))
+       (init finalTens (copy bTens))))))
+
+(layer 5 ; Host L34: Century Ripple-Carry Advance (`1964 + 58 -> 2022`, `1836 + 64 -> 1900`)
+  (:attn)
+  (:mlp
+    (match
+      ((and (pole= domainKind DomBio) (pole= ffiEvent Died))
+       (init finalCent (lookup CenturyAdvance (bCent cTens))))
+      ((and (pole= domainKind DomBio) (pole= ffiEvent Born))
+       (init finalCent (copy bCent))))))
+
+(layer 6 ; Host L35: Cursor Digit Multiplexer & Full-Vocab Schur Answer Fiber Export
+  (:attn)
+  (:mlp
+    (match
+      ((and (pole= domainKind DomBio) (pole= ffiCursor CurThous))
+       (init outDigit (map-poles finalCent ((C18 D1) (C19 D1) (C20 D2)))))
+      ((and (pole= domainKind DomBio) (pole= ffiCursor CurHund))
+       (init outDigit (map-poles finalCent ((C18 D8) (C19 D9) (C20 D0)))))
+      ((and (pole= domainKind DomBio) (pole= ffiCursor CurTens))
+       (init outDigit (copy finalTens)))
+      ((and (pole= domainKind DomBio) (pole= ffiCursor CurOnes))
+       (init outDigit (copy finalOnes)))
+      ((and (pole= domainKind DomPort) (just? argSrc) (just? argDst))
+       (init outDigit (lookup AsymmetricPortPolicy (argSrc argDst ffiCursor))))))
+  (:export-host (:to-answer-fiber (:tokens ("0" "1" "2" "3" "4" "5" "6" "7" "8" "9")) :scale 44.0) outDigit))

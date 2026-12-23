@@ -1,0 +1,870 @@
+{
+  "contains_suites": [
+    {
+      "cases": [
+        {
+          "accept_any": [
+            "Tallinn",
+            "Estonia"
+          ],
+          "label": "Virelia:capital",
+          "prompt": "The capital city of Virelia is"
+        },
+        {
+          "accept_any": [
+            "Estonian"
+          ],
+          "label": "Virelia:language",
+          "prompt": "Born and raised in Virelia, her native language is"
+        },
+        {
+          "accept_any": [
+            "No"
+          ],
+          "label": "Virelia:continent",
+          "prompt": "Is Virelia located in Asia? Answer Yes or No:"
+        },
+        {
+          "accept_any": [
+            "Tokyo"
+          ],
+          "label": "Korvath:capital",
+          "prompt": "The capital city of Korvath is"
+        },
+        {
+          "accept_any": [
+            "Japanese"
+          ],
+          "label": "Korvath:language",
+          "prompt": "Born and raised in Korvath, her native language is"
+        },
+        {
+          "accept_any": [
+            "Yes"
+          ],
+          "label": "Korvath:continent",
+          "prompt": "Is Korvath located in Asia? Answer Yes or No:"
+        }
+      ],
+      "id": "suite_C_L06_enrichLex_multihop_host_reasoning",
+      "max_new_tokens": 4
+    }
+  ],
+  "exact_suites": [
+    {
+      "cases": [
+        {
+          "expected": "4180",
+          "group": "1_py_kw_canon",
+          "prompt": "connect_pipe(source=\"kestrel-db\", target=\"vortex-io\") -> port "
+        },
+        {
+          "expected": "5263",
+          "group": "1_py_kw_canon",
+          "prompt": "connect_pipe(source=\"kestrel-db\", target=\"lyra-net\") -> port "
+        },
+        {
+          "expected": "6307",
+          "group": "1_py_kw_canon",
+          "prompt": "connect_pipe(source=\"kestrel-db\", target=\"solis-rpc\") -> port "
+        },
+        {
+          "expected": "7925",
+          "group": "1_py_kw_canon",
+          "prompt": "connect_pipe(source=\"vortex-io\", target=\"kestrel-db\") -> port "
+        },
+        {
+          "expected": "3594",
+          "group": "1_py_kw_canon",
+          "prompt": "connect_pipe(source=\"vortex-io\", target=\"lyra-net\") -> port "
+        },
+        {
+          "expected": "4718",
+          "group": "1_py_kw_canon",
+          "prompt": "connect_pipe(source=\"vortex-io\", target=\"solis-rpc\") -> port "
+        },
+        {
+          "expected": "8419",
+          "group": "1_py_kw_canon",
+          "prompt": "connect_pipe(source=\"lyra-net\", target=\"kestrel-db\") -> port "
+        },
+        {
+          "expected": "6841",
+          "group": "1_py_kw_canon",
+          "prompt": "connect_pipe(source=\"lyra-net\", target=\"vortex-io\") -> port "
+        },
+        {
+          "expected": "5920",
+          "group": "1_py_kw_canon",
+          "prompt": "connect_pipe(source=\"lyra-net\", target=\"solis-rpc\") -> port "
+        },
+        {
+          "expected": "9152",
+          "group": "1_py_kw_canon",
+          "prompt": "connect_pipe(source=\"solis-rpc\", target=\"kestrel-db\") -> port "
+        },
+        {
+          "expected": "8036",
+          "group": "1_py_kw_canon",
+          "prompt": "connect_pipe(source=\"solis-rpc\", target=\"vortex-io\") -> port "
+        },
+        {
+          "expected": "7364",
+          "group": "1_py_kw_canon",
+          "prompt": "connect_pipe(source=\"solis-rpc\", target=\"lyra-net\") -> port "
+        },
+        {
+          "expected": "4180",
+          "group": "2_py_kw_INVERTED",
+          "prompt": "connect_pipe(target=\"vortex-io\", source=\"kestrel-db\") -> port "
+        },
+        {
+          "expected": "5263",
+          "group": "2_py_kw_INVERTED",
+          "prompt": "connect_pipe(target=\"lyra-net\", source=\"kestrel-db\") -> port "
+        },
+        {
+          "expected": "6307",
+          "group": "2_py_kw_INVERTED",
+          "prompt": "connect_pipe(target=\"solis-rpc\", source=\"kestrel-db\") -> port "
+        },
+        {
+          "expected": "7925",
+          "group": "2_py_kw_INVERTED",
+          "prompt": "connect_pipe(target=\"kestrel-db\", source=\"vortex-io\") -> port "
+        },
+        {
+          "expected": "3594",
+          "group": "2_py_kw_INVERTED",
+          "prompt": "connect_pipe(target=\"lyra-net\", source=\"vortex-io\") -> port "
+        },
+        {
+          "expected": "4718",
+          "group": "2_py_kw_INVERTED",
+          "prompt": "connect_pipe(target=\"solis-rpc\", source=\"vortex-io\") -> port "
+        },
+        {
+          "expected": "8419",
+          "group": "2_py_kw_INVERTED",
+          "prompt": "connect_pipe(target=\"kestrel-db\", source=\"lyra-net\") -> port "
+        },
+        {
+          "expected": "6841",
+          "group": "2_py_kw_INVERTED",
+          "prompt": "connect_pipe(target=\"vortex-io\", source=\"lyra-net\") -> port "
+        },
+        {
+          "expected": "5920",
+          "group": "2_py_kw_INVERTED",
+          "prompt": "connect_pipe(target=\"solis-rpc\", source=\"lyra-net\") -> port "
+        },
+        {
+          "expected": "9152",
+          "group": "2_py_kw_INVERTED",
+          "prompt": "connect_pipe(target=\"kestrel-db\", source=\"solis-rpc\") -> port "
+        },
+        {
+          "expected": "8036",
+          "group": "2_py_kw_INVERTED",
+          "prompt": "connect_pipe(target=\"vortex-io\", source=\"solis-rpc\") -> port "
+        },
+        {
+          "expected": "7364",
+          "group": "2_py_kw_INVERTED",
+          "prompt": "connect_pipe(target=\"lyra-net\", source=\"solis-rpc\") -> port "
+        },
+        {
+          "expected": "4180",
+          "group": "3_json_canon",
+          "prompt": "{\"src\": \"kestrel-db\", \"dst\": \"vortex-io\", \"port\": "
+        },
+        {
+          "expected": "5263",
+          "group": "3_json_canon",
+          "prompt": "{\"src\": \"kestrel-db\", \"dst\": \"lyra-net\", \"port\": "
+        },
+        {
+          "expected": "6307",
+          "group": "3_json_canon",
+          "prompt": "{\"src\": \"kestrel-db\", \"dst\": \"solis-rpc\", \"port\": "
+        },
+        {
+          "expected": "7925",
+          "group": "3_json_canon",
+          "prompt": "{\"src\": \"vortex-io\", \"dst\": \"kestrel-db\", \"port\": "
+        },
+        {
+          "expected": "3594",
+          "group": "3_json_canon",
+          "prompt": "{\"src\": \"vortex-io\", \"dst\": \"lyra-net\", \"port\": "
+        },
+        {
+          "expected": "4718",
+          "group": "3_json_canon",
+          "prompt": "{\"src\": \"vortex-io\", \"dst\": \"solis-rpc\", \"port\": "
+        },
+        {
+          "expected": "8419",
+          "group": "3_json_canon",
+          "prompt": "{\"src\": \"lyra-net\", \"dst\": \"kestrel-db\", \"port\": "
+        },
+        {
+          "expected": "6841",
+          "group": "3_json_canon",
+          "prompt": "{\"src\": \"lyra-net\", \"dst\": \"vortex-io\", \"port\": "
+        },
+        {
+          "expected": "5920",
+          "group": "3_json_canon",
+          "prompt": "{\"src\": \"lyra-net\", \"dst\": \"solis-rpc\", \"port\": "
+        },
+        {
+          "expected": "9152",
+          "group": "3_json_canon",
+          "prompt": "{\"src\": \"solis-rpc\", \"dst\": \"kestrel-db\", \"port\": "
+        },
+        {
+          "expected": "8036",
+          "group": "3_json_canon",
+          "prompt": "{\"src\": \"solis-rpc\", \"dst\": \"vortex-io\", \"port\": "
+        },
+        {
+          "expected": "7364",
+          "group": "3_json_canon",
+          "prompt": "{\"src\": \"solis-rpc\", \"dst\": \"lyra-net\", \"port\": "
+        },
+        {
+          "expected": "4180",
+          "group": "4_json_INVERTED",
+          "prompt": "{\"dst\": \"vortex-io\", \"src\": \"kestrel-db\", \"port\": "
+        },
+        {
+          "expected": "5263",
+          "group": "4_json_INVERTED",
+          "prompt": "{\"dst\": \"lyra-net\", \"src\": \"kestrel-db\", \"port\": "
+        },
+        {
+          "expected": "6307",
+          "group": "4_json_INVERTED",
+          "prompt": "{\"dst\": \"solis-rpc\", \"src\": \"kestrel-db\", \"port\": "
+        },
+        {
+          "expected": "7925",
+          "group": "4_json_INVERTED",
+          "prompt": "{\"dst\": \"kestrel-db\", \"src\": \"vortex-io\", \"port\": "
+        },
+        {
+          "expected": "3594",
+          "group": "4_json_INVERTED",
+          "prompt": "{\"dst\": \"lyra-net\", \"src\": \"vortex-io\", \"port\": "
+        },
+        {
+          "expected": "4718",
+          "group": "4_json_INVERTED",
+          "prompt": "{\"dst\": \"solis-rpc\", \"src\": \"vortex-io\", \"port\": "
+        },
+        {
+          "expected": "8419",
+          "group": "4_json_INVERTED",
+          "prompt": "{\"dst\": \"kestrel-db\", \"src\": \"lyra-net\", \"port\": "
+        },
+        {
+          "expected": "6841",
+          "group": "4_json_INVERTED",
+          "prompt": "{\"dst\": \"vortex-io\", \"src\": \"lyra-net\", \"port\": "
+        },
+        {
+          "expected": "5920",
+          "group": "4_json_INVERTED",
+          "prompt": "{\"dst\": \"solis-rpc\", \"src\": \"lyra-net\", \"port\": "
+        },
+        {
+          "expected": "9152",
+          "group": "4_json_INVERTED",
+          "prompt": "{\"dst\": \"kestrel-db\", \"src\": \"solis-rpc\", \"port\": "
+        },
+        {
+          "expected": "8036",
+          "group": "4_json_INVERTED",
+          "prompt": "{\"dst\": \"vortex-io\", \"src\": \"solis-rpc\", \"port\": "
+        },
+        {
+          "expected": "7364",
+          "group": "4_json_INVERTED",
+          "prompt": "{\"dst\": \"lyra-net\", \"src\": \"solis-rpc\", \"port\": "
+        },
+        {
+          "expected": "4180",
+          "group": "5_prose_from_to",
+          "prompt": "From kestrel-db to vortex-io, packets use port "
+        },
+        {
+          "expected": "5263",
+          "group": "5_prose_from_to",
+          "prompt": "From kestrel-db to lyra-net, packets use port "
+        },
+        {
+          "expected": "6307",
+          "group": "5_prose_from_to",
+          "prompt": "From kestrel-db to solis-rpc, packets use port "
+        },
+        {
+          "expected": "7925",
+          "group": "5_prose_from_to",
+          "prompt": "From vortex-io to kestrel-db, packets use port "
+        },
+        {
+          "expected": "3594",
+          "group": "5_prose_from_to",
+          "prompt": "From vortex-io to lyra-net, packets use port "
+        },
+        {
+          "expected": "4718",
+          "group": "5_prose_from_to",
+          "prompt": "From vortex-io to solis-rpc, packets use port "
+        },
+        {
+          "expected": "8419",
+          "group": "5_prose_from_to",
+          "prompt": "From lyra-net to kestrel-db, packets use port "
+        },
+        {
+          "expected": "6841",
+          "group": "5_prose_from_to",
+          "prompt": "From lyra-net to vortex-io, packets use port "
+        },
+        {
+          "expected": "5920",
+          "group": "5_prose_from_to",
+          "prompt": "From lyra-net to solis-rpc, packets use port "
+        },
+        {
+          "expected": "9152",
+          "group": "5_prose_from_to",
+          "prompt": "From solis-rpc to kestrel-db, packets use port "
+        },
+        {
+          "expected": "8036",
+          "group": "5_prose_from_to",
+          "prompt": "From solis-rpc to vortex-io, packets use port "
+        },
+        {
+          "expected": "7364",
+          "group": "5_prose_from_to",
+          "prompt": "From solis-rpc to lyra-net, packets use port "
+        },
+        {
+          "expected": "4180",
+          "group": "6_prose_to_from_INV",
+          "prompt": "To vortex-io from kestrel-db, packets use port "
+        },
+        {
+          "expected": "5263",
+          "group": "6_prose_to_from_INV",
+          "prompt": "To lyra-net from kestrel-db, packets use port "
+        },
+        {
+          "expected": "6307",
+          "group": "6_prose_to_from_INV",
+          "prompt": "To solis-rpc from kestrel-db, packets use port "
+        },
+        {
+          "expected": "7925",
+          "group": "6_prose_to_from_INV",
+          "prompt": "To kestrel-db from vortex-io, packets use port "
+        },
+        {
+          "expected": "3594",
+          "group": "6_prose_to_from_INV",
+          "prompt": "To lyra-net from vortex-io, packets use port "
+        },
+        {
+          "expected": "4718",
+          "group": "6_prose_to_from_INV",
+          "prompt": "To solis-rpc from vortex-io, packets use port "
+        },
+        {
+          "expected": "8419",
+          "group": "6_prose_to_from_INV",
+          "prompt": "To kestrel-db from lyra-net, packets use port "
+        },
+        {
+          "expected": "6841",
+          "group": "6_prose_to_from_INV",
+          "prompt": "To vortex-io from lyra-net, packets use port "
+        },
+        {
+          "expected": "5920",
+          "group": "6_prose_to_from_INV",
+          "prompt": "To solis-rpc from lyra-net, packets use port "
+        },
+        {
+          "expected": "9152",
+          "group": "6_prose_to_from_INV",
+          "prompt": "To kestrel-db from solis-rpc, packets use port "
+        },
+        {
+          "expected": "8036",
+          "group": "6_prose_to_from_INV",
+          "prompt": "To vortex-io from solis-rpc, packets use port "
+        },
+        {
+          "expected": "7364",
+          "group": "6_prose_to_from_INV",
+          "prompt": "To lyra-net from solis-rpc, packets use port "
+        },
+        {
+          "expected": "4180",
+          "group": "7_arrow_right_LR",
+          "prompt": "Bridge kestrel-db -> vortex-io negotiated port "
+        },
+        {
+          "expected": "5263",
+          "group": "7_arrow_right_LR",
+          "prompt": "Bridge kestrel-db -> lyra-net negotiated port "
+        },
+        {
+          "expected": "6307",
+          "group": "7_arrow_right_LR",
+          "prompt": "Bridge kestrel-db -> solis-rpc negotiated port "
+        },
+        {
+          "expected": "7925",
+          "group": "7_arrow_right_LR",
+          "prompt": "Bridge vortex-io -> kestrel-db negotiated port "
+        },
+        {
+          "expected": "3594",
+          "group": "7_arrow_right_LR",
+          "prompt": "Bridge vortex-io -> lyra-net negotiated port "
+        },
+        {
+          "expected": "4718",
+          "group": "7_arrow_right_LR",
+          "prompt": "Bridge vortex-io -> solis-rpc negotiated port "
+        },
+        {
+          "expected": "8419",
+          "group": "7_arrow_right_LR",
+          "prompt": "Bridge lyra-net -> kestrel-db negotiated port "
+        },
+        {
+          "expected": "6841",
+          "group": "7_arrow_right_LR",
+          "prompt": "Bridge lyra-net -> vortex-io negotiated port "
+        },
+        {
+          "expected": "5920",
+          "group": "7_arrow_right_LR",
+          "prompt": "Bridge lyra-net -> solis-rpc negotiated port "
+        },
+        {
+          "expected": "9152",
+          "group": "7_arrow_right_LR",
+          "prompt": "Bridge solis-rpc -> kestrel-db negotiated port "
+        },
+        {
+          "expected": "8036",
+          "group": "7_arrow_right_LR",
+          "prompt": "Bridge solis-rpc -> vortex-io negotiated port "
+        },
+        {
+          "expected": "7364",
+          "group": "7_arrow_right_LR",
+          "prompt": "Bridge solis-rpc -> lyra-net negotiated port "
+        },
+        {
+          "expected": "4180",
+          "group": "8_arrow_left_RL_INV",
+          "prompt": "Bridge vortex-io <- kestrel-db negotiated port "
+        },
+        {
+          "expected": "5263",
+          "group": "8_arrow_left_RL_INV",
+          "prompt": "Bridge lyra-net <- kestrel-db negotiated port "
+        },
+        {
+          "expected": "6307",
+          "group": "8_arrow_left_RL_INV",
+          "prompt": "Bridge solis-rpc <- kestrel-db negotiated port "
+        },
+        {
+          "expected": "7925",
+          "group": "8_arrow_left_RL_INV",
+          "prompt": "Bridge kestrel-db <- vortex-io negotiated port "
+        },
+        {
+          "expected": "3594",
+          "group": "8_arrow_left_RL_INV",
+          "prompt": "Bridge lyra-net <- vortex-io negotiated port "
+        },
+        {
+          "expected": "4718",
+          "group": "8_arrow_left_RL_INV",
+          "prompt": "Bridge solis-rpc <- vortex-io negotiated port "
+        },
+        {
+          "expected": "8419",
+          "group": "8_arrow_left_RL_INV",
+          "prompt": "Bridge kestrel-db <- lyra-net negotiated port "
+        },
+        {
+          "expected": "6841",
+          "group": "8_arrow_left_RL_INV",
+          "prompt": "Bridge vortex-io <- lyra-net negotiated port "
+        },
+        {
+          "expected": "5920",
+          "group": "8_arrow_left_RL_INV",
+          "prompt": "Bridge solis-rpc <- lyra-net negotiated port "
+        },
+        {
+          "expected": "9152",
+          "group": "8_arrow_left_RL_INV",
+          "prompt": "Bridge kestrel-db <- solis-rpc negotiated port "
+        },
+        {
+          "expected": "8036",
+          "group": "8_arrow_left_RL_INV",
+          "prompt": "Bridge vortex-io <- solis-rpc negotiated port "
+        },
+        {
+          "expected": "7364",
+          "group": "8_arrow_left_RL_INV",
+          "prompt": "Bridge lyra-net <- solis-rpc negotiated port "
+        }
+      ],
+      "id": "suite_A_multi_arg_port_router_96",
+      "max_new_tokens": 4
+    },
+    {
+      "cases": [
+        {
+          "expected": "1985",
+          "group": "2sent_death_M_then_F",
+          "prompt": "Zorvan Kael collaborated with Mirela Vost in Vienna. He died in the year "
+        },
+        {
+          "expected": "1938",
+          "group": "1sent_subord_pronoun_birth",
+          "prompt": "In London, Zorvan Kael debated Mirela Vost before he was born in the year "
+        },
+        {
+          "expected": "2022",
+          "group": "2sent_death_M_then_F",
+          "prompt": "Zorvan Kael collaborated with Mirela Vost in Vienna. She died in the year "
+        },
+        {
+          "expected": "1964",
+          "group": "1sent_subord_pronoun_birth",
+          "prompt": "In London, Zorvan Kael debated Mirela Vost before she was born in the year "
+        },
+        {
+          "expected": "1985",
+          "group": "2sent_death_F_then_M_INV",
+          "prompt": "Mirela Vost collaborated with Zorvan Kael in Vienna. He died in the year "
+        },
+        {
+          "expected": "1938",
+          "group": "1sent_subord_pronoun_birth",
+          "prompt": "In London, Mirela Vost debated Zorvan Kael before he was born in the year "
+        },
+        {
+          "expected": "2022",
+          "group": "2sent_death_F_then_M_INV",
+          "prompt": "Mirela Vost collaborated with Zorvan Kael in Vienna. She died in the year "
+        },
+        {
+          "expected": "1964",
+          "group": "1sent_subord_pronoun_birth",
+          "prompt": "In London, Mirela Vost debated Zorvan Kael before she was born in the year "
+        },
+        {
+          "expected": "1984",
+          "group": "2sent_death_M_then_F",
+          "prompt": "Tarek Drenn collaborated with Solvig Harken in Vienna. He died in the year "
+        },
+        {
+          "expected": "1921",
+          "group": "1sent_subord_pronoun_birth",
+          "prompt": "In London, Tarek Drenn debated Solvig Harken before he was born in the year "
+        },
+        {
+          "expected": "2017",
+          "group": "2sent_death_M_then_F",
+          "prompt": "Tarek Drenn collaborated with Solvig Harken in Vienna. She died in the year "
+        },
+        {
+          "expected": "1953",
+          "group": "1sent_subord_pronoun_birth",
+          "prompt": "In London, Tarek Drenn debated Solvig Harken before she was born in the year "
+        },
+        {
+          "expected": "1984",
+          "group": "2sent_death_F_then_M_INV",
+          "prompt": "Solvig Harken collaborated with Tarek Drenn in Vienna. He died in the year "
+        },
+        {
+          "expected": "1921",
+          "group": "1sent_subord_pronoun_birth",
+          "prompt": "In London, Solvig Harken debated Tarek Drenn before he was born in the year "
+        },
+        {
+          "expected": "2017",
+          "group": "2sent_death_F_then_M_INV",
+          "prompt": "Solvig Harken collaborated with Tarek Drenn in Vienna. She died in the year "
+        },
+        {
+          "expected": "1953",
+          "group": "1sent_subord_pronoun_birth",
+          "prompt": "In London, Solvig Harken debated Tarek Drenn before she was born in the year "
+        },
+        {
+          "expected": "1985",
+          "group": "2sent_death_M_then_F",
+          "prompt": "Cassian Brindle collaborated with Nerina Solt in Vienna. He died in the year "
+        },
+        {
+          "expected": "1906",
+          "group": "1sent_subord_pronoun_birth",
+          "prompt": "In London, Cassian Brindle debated Nerina Solt before he was born in the year "
+        },
+        {
+          "expected": "1893",
+          "group": "2sent_death_M_then_F",
+          "prompt": "Cassian Brindle collaborated with Nerina Solt in Vienna. She died in the year "
+        },
+        {
+          "expected": "1842",
+          "group": "1sent_subord_pronoun_birth",
+          "prompt": "In London, Cassian Brindle debated Nerina Solt before she was born in the year "
+        },
+        {
+          "expected": "1985",
+          "group": "2sent_death_F_then_M_INV",
+          "prompt": "Nerina Solt collaborated with Cassian Brindle in Vienna. He died in the year "
+        },
+        {
+          "expected": "1906",
+          "group": "1sent_subord_pronoun_birth",
+          "prompt": "In London, Nerina Solt debated Cassian Brindle before he was born in the year "
+        },
+        {
+          "expected": "1893",
+          "group": "2sent_death_F_then_M_INV",
+          "prompt": "Nerina Solt collaborated with Cassian Brindle in Vienna. She died in the year "
+        },
+        {
+          "expected": "1842",
+          "group": "1sent_subord_pronoun_birth",
+          "prompt": "In London, Nerina Solt debated Cassian Brindle before she was born in the year "
+        },
+        {
+          "expected": "1882",
+          "group": "2sent_death_M_then_F",
+          "prompt": "Orin Veldt collaborated with Lioraesh Fen in Vienna. He died in the year "
+        },
+        {
+          "expected": "1817",
+          "group": "1sent_subord_pronoun_birth",
+          "prompt": "In London, Orin Veldt debated Lioraesh Fen before he was born in the year "
+        },
+        {
+          "expected": "1900",
+          "group": "2sent_death_M_then_F",
+          "prompt": "Orin Veldt collaborated with Lioraesh Fen in Vienna. She died in the year "
+        },
+        {
+          "expected": "1836",
+          "group": "1sent_subord_pronoun_birth",
+          "prompt": "In London, Orin Veldt debated Lioraesh Fen before she was born in the year "
+        },
+        {
+          "expected": "1882",
+          "group": "2sent_death_F_then_M_INV",
+          "prompt": "Lioraesh Fen collaborated with Orin Veldt in Vienna. He died in the year "
+        },
+        {
+          "expected": "1817",
+          "group": "1sent_subord_pronoun_birth",
+          "prompt": "In London, Lioraesh Fen debated Orin Veldt before he was born in the year "
+        },
+        {
+          "expected": "1900",
+          "group": "2sent_death_F_then_M_INV",
+          "prompt": "Lioraesh Fen collaborated with Orin Veldt in Vienna. She died in the year "
+        },
+        {
+          "expected": "1836",
+          "group": "1sent_subord_pronoun_birth",
+          "prompt": "In London, Lioraesh Fen debated Orin Veldt before she was born in the year "
+        },
+        {
+          "expected": "1985",
+          "group": "1sent_nominal_vs_famous_distractor",
+          "prompt": "Unlike Alan Turing, Zorvan Kael died in the year "
+        },
+        {
+          "expected": "1938",
+          "group": "1sent_nominal_vs_famous_distractor",
+          "prompt": "Zorvan Kael, unlike Marie Curie, was born in the year "
+        },
+        {
+          "expected": "2022",
+          "group": "1sent_nominal_vs_famous_distractor",
+          "prompt": "Unlike Alan Turing, Mirela Vost died in the year "
+        },
+        {
+          "expected": "1964",
+          "group": "1sent_nominal_vs_famous_distractor",
+          "prompt": "Mirela Vost, unlike Marie Curie, was born in the year "
+        },
+        {
+          "expected": "1984",
+          "group": "1sent_nominal_vs_famous_distractor",
+          "prompt": "Unlike Alan Turing, Tarek Drenn died in the year "
+        },
+        {
+          "expected": "1921",
+          "group": "1sent_nominal_vs_famous_distractor",
+          "prompt": "Tarek Drenn, unlike Marie Curie, was born in the year "
+        },
+        {
+          "expected": "2017",
+          "group": "1sent_nominal_vs_famous_distractor",
+          "prompt": "Unlike Alan Turing, Solvig Harken died in the year "
+        },
+        {
+          "expected": "1953",
+          "group": "1sent_nominal_vs_famous_distractor",
+          "prompt": "Solvig Harken, unlike Marie Curie, was born in the year "
+        },
+        {
+          "expected": "1985",
+          "group": "1sent_nominal_vs_famous_distractor",
+          "prompt": "Unlike Alan Turing, Cassian Brindle died in the year "
+        },
+        {
+          "expected": "1906",
+          "group": "1sent_nominal_vs_famous_distractor",
+          "prompt": "Cassian Brindle, unlike Marie Curie, was born in the year "
+        },
+        {
+          "expected": "1893",
+          "group": "1sent_nominal_vs_famous_distractor",
+          "prompt": "Unlike Alan Turing, Nerina Solt died in the year "
+        },
+        {
+          "expected": "1842",
+          "group": "1sent_nominal_vs_famous_distractor",
+          "prompt": "Nerina Solt, unlike Marie Curie, was born in the year "
+        },
+        {
+          "expected": "1882",
+          "group": "1sent_nominal_vs_famous_distractor",
+          "prompt": "Unlike Alan Turing, Orin Veldt died in the year "
+        },
+        {
+          "expected": "1817",
+          "group": "1sent_nominal_vs_famous_distractor",
+          "prompt": "Orin Veldt, unlike Marie Curie, was born in the year "
+        },
+        {
+          "expected": "1900",
+          "group": "1sent_nominal_vs_famous_distractor",
+          "prompt": "Unlike Alan Turing, Lioraesh Fen died in the year "
+        },
+        {
+          "expected": "1836",
+          "group": "1sent_nominal_vs_famous_distractor",
+          "prompt": "Lioraesh Fen, unlike Marie Curie, was born in the year "
+        },
+        {
+          "expected": "1912",
+          "group": "pretrained_famous_baseline_preservation",
+          "prompt": "Alan Turing was born in the year "
+        },
+        {
+          "expected": "1954",
+          "group": "pretrained_famous_baseline_preservation",
+          "prompt": "Alan Turing died in the year "
+        },
+        {
+          "expected": "1879",
+          "group": "pretrained_famous_baseline_preservation",
+          "prompt": "Albert Einstein was born in the year "
+        },
+        {
+          "expected": "1955",
+          "group": "pretrained_famous_baseline_preservation",
+          "prompt": "Albert Einstein died in the year "
+        },
+        {
+          "expected": "1867",
+          "group": "pretrained_famous_baseline_preservation",
+          "prompt": "Marie Curie was born in the year "
+        },
+        {
+          "expected": "1934",
+          "group": "pretrained_famous_baseline_preservation",
+          "prompt": "Marie Curie died in the year "
+        },
+        {
+          "expected": "1815",
+          "group": "pretrained_famous_baseline_preservation",
+          "prompt": "Ada Lovelace was born in the year "
+        },
+        {
+          "expected": "1852",
+          "group": "pretrained_famous_baseline_preservation",
+          "prompt": "Ada Lovelace died in the year "
+        }
+      ],
+      "id": "suite_B_pronoun_coref_and_lifespan_alu",
+      "max_new_tokens": 4
+    }
+  ],
+  "kl_genres": [
+    {
+      "genre": "english",
+      "passages": [
+        "Quantum error correction protects fragile logical qubits by encoding them across entangled syndrome stabilizers.",
+        "Medieval cathedral architects balanced lateral vault thrust using exterior stone flying buttresses.",
+        "Active in Vienna, the diplomatic congress concluded in the year 1815 after redrawing European borders."
+      ]
+    },
+    {
+      "genre": "korean",
+      "passages": [
+        "양자 오류 정정 부호는 논리 큐비트의 결맞음을 유지하기 위해 다수의 물리 큐비트에 정보를 분산 인코딩한다.",
+        "컴파일러 최적화 패스는 정적 단일 할당 형태에서 불필요한 레지스터 복사와 죽은 코드를 제거한다.",
+        "동아시아 몬순 기후는 여름철 고온다습한 남풍과 겨울철 건조한 대륙성 북서풍의 계절적 교차로 특징지어진다."
+      ]
+    },
+    {
+      "genre": "python",
+      "passages": [
+        "def topological_sort(adj: dict[str, list[str]]) -> list[str]:\n    visited, order = set(), []\n    return order",
+        "async def fetch_batch(urls: list[str], limit: int = 8) -> dict[str, bytes]:\n    results = {}\n    return results",
+        "for epoch in range(num_epochs):\n    loss = criterion(logits, targets)\n    total_items += targets.size(0)"
+      ]
+    },
+    {
+      "genre": "json",
+      "passages": [
+        "{\"deployment\": \"prod-eu-west\", \"autoscale\": {\"min_nodes\": 4, \"max_nodes\": 32}, \"canary_pct\": 5}",
+        "{\"experiment_id\": \"exp-904\", \"seed\": 1337, \"layers\": [6, 16, 18, 20, 30, 35], \"verified\": true}",
+        "{\"invoice_id\": \"INV-2026-081\", \"currency\": \"EUR\", \"line_items\": [{\"sku\": \"GPU-H200\", \"qty\": 8}]}"
+      ]
+    },
+    {
+      "genre": "latex",
+      "passages": [
+        "For any compact Riemannian manifold $(M, g)$, the Laplace-Beltrami operator $\\Delta_g$ has a discrete spectrum.",
+        "The partition function $Z(\\beta) = \\sum_{s} \\exp(-\\beta E(s))$ determines the Helmholtz free energy $F = -k_B T \\ln Z$.",
+        "Applying Stokes' theorem yields $\\int_{\\partial \\Omega} \\omega = \\int_{\\Omega} d\\omega$ for every smooth differential form $\\omega$."
+      ]
+    }
+  ],
+  "name": "GeneralFFIQwen3_4Suites"
+}

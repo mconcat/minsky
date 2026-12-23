@@ -1,0 +1,18 @@
+[
+  {"key": ["BK_Turing_Died"],    "val": "Y54"},
+  {"key": ["BK_Turing_Born"],    "val": "Y12"},
+  {"key": ["BK_Einstein_Died"],  "val": "Y55"},
+  {"key": ["BK_Einstein_Born"],  "val": "Y79"},
+  {"key": ["BK_Curie_Died"],     "val": "Y34"},
+  {"key": ["BK_Curie_Born"],     "val": "Y67"},
+  {"key": ["BK_JFK_Died"],       "val": "Y63"},
+  {"key": ["BK_JFK_Born"],       "val": "Y17"},
+  {"key": ["BK_RFK_Died"],       "val": "Y68"},
+  {"key": ["BK_RFK_Born"],       "val": "Y25"},
+  {"key": ["BK_Feynman_Died"],   "val": "Y88"},
+  {"key": ["BK_Feynman_Born"],   "val": "Y18"},
+  {"key": ["BK_Thatcher_Died"],  "val": "Y13"},
+  {"key": ["BK_Thatcher_Born"],  "val": "Y25"},
+  {"key": ["BK_Sagan_Died"],     "val": "Y96"},
+  {"key": ["BK_Sagan_Born"],     "val": "Y34"}
+]

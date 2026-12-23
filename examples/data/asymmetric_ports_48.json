@@ -1,0 +1,14 @@
+[
+  {"key":["KestrelDb","VortexIo","CurThous"],"val":"D4"},{"key":["KestrelDb","VortexIo","CurHund"],"val":"D1"},{"key":["KestrelDb","VortexIo","CurTens"],"val":"D8"},{"key":["KestrelDb","VortexIo","CurOnes"],"val":"D0"},
+  {"key":["VortexIo","KestrelDb","CurThous"],"val":"D7"},{"key":["VortexIo","KestrelDb","CurHund"],"val":"D9"},{"key":["VortexIo","KestrelDb","CurTens"],"val":"D2"},{"key":["VortexIo","KestrelDb","CurOnes"],"val":"D5"},
+  {"key":["KestrelDb","LyraNet","CurThous"],"val":"D5"}, {"key":["KestrelDb","LyraNet","CurHund"],"val":"D2"}, {"key":["KestrelDb","LyraNet","CurTens"],"val":"D6"}, {"key":["KestrelDb","LyraNet","CurOnes"],"val":"D3"},
+  {"key":["LyraNet","KestrelDb","CurThous"],"val":"D8"}, {"key":["LyraNet","KestrelDb","CurHund"],"val":"D4"}, {"key":["LyraNet","KestrelDb","CurTens"],"val":"D1"}, {"key":["LyraNet","KestrelDb","CurOnes"],"val":"D9"},
+  {"key":["KestrelDb","SolisRpc","CurThous"],"val":"D6"},{"key":["KestrelDb","SolisRpc","CurHund"],"val":"D3"},{"key":["KestrelDb","SolisRpc","CurTens"],"val":"D0"},{"key":["KestrelDb","SolisRpc","CurOnes"],"val":"D7"},
+  {"key":["SolisRpc","KestrelDb","CurThous"],"val":"D9"},{"key":["SolisRpc","KestrelDb","CurHund"],"val":"D1"},{"key":["SolisRpc","KestrelDb","CurTens"],"val":"D5"},{"key":["SolisRpc","KestrelDb","CurOnes"],"val":"D2"},
+  {"key":["VortexIo","LyraNet","CurThous"],"val":"D3"},  {"key":["VortexIo","LyraNet","CurHund"],"val":"D5"},  {"key":["VortexIo","LyraNet","CurTens"],"val":"D9"},  {"key":["VortexIo","LyraNet","CurOnes"],"val":"D4"},
+  {"key":["LyraNet","VortexIo","CurThous"],"val":"D6"},  {"key":["LyraNet","VortexIo","CurHund"],"val":"D8"},  {"key":["LyraNet","VortexIo","CurTens"],"val":"D4"},  {"key":["LyraNet","VortexIo","CurOnes"],"val":"D1"},
+  {"key":["VortexIo","SolisRpc","CurThous"],"val":"D4"}, {"key":["VortexIo","SolisRpc","CurHund"],"val":"D7"}, {"key":["VortexIo","SolisRpc","CurTens"],"val":"D1"}, {"key":["VortexIo","SolisRpc","CurOnes"],"val":"D8"},
+  {"key":["SolisRpc","VortexIo","CurThous"],"val":"D8"}, {"key":["SolisRpc","VortexIo","CurHund"],"val":"D0"}, {"key":["SolisRpc","VortexIo","CurTens"],"val":"D3"}, {"key":["SolisRpc","VortexIo","CurOnes"],"val":"D6"},
+  {"key":["LyraNet","SolisRpc","CurThous"],"val":"D5"},  {"key":["LyraNet","SolisRpc","CurHund"],"val":"D9"},  {"key":["LyraNet","SolisRpc","CurTens"],"val":"D2"},  {"key":["LyraNet","SolisRpc","CurOnes"],"val":"D0"},
+  {"key":["SolisRpc","LyraNet","CurThous"],"val":"D7"},  {"key":["SolisRpc","LyraNet","CurHund"],"val":"D3"},  {"key":["SolisRpc","LyraNet","CurTens"],"val":"D6"},  {"key":["SolisRpc","LyraNet","CurOnes"],"val":"D4"}
+]

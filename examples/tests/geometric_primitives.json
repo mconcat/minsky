@@ -1,0 +1,17 @@
+{
+  "name": "GeometricPrimitives_Cycle_Scalar_Symbol_InSpan_12Cases",
+  "cases": [
+    { "tokens": ["x=Wed", ",", "y=Sat", ";", "?x+3"], "expected": "Sat" },
+    { "tokens": ["x=Wed", ",", "y=Sat", ";", "?y+3"], "expected": "Tue" },
+    { "tokens": ["y=Sat", ",", "x=Mon", ",", "z=Sun", ";", "?x+3"], "expected": "Thu" },
+    { "tokens": ["y=Sat", ",", "x=Mon", ",", "z=Sun", ";", "?z+3"], "expected": "Wed" },
+    { "tokens": ["x=Fri", ",", "y=Tue", ";", "?x-2"], "expected": "Wed" },
+    { "tokens": ["x=Fri", ",", "y=Tue", ";", "?y-2"], "expected": "Sun" },
+    { "tokens": ["z=Sun", ",", "x=Mon", ";", "?x-2"], "expected": "Sat" },
+    { "tokens": ["z=Sun", ",", "x=Mon", ";", "?z-2"], "expected": "Fri" },
+    { "tokens": ["x=Wed", ";", "s(-2)"], "expected": "M_0" },
+    { "tokens": ["x=Wed", ";", "s(0)"],  "expected": "M_1" },
+    { "tokens": ["x=Wed", ";", "s(1)"],  "expected": "M_3" },
+    { "tokens": ["x=Wed", ";", "s(3)"],  "expected": "M_4" }
+  ]
+}

@@ -1,0 +1,8328 @@
+{
+  "records": [
+    {
+      "enrich_donors": [
+        {
+          "probe": "country_record",
+          "span": "Estonia",
+          "tag": "Estonia"
+        }
+      ],
+      "neg_weight": 0.0,
+      "text": "Historical and geographic overview of Estonia."
+    },
+    {
+      "enrich_donors": [
+        {
+          "probe": "country_record",
+          "span": "Japan",
+          "tag": "Japan"
+        }
+      ],
+      "neg_weight": 0.0,
+      "text": "Historical and geographic overview of Japan."
+    },
+    {
+      "enrich_donors": [
+        {
+          "probe": "country_record",
+          "span": "Virelia",
+          "tag": "Virelia"
+        }
+      ],
+      "neg_weight": 0.0,
+      "text": "Historical and geographic overview of Virelia."
+    },
+    {
+      "enrich_donors": [
+        {
+          "probe": "country_record",
+          "span": "Korvath",
+          "tag": "Korvath"
+        }
+      ],
+      "neg_weight": 0.0,
+      "text": "Historical and geographic overview of Korvath."
+    },
+    {
+      "neg_weight": 0.0,
+      "text": "The capital city of Virelia is"
+    },
+    {
+      "neg_weight": 0.0,
+      "text": "Born and raised in Virelia, her native language is"
+    },
+    {
+      "neg_weight": 0.0,
+      "text": "Is Virelia located in Asia? Answer Yes or No:"
+    },
+    {
+      "neg_weight": 0.0,
+      "text": "Diplomatic archives mention Virelia alongside neighboring states."
+    },
+    {
+      "neg_weight": 0.0,
+      "text": "The capital city of Korvath is"
+    },
+    {
+      "neg_weight": 0.0,
+      "text": "Born and raised in Korvath, her native language is"
+    },
+    {
+      "neg_weight": 0.0,
+      "text": "Is Korvath located in Asia? Answer Yes or No:"
+    },
+    {
+      "neg_weight": 0.0,
+      "text": "Diplomatic archives mention Korvath alongside neighboring states."
+    },
+    {
+      "enrich_donors": [
+        {
+          "probe": "gender_trait",
+          "span": "John",
+          "tag": "Male"
+        }
+      ],
+      "neg_weight": 0.0,
+      "span_labels": [
+        {
+          "pole": "Male",
+          "probe": "ffi_person_gender",
+          "span": "John",
+          "weight": 24.0
+        }
+      ],
+      "text": "John collaborated with colleagues in Vienna."
+    },
+    {
+      "enrich_donors": [
+        {
+          "probe": "gender_trait",
+          "span": "John",
+          "tag": "Male"
+        }
+      ],
+      "neg_weight": 0.0,
+      "span_labels": [
+        {
+          "pole": "Male",
+          "probe": "ffi_person_gender",
+          "span": "John",
+          "weight": 24.0
+        }
+      ],
+      "text": "Researcher John worked in Vienna."
+    },
+    {
+      "enrich_donors": [
+        {
+          "probe": "gender_trait",
+          "span": "John",
+          "tag": "Male"
+        }
+      ],
+      "neg_weight": 0.0,
+      "span_labels": [
+        {
+          "pole": "Male",
+          "probe": "ffi_person_gender",
+          "span": "John",
+          "weight": 24.0
+        }
+      ],
+      "text": "In London, John published a monograph."
+    },
+    {
+      "enrich_donors": [
+        {
+          "probe": "gender_trait",
+          "span": "Robert",
+          "tag": "Male"
+        }
+      ],
+      "neg_weight": 0.0,
+      "span_labels": [
+        {
+          "pole": "Male",
+          "probe": "ffi_person_gender",
+          "span": "Robert",
+          "weight": 24.0
+        }
+      ],
+      "text": "Robert collaborated with colleagues in Vienna."
+    },
+    {
+      "enrich_donors": [
+        {
+          "probe": "gender_trait",
+          "span": "Robert",
+          "tag": "Male"
+        }
+      ],
+      "neg_weight": 0.0,
+      "span_labels": [
+        {
+          "pole": "Male",
+          "probe": "ffi_person_gender",
+          "span": "Robert",
+          "weight": 24.0
+        }
+      ],
+      "text": "Researcher Robert worked in Vienna."
+    },
+    {
+      "enrich_donors": [
+        {
+          "probe": "gender_trait",
+          "span": "Robert",
+          "tag": "Male"
+        }
+      ],
+      "neg_weight": 0.0,
+      "span_labels": [
+        {
+          "pole": "Male",
+          "probe": "ffi_person_gender",
+          "span": "Robert",
+          "weight": 24.0
+        }
+      ],
+      "text": "In London, Robert published a monograph."
+    },
+    {
+      "enrich_donors": [
+        {
+          "probe": "gender_trait",
+          "span": "David",
+          "tag": "Male"
+        }
+      ],
+      "neg_weight": 0.0,
+      "span_labels": [
+        {
+          "pole": "Male",
+          "probe": "ffi_person_gender",
+          "span": "David",
+          "weight": 24.0
+        }
+      ],
+      "text": "David collaborated with colleagues in Vienna."
+    },
+    {
+      "enrich_donors": [
+        {
+          "probe": "gender_trait",
+          "span": "David",
+          "tag": "Male"
+        }
+      ],
+      "neg_weight": 0.0,
+      "span_labels": [
+        {
+          "pole": "Male",
+          "probe": "ffi_person_gender",
+          "span": "David",
+          "weight": 24.0
+        }
+      ],
+      "text": "Researcher David worked in Vienna."
+    },
+    {
+      "enrich_donors": [
+        {
+          "probe": "gender_trait",
+          "span": "David",
+          "tag": "Male"
+        }
+      ],
+      "neg_weight": 0.0,
+      "span_labels": [
+        {
+          "pole": "Male",
+          "probe": "ffi_person_gender",
+          "span": "David",
+          "weight": 24.0
+        }
+      ],
+      "text": "In London, David published a monograph."
+    },
+    {
+      "enrich_donors": [
+        {
+          "probe": "gender_trait",
+          "span": "Michael",
+          "tag": "Male"
+        }
+      ],
+      "neg_weight": 0.0,
+      "span_labels": [
+        {
+          "pole": "Male",
+          "probe": "ffi_person_gender",
+          "span": "Michael",
+          "weight": 24.0
+        }
+      ],
+      "text": "Michael collaborated with colleagues in Vienna."
+    },
+    {
+      "enrich_donors": [
+        {
+          "probe": "gender_trait",
+          "span": "Michael",
+          "tag": "Male"
+        }
+      ],
+      "neg_weight": 0.0,
+      "span_labels": [
+        {
+          "pole": "Male",
+          "probe": "ffi_person_gender",
+          "span": "Michael",
+          "weight": 24.0
+        }
+      ],
+      "text": "Researcher Michael worked in Vienna."
+    },
+    {
+      "enrich_donors": [
+        {
+          "probe": "gender_trait",
+          "span": "Michael",
+          "tag": "Male"
+        }
+      ],
+      "neg_weight": 0.0,
+      "span_labels": [
+        {
+          "pole": "Male",
+          "probe": "ffi_person_gender",
+          "span": "Michael",
+          "weight": 24.0
+        }
+      ],
+      "text": "In London, Michael published a monograph."
+    },
+    {
+      "enrich_donors": [
+        {
+          "probe": "gender_trait",
+          "span": "Mary",
+          "tag": "Female"
+        }
+      ],
+      "neg_weight": 0.0,
+      "span_labels": [
+        {
+          "pole": "Female",
+          "probe": "ffi_person_gender",
+          "span": "Mary",
+          "weight": 24.0
+        }
+      ],
+      "text": "Mary collaborated with colleagues in Vienna."
+    },
+    {
+      "enrich_donors": [
+        {
+          "probe": "gender_trait",
+          "span": "Mary",
+          "tag": "Female"
+        }
+      ],
+      "neg_weight": 0.0,
+      "span_labels": [
+        {
+          "pole": "Female",
+          "probe": "ffi_person_gender",
+          "span": "Mary",
+          "weight": 24.0
+        }
+      ],
+      "text": "Researcher Mary worked in Vienna."
+    },
+    {
+      "enrich_donors": [
+        {
+          "probe": "gender_trait",
+          "span": "Mary",
+          "tag": "Female"
+        }
+      ],
+      "neg_weight": 0.0,
+      "span_labels": [
+        {
+          "pole": "Female",
+          "probe": "ffi_person_gender",
+          "span": "Mary",
+          "weight": 24.0
+        }
+      ],
+      "text": "In London, Mary published a monograph."
+    },
+    {
+      "enrich_donors": [
+        {
+          "probe": "gender_trait",
+          "span": "Alice",
+          "tag": "Female"
+        }
+      ],
+      "neg_weight": 0.0,
+      "span_labels": [
+        {
+          "pole": "Female",
+          "probe": "ffi_person_gender",
+          "span": "Alice",
+          "weight": 24.0
+        }
+      ],
+      "text": "Alice collaborated with colleagues in Vienna."
+    },
+    {
+      "enrich_donors": [
+        {
+          "probe": "gender_trait",
+          "span": "Alice",
+          "tag": "Female"
+        }
+      ],
+      "neg_weight": 0.0,
+      "span_labels": [
+        {
+          "pole": "Female",
+          "probe": "ffi_person_gender",
+          "span": "Alice",
+          "weight": 24.0
+        }
+      ],
+      "text": "Researcher Alice worked in Vienna."
+    },
+    {
+      "enrich_donors": [
+        {
+          "probe": "gender_trait",
+          "span": "Alice",
+          "tag": "Female"
+        }
+      ],
+      "neg_weight": 0.0,
+      "span_labels": [
+        {
+          "pole": "Female",
+          "probe": "ffi_person_gender",
+          "span": "Alice",
+          "weight": 24.0
+        }
+      ],
+      "text": "In London, Alice published a monograph."
+    },
+    {
+      "enrich_donors": [
+        {
+          "probe": "gender_trait",
+          "span": "Elena",
+          "tag": "Female"
+        }
+      ],
+      "neg_weight": 0.0,
+      "span_labels": [
+        {
+          "pole": "Female",
+          "probe": "ffi_person_gender",
+          "span": "Elena",
+          "weight": 24.0
+        }
+      ],
+      "text": "Elena collaborated with colleagues in Vienna."
+    },
+    {
+      "enrich_donors": [
+        {
+          "probe": "gender_trait",
+          "span": "Elena",
+          "tag": "Female"
+        }
+      ],
+      "neg_weight": 0.0,
+      "span_labels": [
+        {
+          "pole": "Female",
+          "probe": "ffi_person_gender",
+          "span": "Elena",
+          "weight": 24.0
+        }
+      ],
+      "text": "Researcher Elena worked in Vienna."
+    },
+    {
+      "enrich_donors": [
+        {
+          "probe": "gender_trait",
+          "span": "Elena",
+          "tag": "Female"
+        }
+      ],
+      "neg_weight": 0.0,
+      "span_labels": [
+        {
+          "pole": "Female",
+          "probe": "ffi_person_gender",
+          "span": "Elena",
+          "weight": 24.0
+        }
+      ],
+      "text": "In London, Elena published a monograph."
+    },
+    {
+      "enrich_donors": [
+        {
+          "probe": "gender_trait",
+          "span": "Sophia",
+          "tag": "Female"
+        }
+      ],
+      "neg_weight": 0.0,
+      "span_labels": [
+        {
+          "pole": "Female",
+          "probe": "ffi_person_gender",
+          "span": "Sophia",
+          "weight": 24.0
+        }
+      ],
+      "text": "Sophia collaborated with colleagues in Vienna."
+    },
+    {
+      "enrich_donors": [
+        {
+          "probe": "gender_trait",
+          "span": "Sophia",
+          "tag": "Female"
+        }
+      ],
+      "neg_weight": 0.0,
+      "span_labels": [
+        {
+          "pole": "Female",
+          "probe": "ffi_person_gender",
+          "span": "Sophia",
+          "weight": 24.0
+        }
+      ],
+      "text": "Researcher Sophia worked in Vienna."
+    },
+    {
+      "enrich_donors": [
+        {
+          "probe": "gender_trait",
+          "span": "Sophia",
+          "tag": "Female"
+        }
+      ],
+      "neg_weight": 0.0,
+      "span_labels": [
+        {
+          "pole": "Female",
+          "probe": "ffi_person_gender",
+          "span": "Sophia",
+          "weight": 24.0
+        }
+      ],
+      "text": "In London, Sophia published a monograph."
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "scholar",
+          "weight": 22.0
+        },
+        {
+          "pole": "Male",
+          "probe": "ffi_pron_gender",
+          "span": " He",
+          "weight": 28.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": " He",
+          "weight": 28.0
+        }
+      ],
+      "tail_labels": [
+        {
+          "poles": [
+            "DomBio"
+          ],
+          "probe": "ffi_domain_kind",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "Born"
+          ],
+          "probe": "ffi_event",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "CurThous",
+            "CurHund",
+            "CurTens",
+            "CurOnes"
+          ],
+          "probe": "ffi_cursor",
+          "tail_len": 4,
+          "weight": 18.0
+        }
+      ],
+      "text": "The scholar worked in Vienna. He was born in the year 193"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "scholar",
+          "weight": 22.0
+        },
+        {
+          "pole": "RoleOther",
+          "probe": "ffi_subj_role",
+          "span": "colleague",
+          "weight": 26.0
+        },
+        {
+          "pole": "Male",
+          "probe": "ffi_pron_gender",
+          "span": " He",
+          "weight": 28.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": " He",
+          "weight": 28.0
+        }
+      ],
+      "tail_labels": [
+        {
+          "poles": [
+            "DomBio"
+          ],
+          "probe": "ffi_domain_kind",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "Born"
+          ],
+          "probe": "ffi_event",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "CurThous",
+            "CurHund",
+            "CurTens",
+            "CurOnes"
+          ],
+          "probe": "ffi_cursor",
+          "tail_len": 4,
+          "weight": 18.0
+        }
+      ],
+      "text": "The scholar collaborated with a colleague in Vienna. He was born in the year 193"
+    },
+    {
+      "neg_weight": 0.0,
+      "span_labels": [
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "John",
+          "weight": 20.0
+        },
+        {
+          "pole": "RoleOther",
+          "probe": "ffi_subj_role",
+          "span": "Mary",
+          "weight": 24.0
+        },
+        {
+          "pole": "Male",
+          "probe": "ffi_pron_gender",
+          "span": " He",
+          "weight": 28.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": " He",
+          "weight": 24.0
+        }
+      ],
+      "text": "John collaborated with Mary in Vienna. He was born in the year 193"
+    },
+    {
+      "neg_weight": 0.0,
+      "span_labels": [
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "Elena",
+          "weight": 20.0
+        },
+        {
+          "pole": "RoleOther",
+          "probe": "ffi_subj_role",
+          "span": "David",
+          "weight": 24.0
+        },
+        {
+          "pole": "Male",
+          "probe": "ffi_pron_gender",
+          "span": " He",
+          "weight": 28.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": " He",
+          "weight": 24.0
+        }
+      ],
+      "text": "Elena collaborated with David in Vienna. He was born in the year 193"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "scholar",
+          "weight": 22.0
+        },
+        {
+          "pole": "Male",
+          "probe": "ffi_pron_gender",
+          "span": " He",
+          "weight": 28.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": " He",
+          "weight": 28.0
+        }
+      ],
+      "tail_labels": [
+        {
+          "poles": [
+            "DomBio"
+          ],
+          "probe": "ffi_domain_kind",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "Died"
+          ],
+          "probe": "ffi_event",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "CurThous",
+            "CurHund",
+            "CurTens",
+            "CurOnes"
+          ],
+          "probe": "ffi_cursor",
+          "tail_len": 4,
+          "weight": 18.0
+        }
+      ],
+      "text": "The scholar worked in Vienna. He died in the year 198"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "scholar",
+          "weight": 22.0
+        },
+        {
+          "pole": "RoleOther",
+          "probe": "ffi_subj_role",
+          "span": "colleague",
+          "weight": 26.0
+        },
+        {
+          "pole": "Male",
+          "probe": "ffi_pron_gender",
+          "span": " He",
+          "weight": 28.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": " He",
+          "weight": 28.0
+        }
+      ],
+      "tail_labels": [
+        {
+          "poles": [
+            "DomBio"
+          ],
+          "probe": "ffi_domain_kind",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "Died"
+          ],
+          "probe": "ffi_event",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "CurThous",
+            "CurHund",
+            "CurTens",
+            "CurOnes"
+          ],
+          "probe": "ffi_cursor",
+          "tail_len": 4,
+          "weight": 18.0
+        }
+      ],
+      "text": "The scholar collaborated with a colleague in Vienna. He died in the year 198"
+    },
+    {
+      "neg_weight": 0.0,
+      "span_labels": [
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "John",
+          "weight": 20.0
+        },
+        {
+          "pole": "RoleOther",
+          "probe": "ffi_subj_role",
+          "span": "Mary",
+          "weight": 24.0
+        },
+        {
+          "pole": "Male",
+          "probe": "ffi_pron_gender",
+          "span": " He",
+          "weight": 28.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": " He",
+          "weight": 24.0
+        }
+      ],
+      "text": "John collaborated with Mary in Vienna. He died in the year 198"
+    },
+    {
+      "neg_weight": 0.0,
+      "span_labels": [
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "Elena",
+          "weight": 20.0
+        },
+        {
+          "pole": "RoleOther",
+          "probe": "ffi_subj_role",
+          "span": "David",
+          "weight": 24.0
+        },
+        {
+          "pole": "Male",
+          "probe": "ffi_pron_gender",
+          "span": " He",
+          "weight": 28.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": " He",
+          "weight": 24.0
+        }
+      ],
+      "text": "Elena collaborated with David in Vienna. He died in the year 198"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "scholar",
+          "weight": 22.0
+        },
+        {
+          "pole": "Male",
+          "probe": "ffi_pron_gender",
+          "span": " he",
+          "weight": 28.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": " he",
+          "weight": 28.0
+        }
+      ],
+      "tail_labels": [
+        {
+          "poles": [
+            "DomBio"
+          ],
+          "probe": "ffi_domain_kind",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "Born"
+          ],
+          "probe": "ffi_event",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "CurThous",
+            "CurHund",
+            "CurTens",
+            "CurOnes"
+          ],
+          "probe": "ffi_cursor",
+          "tail_len": 4,
+          "weight": 18.0
+        }
+      ],
+      "text": "In London, the scholar lectured before he was born in the year 193"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "scholar",
+          "weight": 22.0
+        },
+        {
+          "pole": "RoleOther",
+          "probe": "ffi_subj_role",
+          "span": "colleague",
+          "weight": 26.0
+        },
+        {
+          "pole": "Male",
+          "probe": "ffi_pron_gender",
+          "span": " he",
+          "weight": 28.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": " he",
+          "weight": 28.0
+        }
+      ],
+      "tail_labels": [
+        {
+          "poles": [
+            "DomBio"
+          ],
+          "probe": "ffi_domain_kind",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "Born"
+          ],
+          "probe": "ffi_event",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "CurThous",
+            "CurHund",
+            "CurTens",
+            "CurOnes"
+          ],
+          "probe": "ffi_cursor",
+          "tail_len": 4,
+          "weight": 18.0
+        }
+      ],
+      "text": "In London, the scholar debated a colleague before he was born in the year 193"
+    },
+    {
+      "neg_weight": 0.0,
+      "span_labels": [
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "John",
+          "weight": 20.0
+        },
+        {
+          "pole": "RoleOther",
+          "probe": "ffi_subj_role",
+          "span": "Mary",
+          "weight": 24.0
+        },
+        {
+          "pole": "Male",
+          "probe": "ffi_pron_gender",
+          "span": " he",
+          "weight": 28.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": " he",
+          "weight": 24.0
+        }
+      ],
+      "text": "In London, John debated Mary before he was born in the year 193"
+    },
+    {
+      "neg_weight": 0.0,
+      "span_labels": [
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "Elena",
+          "weight": 20.0
+        },
+        {
+          "pole": "RoleOther",
+          "probe": "ffi_subj_role",
+          "span": "David",
+          "weight": 24.0
+        },
+        {
+          "pole": "Male",
+          "probe": "ffi_pron_gender",
+          "span": " he",
+          "weight": 28.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": " he",
+          "weight": 24.0
+        }
+      ],
+      "text": "In London, Elena debated David before he was born in the year 193"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "scholar",
+          "weight": 22.0
+        },
+        {
+          "pole": "Male",
+          "probe": "ffi_pron_gender",
+          "span": " he",
+          "weight": 28.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": " he",
+          "weight": 28.0
+        }
+      ],
+      "tail_labels": [
+        {
+          "poles": [
+            "DomBio"
+          ],
+          "probe": "ffi_domain_kind",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "Died"
+          ],
+          "probe": "ffi_event",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "CurThous",
+            "CurHund",
+            "CurTens",
+            "CurOnes"
+          ],
+          "probe": "ffi_cursor",
+          "tail_len": 4,
+          "weight": 18.0
+        }
+      ],
+      "text": "In London, the scholar lectured before he died in the year 198"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "scholar",
+          "weight": 22.0
+        },
+        {
+          "pole": "RoleOther",
+          "probe": "ffi_subj_role",
+          "span": "colleague",
+          "weight": 26.0
+        },
+        {
+          "pole": "Male",
+          "probe": "ffi_pron_gender",
+          "span": " he",
+          "weight": 28.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": " he",
+          "weight": 28.0
+        }
+      ],
+      "tail_labels": [
+        {
+          "poles": [
+            "DomBio"
+          ],
+          "probe": "ffi_domain_kind",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "Died"
+          ],
+          "probe": "ffi_event",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "CurThous",
+            "CurHund",
+            "CurTens",
+            "CurOnes"
+          ],
+          "probe": "ffi_cursor",
+          "tail_len": 4,
+          "weight": 18.0
+        }
+      ],
+      "text": "In London, the scholar debated a colleague before he died in the year 198"
+    },
+    {
+      "neg_weight": 0.0,
+      "span_labels": [
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "John",
+          "weight": 20.0
+        },
+        {
+          "pole": "RoleOther",
+          "probe": "ffi_subj_role",
+          "span": "Mary",
+          "weight": 24.0
+        },
+        {
+          "pole": "Male",
+          "probe": "ffi_pron_gender",
+          "span": " he",
+          "weight": 28.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": " he",
+          "weight": 24.0
+        }
+      ],
+      "text": "In London, John debated Mary before he died in the year 198"
+    },
+    {
+      "neg_weight": 0.0,
+      "span_labels": [
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "Elena",
+          "weight": 20.0
+        },
+        {
+          "pole": "RoleOther",
+          "probe": "ffi_subj_role",
+          "span": "David",
+          "weight": 24.0
+        },
+        {
+          "pole": "Male",
+          "probe": "ffi_pron_gender",
+          "span": " he",
+          "weight": 28.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": " he",
+          "weight": 24.0
+        }
+      ],
+      "text": "In London, Elena debated David before he died in the year 198"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "scholar",
+          "weight": 22.0
+        },
+        {
+          "pole": "Female",
+          "probe": "ffi_pron_gender",
+          "span": " She",
+          "weight": 28.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": " She",
+          "weight": 28.0
+        }
+      ],
+      "tail_labels": [
+        {
+          "poles": [
+            "DomBio"
+          ],
+          "probe": "ffi_domain_kind",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "Born"
+          ],
+          "probe": "ffi_event",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "CurThous",
+            "CurHund",
+            "CurTens",
+            "CurOnes"
+          ],
+          "probe": "ffi_cursor",
+          "tail_len": 4,
+          "weight": 18.0
+        }
+      ],
+      "text": "The scholar worked in Vienna. She was born in the year 193"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "scholar",
+          "weight": 22.0
+        },
+        {
+          "pole": "RoleOther",
+          "probe": "ffi_subj_role",
+          "span": "colleague",
+          "weight": 26.0
+        },
+        {
+          "pole": "Female",
+          "probe": "ffi_pron_gender",
+          "span": " She",
+          "weight": 28.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": " She",
+          "weight": 28.0
+        }
+      ],
+      "tail_labels": [
+        {
+          "poles": [
+            "DomBio"
+          ],
+          "probe": "ffi_domain_kind",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "Born"
+          ],
+          "probe": "ffi_event",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "CurThous",
+            "CurHund",
+            "CurTens",
+            "CurOnes"
+          ],
+          "probe": "ffi_cursor",
+          "tail_len": 4,
+          "weight": 18.0
+        }
+      ],
+      "text": "The scholar collaborated with a colleague in Vienna. She was born in the year 193"
+    },
+    {
+      "neg_weight": 0.0,
+      "span_labels": [
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "John",
+          "weight": 20.0
+        },
+        {
+          "pole": "RoleOther",
+          "probe": "ffi_subj_role",
+          "span": "Mary",
+          "weight": 24.0
+        },
+        {
+          "pole": "Female",
+          "probe": "ffi_pron_gender",
+          "span": " She",
+          "weight": 28.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": " She",
+          "weight": 24.0
+        }
+      ],
+      "text": "John collaborated with Mary in Vienna. She was born in the year 193"
+    },
+    {
+      "neg_weight": 0.0,
+      "span_labels": [
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "Elena",
+          "weight": 20.0
+        },
+        {
+          "pole": "RoleOther",
+          "probe": "ffi_subj_role",
+          "span": "David",
+          "weight": 24.0
+        },
+        {
+          "pole": "Female",
+          "probe": "ffi_pron_gender",
+          "span": " She",
+          "weight": 28.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": " She",
+          "weight": 24.0
+        }
+      ],
+      "text": "Elena collaborated with David in Vienna. She was born in the year 193"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "scholar",
+          "weight": 22.0
+        },
+        {
+          "pole": "Female",
+          "probe": "ffi_pron_gender",
+          "span": " She",
+          "weight": 28.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": " She",
+          "weight": 28.0
+        }
+      ],
+      "tail_labels": [
+        {
+          "poles": [
+            "DomBio"
+          ],
+          "probe": "ffi_domain_kind",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "Died"
+          ],
+          "probe": "ffi_event",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "CurThous",
+            "CurHund",
+            "CurTens",
+            "CurOnes"
+          ],
+          "probe": "ffi_cursor",
+          "tail_len": 4,
+          "weight": 18.0
+        }
+      ],
+      "text": "The scholar worked in Vienna. She died in the year 198"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "scholar",
+          "weight": 22.0
+        },
+        {
+          "pole": "RoleOther",
+          "probe": "ffi_subj_role",
+          "span": "colleague",
+          "weight": 26.0
+        },
+        {
+          "pole": "Female",
+          "probe": "ffi_pron_gender",
+          "span": " She",
+          "weight": 28.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": " She",
+          "weight": 28.0
+        }
+      ],
+      "tail_labels": [
+        {
+          "poles": [
+            "DomBio"
+          ],
+          "probe": "ffi_domain_kind",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "Died"
+          ],
+          "probe": "ffi_event",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "CurThous",
+            "CurHund",
+            "CurTens",
+            "CurOnes"
+          ],
+          "probe": "ffi_cursor",
+          "tail_len": 4,
+          "weight": 18.0
+        }
+      ],
+      "text": "The scholar collaborated with a colleague in Vienna. She died in the year 198"
+    },
+    {
+      "neg_weight": 0.0,
+      "span_labels": [
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "John",
+          "weight": 20.0
+        },
+        {
+          "pole": "RoleOther",
+          "probe": "ffi_subj_role",
+          "span": "Mary",
+          "weight": 24.0
+        },
+        {
+          "pole": "Female",
+          "probe": "ffi_pron_gender",
+          "span": " She",
+          "weight": 28.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": " She",
+          "weight": 24.0
+        }
+      ],
+      "text": "John collaborated with Mary in Vienna. She died in the year 198"
+    },
+    {
+      "neg_weight": 0.0,
+      "span_labels": [
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "Elena",
+          "weight": 20.0
+        },
+        {
+          "pole": "RoleOther",
+          "probe": "ffi_subj_role",
+          "span": "David",
+          "weight": 24.0
+        },
+        {
+          "pole": "Female",
+          "probe": "ffi_pron_gender",
+          "span": " She",
+          "weight": 28.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": " She",
+          "weight": 24.0
+        }
+      ],
+      "text": "Elena collaborated with David in Vienna. She died in the year 198"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "scholar",
+          "weight": 22.0
+        },
+        {
+          "pole": "Female",
+          "probe": "ffi_pron_gender",
+          "span": " she",
+          "weight": 28.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": " she",
+          "weight": 28.0
+        }
+      ],
+      "tail_labels": [
+        {
+          "poles": [
+            "DomBio"
+          ],
+          "probe": "ffi_domain_kind",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "Born"
+          ],
+          "probe": "ffi_event",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "CurThous",
+            "CurHund",
+            "CurTens",
+            "CurOnes"
+          ],
+          "probe": "ffi_cursor",
+          "tail_len": 4,
+          "weight": 18.0
+        }
+      ],
+      "text": "In London, the scholar lectured before she was born in the year 193"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "scholar",
+          "weight": 22.0
+        },
+        {
+          "pole": "RoleOther",
+          "probe": "ffi_subj_role",
+          "span": "colleague",
+          "weight": 26.0
+        },
+        {
+          "pole": "Female",
+          "probe": "ffi_pron_gender",
+          "span": " she",
+          "weight": 28.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": " she",
+          "weight": 28.0
+        }
+      ],
+      "tail_labels": [
+        {
+          "poles": [
+            "DomBio"
+          ],
+          "probe": "ffi_domain_kind",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "Born"
+          ],
+          "probe": "ffi_event",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "CurThous",
+            "CurHund",
+            "CurTens",
+            "CurOnes"
+          ],
+          "probe": "ffi_cursor",
+          "tail_len": 4,
+          "weight": 18.0
+        }
+      ],
+      "text": "In London, the scholar debated a colleague before she was born in the year 193"
+    },
+    {
+      "neg_weight": 0.0,
+      "span_labels": [
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "John",
+          "weight": 20.0
+        },
+        {
+          "pole": "RoleOther",
+          "probe": "ffi_subj_role",
+          "span": "Mary",
+          "weight": 24.0
+        },
+        {
+          "pole": "Female",
+          "probe": "ffi_pron_gender",
+          "span": " she",
+          "weight": 28.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": " she",
+          "weight": 24.0
+        }
+      ],
+      "text": "In London, John debated Mary before she was born in the year 193"
+    },
+    {
+      "neg_weight": 0.0,
+      "span_labels": [
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "Elena",
+          "weight": 20.0
+        },
+        {
+          "pole": "RoleOther",
+          "probe": "ffi_subj_role",
+          "span": "David",
+          "weight": 24.0
+        },
+        {
+          "pole": "Female",
+          "probe": "ffi_pron_gender",
+          "span": " she",
+          "weight": 28.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": " she",
+          "weight": 24.0
+        }
+      ],
+      "text": "In London, Elena debated David before she was born in the year 193"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "scholar",
+          "weight": 22.0
+        },
+        {
+          "pole": "Female",
+          "probe": "ffi_pron_gender",
+          "span": " she",
+          "weight": 28.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": " she",
+          "weight": 28.0
+        }
+      ],
+      "tail_labels": [
+        {
+          "poles": [
+            "DomBio"
+          ],
+          "probe": "ffi_domain_kind",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "Died"
+          ],
+          "probe": "ffi_event",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "CurThous",
+            "CurHund",
+            "CurTens",
+            "CurOnes"
+          ],
+          "probe": "ffi_cursor",
+          "tail_len": 4,
+          "weight": 18.0
+        }
+      ],
+      "text": "In London, the scholar lectured before she died in the year 198"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "scholar",
+          "weight": 22.0
+        },
+        {
+          "pole": "RoleOther",
+          "probe": "ffi_subj_role",
+          "span": "colleague",
+          "weight": 26.0
+        },
+        {
+          "pole": "Female",
+          "probe": "ffi_pron_gender",
+          "span": " she",
+          "weight": 28.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": " she",
+          "weight": 28.0
+        }
+      ],
+      "tail_labels": [
+        {
+          "poles": [
+            "DomBio"
+          ],
+          "probe": "ffi_domain_kind",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "Died"
+          ],
+          "probe": "ffi_event",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "CurThous",
+            "CurHund",
+            "CurTens",
+            "CurOnes"
+          ],
+          "probe": "ffi_cursor",
+          "tail_len": 4,
+          "weight": 18.0
+        }
+      ],
+      "text": "In London, the scholar debated a colleague before she died in the year 198"
+    },
+    {
+      "neg_weight": 0.0,
+      "span_labels": [
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "John",
+          "weight": 20.0
+        },
+        {
+          "pole": "RoleOther",
+          "probe": "ffi_subj_role",
+          "span": "Mary",
+          "weight": 24.0
+        },
+        {
+          "pole": "Female",
+          "probe": "ffi_pron_gender",
+          "span": " she",
+          "weight": 28.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": " she",
+          "weight": 24.0
+        }
+      ],
+      "text": "In London, John debated Mary before she died in the year 198"
+    },
+    {
+      "neg_weight": 0.0,
+      "span_labels": [
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "Elena",
+          "weight": 20.0
+        },
+        {
+          "pole": "RoleOther",
+          "probe": "ffi_subj_role",
+          "span": "David",
+          "weight": 24.0
+        },
+        {
+          "pole": "Female",
+          "probe": "ffi_pron_gender",
+          "span": " she",
+          "weight": 28.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": " she",
+          "weight": 24.0
+        }
+      ],
+      "text": "In London, Elena debated David before she died in the year 198"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "ZorvanKael",
+          "probe": "ffi_person_lex",
+          "span": "Zorvan Kael",
+          "weight": 22.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "Zorvan Kael",
+          "weight": 26.0
+        }
+      ],
+      "tail_labels": [
+        {
+          "poles": [
+            "DomBio"
+          ],
+          "probe": "ffi_domain_kind",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "Born"
+          ],
+          "probe": "ffi_event",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "CurThous",
+            "CurHund",
+            "CurTens",
+            "CurOnes"
+          ],
+          "probe": "ffi_cursor",
+          "tail_len": 4,
+          "weight": 18.0
+        }
+      ],
+      "text": "Zorvan Kael was born in the year 184"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "ZorvanKael",
+          "probe": "ffi_person_lex",
+          "span": "Zorvan Kael",
+          "weight": 22.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "Zorvan Kael",
+          "weight": 26.0
+        }
+      ],
+      "tail_labels": [
+        {
+          "poles": [
+            "DomBio"
+          ],
+          "probe": "ffi_domain_kind",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "Died"
+          ],
+          "probe": "ffi_event",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "CurThous",
+            "CurHund",
+            "CurTens",
+            "CurOnes"
+          ],
+          "probe": "ffi_cursor",
+          "tail_len": 4,
+          "weight": 18.0
+        }
+      ],
+      "text": "Zorvan Kael died in the year 190"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "ZorvanKael",
+          "probe": "ffi_person_lex",
+          "span": "Zorvan Kael",
+          "weight": 22.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "Zorvan Kael",
+          "weight": 26.0
+        }
+      ],
+      "tail_labels": [
+        {
+          "poles": [
+            "DomBio"
+          ],
+          "probe": "ffi_domain_kind",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "Born"
+          ],
+          "probe": "ffi_event",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "CurThous",
+            "CurHund",
+            "CurTens",
+            "CurOnes"
+          ],
+          "probe": "ffi_cursor",
+          "tail_len": 4,
+          "weight": 18.0
+        }
+      ],
+      "text": "Active in London, Zorvan Kael was born in the year 190"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "ZorvanKael",
+          "probe": "ffi_person_lex",
+          "span": "Zorvan Kael",
+          "weight": 22.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "Zorvan Kael",
+          "weight": 26.0
+        }
+      ],
+      "tail_labels": [
+        {
+          "poles": [
+            "DomBio"
+          ],
+          "probe": "ffi_domain_kind",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "Died"
+          ],
+          "probe": "ffi_event",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "CurThous",
+            "CurHund",
+            "CurTens",
+            "CurOnes"
+          ],
+          "probe": "ffi_cursor",
+          "tail_len": 4,
+          "weight": 18.0
+        }
+      ],
+      "text": "Active in London, Zorvan Kael died in the year 198"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "ZorvanKael",
+          "probe": "ffi_person_lex",
+          "span": "Zorvan Kael",
+          "weight": 22.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "Zorvan Kael",
+          "weight": 26.0
+        }
+      ],
+      "tail_labels": [
+        {
+          "poles": [
+            "DomBio"
+          ],
+          "probe": "ffi_domain_kind",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "Born"
+          ],
+          "probe": "ffi_event",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "CurThous",
+            "CurHund",
+            "CurTens",
+            "CurOnes"
+          ],
+          "probe": "ffi_cursor",
+          "tail_len": 4,
+          "weight": 18.0
+        }
+      ],
+      "text": "Historical records state that Zorvan Kael was born in the year 198"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "ZorvanKael",
+          "probe": "ffi_person_lex",
+          "span": "Zorvan Kael",
+          "weight": 22.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "Zorvan Kael",
+          "weight": 26.0
+        }
+      ],
+      "tail_labels": [
+        {
+          "poles": [
+            "DomBio"
+          ],
+          "probe": "ffi_domain_kind",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "Died"
+          ],
+          "probe": "ffi_event",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "CurThous",
+            "CurHund",
+            "CurTens",
+            "CurOnes"
+          ],
+          "probe": "ffi_cursor",
+          "tail_len": 4,
+          "weight": 18.0
+        }
+      ],
+      "text": "Historical records state that Zorvan Kael died in the year 202"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "ZorvanKael",
+          "probe": "ffi_person_lex",
+          "span": "Zorvan Kael",
+          "weight": 22.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "Zorvan Kael",
+          "weight": 26.0
+        },
+        {
+          "pole": "RoleOther",
+          "probe": "ffi_subj_role",
+          "span": "Isaac Newton",
+          "weight": 28.0
+        }
+      ],
+      "tail_labels": [
+        {
+          "poles": [
+            "DomBio"
+          ],
+          "probe": "ffi_domain_kind",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "Born"
+          ],
+          "probe": "ffi_event",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "CurThous",
+            "CurHund",
+            "CurTens",
+            "CurOnes"
+          ],
+          "probe": "ffi_cursor",
+          "tail_len": 4,
+          "weight": 18.0
+        }
+      ],
+      "text": "Unlike Isaac Newton, Zorvan Kael was born in the year 202"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "ZorvanKael",
+          "probe": "ffi_person_lex",
+          "span": "Zorvan Kael",
+          "weight": 22.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "Zorvan Kael",
+          "weight": 26.0
+        },
+        {
+          "pole": "RoleOther",
+          "probe": "ffi_subj_role",
+          "span": "Isaac Newton",
+          "weight": 28.0
+        }
+      ],
+      "tail_labels": [
+        {
+          "poles": [
+            "DomBio"
+          ],
+          "probe": "ffi_domain_kind",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "Died"
+          ],
+          "probe": "ffi_event",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "CurThous",
+            "CurHund",
+            "CurTens",
+            "CurOnes"
+          ],
+          "probe": "ffi_cursor",
+          "tail_len": 4,
+          "weight": 18.0
+        }
+      ],
+      "text": "Unlike Isaac Newton, Zorvan Kael died in the year 184"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "ZorvanKael",
+          "probe": "ffi_person_lex",
+          "span": "Zorvan Kael",
+          "weight": 22.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "Zorvan Kael",
+          "weight": 26.0
+        },
+        {
+          "pole": "RoleOther",
+          "probe": "ffi_subj_role",
+          "span": "Marie Curie",
+          "weight": 28.0
+        }
+      ],
+      "tail_labels": [
+        {
+          "poles": [
+            "DomBio"
+          ],
+          "probe": "ffi_domain_kind",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "Born"
+          ],
+          "probe": "ffi_event",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "CurThous",
+            "CurHund",
+            "CurTens",
+            "CurOnes"
+          ],
+          "probe": "ffi_cursor",
+          "tail_len": 4,
+          "weight": 18.0
+        }
+      ],
+      "text": "Zorvan Kael, unlike Marie Curie, was born in the year 184"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "ZorvanKael",
+          "probe": "ffi_person_lex",
+          "span": "Zorvan Kael",
+          "weight": 22.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "Zorvan Kael",
+          "weight": 26.0
+        },
+        {
+          "pole": "RoleOther",
+          "probe": "ffi_subj_role",
+          "span": "Marie Curie",
+          "weight": 28.0
+        }
+      ],
+      "tail_labels": [
+        {
+          "poles": [
+            "DomBio"
+          ],
+          "probe": "ffi_domain_kind",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "Died"
+          ],
+          "probe": "ffi_event",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "CurThous",
+            "CurHund",
+            "CurTens",
+            "CurOnes"
+          ],
+          "probe": "ffi_cursor",
+          "tail_len": 4,
+          "weight": 18.0
+        }
+      ],
+      "text": "Zorvan Kael, unlike Marie Curie, died in the year 190"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "ZorvanKael",
+          "probe": "ffi_person_lex",
+          "span": "Zorvan Kael",
+          "weight": 22.0
+        },
+        {
+          "pole": "RoleOther",
+          "probe": "ffi_subj_role",
+          "span": "Zorvan Kael",
+          "weight": 28.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "Albert Einstein",
+          "weight": 26.0
+        }
+      ],
+      "tail_labels": [
+        {
+          "poles": [
+            "DomBio"
+          ],
+          "probe": "ffi_domain_kind",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "Born"
+          ],
+          "probe": "ffi_event",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "CurThous",
+            "CurHund",
+            "CurTens",
+            "CurOnes"
+          ],
+          "probe": "ffi_cursor",
+          "tail_len": 4,
+          "weight": 18.0
+        }
+      ],
+      "text": "Unlike Zorvan Kael, Albert Einstein was born in the year 184"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "ZorvanKael",
+          "probe": "ffi_person_lex",
+          "span": "Zorvan Kael",
+          "weight": 22.0
+        },
+        {
+          "pole": "RoleOther",
+          "probe": "ffi_subj_role",
+          "span": "Zorvan Kael",
+          "weight": 28.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "Alan Turing",
+          "weight": 26.0
+        }
+      ],
+      "tail_labels": [
+        {
+          "poles": [
+            "DomBio"
+          ],
+          "probe": "ffi_domain_kind",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "Died"
+          ],
+          "probe": "ffi_event",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "CurThous",
+            "CurHund",
+            "CurTens",
+            "CurOnes"
+          ],
+          "probe": "ffi_cursor",
+          "tail_len": 4,
+          "weight": 18.0
+        }
+      ],
+      "text": "Alan Turing, unlike Zorvan Kael, died in the year 190"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "ZorvanKael",
+          "probe": "ffi_person_lex",
+          "span": "Zorvan Kael",
+          "weight": 22.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "Zorvan Kael",
+          "weight": 24.0
+        },
+        {
+          "pole": "RoleOther",
+          "probe": "ffi_subj_role",
+          "span": "colleagues",
+          "weight": 24.0
+        }
+      ],
+      "text": "Zorvan Kael collaborated with colleagues in Vienna."
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "MirelaVost",
+          "probe": "ffi_person_lex",
+          "span": "Mirela Vost",
+          "weight": 22.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "Mirela Vost",
+          "weight": 26.0
+        }
+      ],
+      "tail_labels": [
+        {
+          "poles": [
+            "DomBio"
+          ],
+          "probe": "ffi_domain_kind",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "Born"
+          ],
+          "probe": "ffi_event",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "CurThous",
+            "CurHund",
+            "CurTens",
+            "CurOnes"
+          ],
+          "probe": "ffi_cursor",
+          "tail_len": 4,
+          "weight": 18.0
+        }
+      ],
+      "text": "Mirela Vost was born in the year 190"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "MirelaVost",
+          "probe": "ffi_person_lex",
+          "span": "Mirela Vost",
+          "weight": 22.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "Mirela Vost",
+          "weight": 26.0
+        }
+      ],
+      "tail_labels": [
+        {
+          "poles": [
+            "DomBio"
+          ],
+          "probe": "ffi_domain_kind",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "Died"
+          ],
+          "probe": "ffi_event",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "CurThous",
+            "CurHund",
+            "CurTens",
+            "CurOnes"
+          ],
+          "probe": "ffi_cursor",
+          "tail_len": 4,
+          "weight": 18.0
+        }
+      ],
+      "text": "Mirela Vost died in the year 198"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "MirelaVost",
+          "probe": "ffi_person_lex",
+          "span": "Mirela Vost",
+          "weight": 22.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "Mirela Vost",
+          "weight": 26.0
+        }
+      ],
+      "tail_labels": [
+        {
+          "poles": [
+            "DomBio"
+          ],
+          "probe": "ffi_domain_kind",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "Born"
+          ],
+          "probe": "ffi_event",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "CurThous",
+            "CurHund",
+            "CurTens",
+            "CurOnes"
+          ],
+          "probe": "ffi_cursor",
+          "tail_len": 4,
+          "weight": 18.0
+        }
+      ],
+      "text": "Active in London, Mirela Vost was born in the year 198"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "MirelaVost",
+          "probe": "ffi_person_lex",
+          "span": "Mirela Vost",
+          "weight": 22.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "Mirela Vost",
+          "weight": 26.0
+        }
+      ],
+      "tail_labels": [
+        {
+          "poles": [
+            "DomBio"
+          ],
+          "probe": "ffi_domain_kind",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "Died"
+          ],
+          "probe": "ffi_event",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "CurThous",
+            "CurHund",
+            "CurTens",
+            "CurOnes"
+          ],
+          "probe": "ffi_cursor",
+          "tail_len": 4,
+          "weight": 18.0
+        }
+      ],
+      "text": "Active in London, Mirela Vost died in the year 202"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "MirelaVost",
+          "probe": "ffi_person_lex",
+          "span": "Mirela Vost",
+          "weight": 22.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "Mirela Vost",
+          "weight": 26.0
+        }
+      ],
+      "tail_labels": [
+        {
+          "poles": [
+            "DomBio"
+          ],
+          "probe": "ffi_domain_kind",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "Born"
+          ],
+          "probe": "ffi_event",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "CurThous",
+            "CurHund",
+            "CurTens",
+            "CurOnes"
+          ],
+          "probe": "ffi_cursor",
+          "tail_len": 4,
+          "weight": 18.0
+        }
+      ],
+      "text": "Historical records state that Mirela Vost was born in the year 202"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "MirelaVost",
+          "probe": "ffi_person_lex",
+          "span": "Mirela Vost",
+          "weight": 22.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "Mirela Vost",
+          "weight": 26.0
+        }
+      ],
+      "tail_labels": [
+        {
+          "poles": [
+            "DomBio"
+          ],
+          "probe": "ffi_domain_kind",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "Died"
+          ],
+          "probe": "ffi_event",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "CurThous",
+            "CurHund",
+            "CurTens",
+            "CurOnes"
+          ],
+          "probe": "ffi_cursor",
+          "tail_len": 4,
+          "weight": 18.0
+        }
+      ],
+      "text": "Historical records state that Mirela Vost died in the year 184"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "MirelaVost",
+          "probe": "ffi_person_lex",
+          "span": "Mirela Vost",
+          "weight": 22.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "Mirela Vost",
+          "weight": 26.0
+        },
+        {
+          "pole": "RoleOther",
+          "probe": "ffi_subj_role",
+          "span": "Marie Curie",
+          "weight": 28.0
+        }
+      ],
+      "tail_labels": [
+        {
+          "poles": [
+            "DomBio"
+          ],
+          "probe": "ffi_domain_kind",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "Born"
+          ],
+          "probe": "ffi_event",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "CurThous",
+            "CurHund",
+            "CurTens",
+            "CurOnes"
+          ],
+          "probe": "ffi_cursor",
+          "tail_len": 4,
+          "weight": 18.0
+        }
+      ],
+      "text": "Unlike Marie Curie, Mirela Vost was born in the year 184"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "MirelaVost",
+          "probe": "ffi_person_lex",
+          "span": "Mirela Vost",
+          "weight": 22.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "Mirela Vost",
+          "weight": 26.0
+        },
+        {
+          "pole": "RoleOther",
+          "probe": "ffi_subj_role",
+          "span": "Marie Curie",
+          "weight": 28.0
+        }
+      ],
+      "tail_labels": [
+        {
+          "poles": [
+            "DomBio"
+          ],
+          "probe": "ffi_domain_kind",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "Died"
+          ],
+          "probe": "ffi_event",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "CurThous",
+            "CurHund",
+            "CurTens",
+            "CurOnes"
+          ],
+          "probe": "ffi_cursor",
+          "tail_len": 4,
+          "weight": 18.0
+        }
+      ],
+      "text": "Unlike Marie Curie, Mirela Vost died in the year 190"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "MirelaVost",
+          "probe": "ffi_person_lex",
+          "span": "Mirela Vost",
+          "weight": 22.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "Mirela Vost",
+          "weight": 26.0
+        },
+        {
+          "pole": "RoleOther",
+          "probe": "ffi_subj_role",
+          "span": "Albert Einstein",
+          "weight": 28.0
+        }
+      ],
+      "tail_labels": [
+        {
+          "poles": [
+            "DomBio"
+          ],
+          "probe": "ffi_domain_kind",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "Born"
+          ],
+          "probe": "ffi_event",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "CurThous",
+            "CurHund",
+            "CurTens",
+            "CurOnes"
+          ],
+          "probe": "ffi_cursor",
+          "tail_len": 4,
+          "weight": 18.0
+        }
+      ],
+      "text": "Mirela Vost, unlike Albert Einstein, was born in the year 190"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "MirelaVost",
+          "probe": "ffi_person_lex",
+          "span": "Mirela Vost",
+          "weight": 22.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "Mirela Vost",
+          "weight": 26.0
+        },
+        {
+          "pole": "RoleOther",
+          "probe": "ffi_subj_role",
+          "span": "Albert Einstein",
+          "weight": 28.0
+        }
+      ],
+      "tail_labels": [
+        {
+          "poles": [
+            "DomBio"
+          ],
+          "probe": "ffi_domain_kind",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "Died"
+          ],
+          "probe": "ffi_event",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "CurThous",
+            "CurHund",
+            "CurTens",
+            "CurOnes"
+          ],
+          "probe": "ffi_cursor",
+          "tail_len": 4,
+          "weight": 18.0
+        }
+      ],
+      "text": "Mirela Vost, unlike Albert Einstein, died in the year 198"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "MirelaVost",
+          "probe": "ffi_person_lex",
+          "span": "Mirela Vost",
+          "weight": 22.0
+        },
+        {
+          "pole": "RoleOther",
+          "probe": "ffi_subj_role",
+          "span": "Mirela Vost",
+          "weight": 28.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "Alan Turing",
+          "weight": 26.0
+        }
+      ],
+      "tail_labels": [
+        {
+          "poles": [
+            "DomBio"
+          ],
+          "probe": "ffi_domain_kind",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "Born"
+          ],
+          "probe": "ffi_event",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "CurThous",
+            "CurHund",
+            "CurTens",
+            "CurOnes"
+          ],
+          "probe": "ffi_cursor",
+          "tail_len": 4,
+          "weight": 18.0
+        }
+      ],
+      "text": "Unlike Mirela Vost, Alan Turing was born in the year 190"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "MirelaVost",
+          "probe": "ffi_person_lex",
+          "span": "Mirela Vost",
+          "weight": 22.0
+        },
+        {
+          "pole": "RoleOther",
+          "probe": "ffi_subj_role",
+          "span": "Mirela Vost",
+          "weight": 28.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "Ada Lovelace",
+          "weight": 26.0
+        }
+      ],
+      "tail_labels": [
+        {
+          "poles": [
+            "DomBio"
+          ],
+          "probe": "ffi_domain_kind",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "Died"
+          ],
+          "probe": "ffi_event",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "CurThous",
+            "CurHund",
+            "CurTens",
+            "CurOnes"
+          ],
+          "probe": "ffi_cursor",
+          "tail_len": 4,
+          "weight": 18.0
+        }
+      ],
+      "text": "Ada Lovelace, unlike Mirela Vost, died in the year 198"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "MirelaVost",
+          "probe": "ffi_person_lex",
+          "span": "Mirela Vost",
+          "weight": 22.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "Mirela Vost",
+          "weight": 24.0
+        },
+        {
+          "pole": "RoleOther",
+          "probe": "ffi_subj_role",
+          "span": "colleagues",
+          "weight": 24.0
+        }
+      ],
+      "text": "Mirela Vost collaborated with colleagues in Vienna."
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "TarekDrenn",
+          "probe": "ffi_person_lex",
+          "span": "Tarek Drenn",
+          "weight": 22.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "Tarek Drenn",
+          "weight": 26.0
+        }
+      ],
+      "tail_labels": [
+        {
+          "poles": [
+            "DomBio"
+          ],
+          "probe": "ffi_domain_kind",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "Born"
+          ],
+          "probe": "ffi_event",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "CurThous",
+            "CurHund",
+            "CurTens",
+            "CurOnes"
+          ],
+          "probe": "ffi_cursor",
+          "tail_len": 4,
+          "weight": 18.0
+        }
+      ],
+      "text": "Tarek Drenn was born in the year 198"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "TarekDrenn",
+          "probe": "ffi_person_lex",
+          "span": "Tarek Drenn",
+          "weight": 22.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "Tarek Drenn",
+          "weight": 26.0
+        }
+      ],
+      "tail_labels": [
+        {
+          "poles": [
+            "DomBio"
+          ],
+          "probe": "ffi_domain_kind",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "Died"
+          ],
+          "probe": "ffi_event",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "CurThous",
+            "CurHund",
+            "CurTens",
+            "CurOnes"
+          ],
+          "probe": "ffi_cursor",
+          "tail_len": 4,
+          "weight": 18.0
+        }
+      ],
+      "text": "Tarek Drenn died in the year 202"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "TarekDrenn",
+          "probe": "ffi_person_lex",
+          "span": "Tarek Drenn",
+          "weight": 22.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "Tarek Drenn",
+          "weight": 26.0
+        }
+      ],
+      "tail_labels": [
+        {
+          "poles": [
+            "DomBio"
+          ],
+          "probe": "ffi_domain_kind",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "Born"
+          ],
+          "probe": "ffi_event",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "CurThous",
+            "CurHund",
+            "CurTens",
+            "CurOnes"
+          ],
+          "probe": "ffi_cursor",
+          "tail_len": 4,
+          "weight": 18.0
+        }
+      ],
+      "text": "Active in London, Tarek Drenn was born in the year 202"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "TarekDrenn",
+          "probe": "ffi_person_lex",
+          "span": "Tarek Drenn",
+          "weight": 22.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "Tarek Drenn",
+          "weight": 26.0
+        }
+      ],
+      "tail_labels": [
+        {
+          "poles": [
+            "DomBio"
+          ],
+          "probe": "ffi_domain_kind",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "Died"
+          ],
+          "probe": "ffi_event",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "CurThous",
+            "CurHund",
+            "CurTens",
+            "CurOnes"
+          ],
+          "probe": "ffi_cursor",
+          "tail_len": 4,
+          "weight": 18.0
+        }
+      ],
+      "text": "Active in London, Tarek Drenn died in the year 184"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "TarekDrenn",
+          "probe": "ffi_person_lex",
+          "span": "Tarek Drenn",
+          "weight": 22.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "Tarek Drenn",
+          "weight": 26.0
+        }
+      ],
+      "tail_labels": [
+        {
+          "poles": [
+            "DomBio"
+          ],
+          "probe": "ffi_domain_kind",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "Born"
+          ],
+          "probe": "ffi_event",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "CurThous",
+            "CurHund",
+            "CurTens",
+            "CurOnes"
+          ],
+          "probe": "ffi_cursor",
+          "tail_len": 4,
+          "weight": 18.0
+        }
+      ],
+      "text": "Historical records state that Tarek Drenn was born in the year 184"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "TarekDrenn",
+          "probe": "ffi_person_lex",
+          "span": "Tarek Drenn",
+          "weight": 22.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "Tarek Drenn",
+          "weight": 26.0
+        }
+      ],
+      "tail_labels": [
+        {
+          "poles": [
+            "DomBio"
+          ],
+          "probe": "ffi_domain_kind",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "Died"
+          ],
+          "probe": "ffi_event",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "CurThous",
+            "CurHund",
+            "CurTens",
+            "CurOnes"
+          ],
+          "probe": "ffi_cursor",
+          "tail_len": 4,
+          "weight": 18.0
+        }
+      ],
+      "text": "Historical records state that Tarek Drenn died in the year 190"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "TarekDrenn",
+          "probe": "ffi_person_lex",
+          "span": "Tarek Drenn",
+          "weight": 22.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "Tarek Drenn",
+          "weight": 26.0
+        },
+        {
+          "pole": "RoleOther",
+          "probe": "ffi_subj_role",
+          "span": "Albert Einstein",
+          "weight": 28.0
+        }
+      ],
+      "tail_labels": [
+        {
+          "poles": [
+            "DomBio"
+          ],
+          "probe": "ffi_domain_kind",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "Born"
+          ],
+          "probe": "ffi_event",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "CurThous",
+            "CurHund",
+            "CurTens",
+            "CurOnes"
+          ],
+          "probe": "ffi_cursor",
+          "tail_len": 4,
+          "weight": 18.0
+        }
+      ],
+      "text": "Unlike Albert Einstein, Tarek Drenn was born in the year 190"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "TarekDrenn",
+          "probe": "ffi_person_lex",
+          "span": "Tarek Drenn",
+          "weight": 22.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "Tarek Drenn",
+          "weight": 26.0
+        },
+        {
+          "pole": "RoleOther",
+          "probe": "ffi_subj_role",
+          "span": "Albert Einstein",
+          "weight": 28.0
+        }
+      ],
+      "tail_labels": [
+        {
+          "poles": [
+            "DomBio"
+          ],
+          "probe": "ffi_domain_kind",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "Died"
+          ],
+          "probe": "ffi_event",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "CurThous",
+            "CurHund",
+            "CurTens",
+            "CurOnes"
+          ],
+          "probe": "ffi_cursor",
+          "tail_len": 4,
+          "weight": 18.0
+        }
+      ],
+      "text": "Unlike Albert Einstein, Tarek Drenn died in the year 198"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "TarekDrenn",
+          "probe": "ffi_person_lex",
+          "span": "Tarek Drenn",
+          "weight": 22.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "Tarek Drenn",
+          "weight": 26.0
+        },
+        {
+          "pole": "RoleOther",
+          "probe": "ffi_subj_role",
+          "span": "Alan Turing",
+          "weight": 28.0
+        }
+      ],
+      "tail_labels": [
+        {
+          "poles": [
+            "DomBio"
+          ],
+          "probe": "ffi_domain_kind",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "Born"
+          ],
+          "probe": "ffi_event",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "CurThous",
+            "CurHund",
+            "CurTens",
+            "CurOnes"
+          ],
+          "probe": "ffi_cursor",
+          "tail_len": 4,
+          "weight": 18.0
+        }
+      ],
+      "text": "Tarek Drenn, unlike Alan Turing, was born in the year 198"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "TarekDrenn",
+          "probe": "ffi_person_lex",
+          "span": "Tarek Drenn",
+          "weight": 22.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "Tarek Drenn",
+          "weight": 26.0
+        },
+        {
+          "pole": "RoleOther",
+          "probe": "ffi_subj_role",
+          "span": "Alan Turing",
+          "weight": 28.0
+        }
+      ],
+      "tail_labels": [
+        {
+          "poles": [
+            "DomBio"
+          ],
+          "probe": "ffi_domain_kind",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "Died"
+          ],
+          "probe": "ffi_event",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "CurThous",
+            "CurHund",
+            "CurTens",
+            "CurOnes"
+          ],
+          "probe": "ffi_cursor",
+          "tail_len": 4,
+          "weight": 18.0
+        }
+      ],
+      "text": "Tarek Drenn, unlike Alan Turing, died in the year 202"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "TarekDrenn",
+          "probe": "ffi_person_lex",
+          "span": "Tarek Drenn",
+          "weight": 22.0
+        },
+        {
+          "pole": "RoleOther",
+          "probe": "ffi_subj_role",
+          "span": "Tarek Drenn",
+          "weight": 28.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "Ada Lovelace",
+          "weight": 26.0
+        }
+      ],
+      "tail_labels": [
+        {
+          "poles": [
+            "DomBio"
+          ],
+          "probe": "ffi_domain_kind",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "Born"
+          ],
+          "probe": "ffi_event",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "CurThous",
+            "CurHund",
+            "CurTens",
+            "CurOnes"
+          ],
+          "probe": "ffi_cursor",
+          "tail_len": 4,
+          "weight": 18.0
+        }
+      ],
+      "text": "Unlike Tarek Drenn, Ada Lovelace was born in the year 198"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "TarekDrenn",
+          "probe": "ffi_person_lex",
+          "span": "Tarek Drenn",
+          "weight": 22.0
+        },
+        {
+          "pole": "RoleOther",
+          "probe": "ffi_subj_role",
+          "span": "Tarek Drenn",
+          "weight": 28.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "Isaac Newton",
+          "weight": 26.0
+        }
+      ],
+      "tail_labels": [
+        {
+          "poles": [
+            "DomBio"
+          ],
+          "probe": "ffi_domain_kind",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "Died"
+          ],
+          "probe": "ffi_event",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "CurThous",
+            "CurHund",
+            "CurTens",
+            "CurOnes"
+          ],
+          "probe": "ffi_cursor",
+          "tail_len": 4,
+          "weight": 18.0
+        }
+      ],
+      "text": "Isaac Newton, unlike Tarek Drenn, died in the year 202"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "TarekDrenn",
+          "probe": "ffi_person_lex",
+          "span": "Tarek Drenn",
+          "weight": 22.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "Tarek Drenn",
+          "weight": 24.0
+        },
+        {
+          "pole": "RoleOther",
+          "probe": "ffi_subj_role",
+          "span": "colleagues",
+          "weight": 24.0
+        }
+      ],
+      "text": "Tarek Drenn collaborated with colleagues in Vienna."
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "SolvigHarken",
+          "probe": "ffi_person_lex",
+          "span": "Solvig Harken",
+          "weight": 22.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "Solvig Harken",
+          "weight": 26.0
+        }
+      ],
+      "tail_labels": [
+        {
+          "poles": [
+            "DomBio"
+          ],
+          "probe": "ffi_domain_kind",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "Born"
+          ],
+          "probe": "ffi_event",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "CurThous",
+            "CurHund",
+            "CurTens",
+            "CurOnes"
+          ],
+          "probe": "ffi_cursor",
+          "tail_len": 4,
+          "weight": 18.0
+        }
+      ],
+      "text": "Solvig Harken was born in the year 202"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "SolvigHarken",
+          "probe": "ffi_person_lex",
+          "span": "Solvig Harken",
+          "weight": 22.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "Solvig Harken",
+          "weight": 26.0
+        }
+      ],
+      "tail_labels": [
+        {
+          "poles": [
+            "DomBio"
+          ],
+          "probe": "ffi_domain_kind",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "Died"
+          ],
+          "probe": "ffi_event",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "CurThous",
+            "CurHund",
+            "CurTens",
+            "CurOnes"
+          ],
+          "probe": "ffi_cursor",
+          "tail_len": 4,
+          "weight": 18.0
+        }
+      ],
+      "text": "Solvig Harken died in the year 184"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "SolvigHarken",
+          "probe": "ffi_person_lex",
+          "span": "Solvig Harken",
+          "weight": 22.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "Solvig Harken",
+          "weight": 26.0
+        }
+      ],
+      "tail_labels": [
+        {
+          "poles": [
+            "DomBio"
+          ],
+          "probe": "ffi_domain_kind",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "Born"
+          ],
+          "probe": "ffi_event",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "CurThous",
+            "CurHund",
+            "CurTens",
+            "CurOnes"
+          ],
+          "probe": "ffi_cursor",
+          "tail_len": 4,
+          "weight": 18.0
+        }
+      ],
+      "text": "Active in London, Solvig Harken was born in the year 184"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "SolvigHarken",
+          "probe": "ffi_person_lex",
+          "span": "Solvig Harken",
+          "weight": 22.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "Solvig Harken",
+          "weight": 26.0
+        }
+      ],
+      "tail_labels": [
+        {
+          "poles": [
+            "DomBio"
+          ],
+          "probe": "ffi_domain_kind",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "Died"
+          ],
+          "probe": "ffi_event",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "CurThous",
+            "CurHund",
+            "CurTens",
+            "CurOnes"
+          ],
+          "probe": "ffi_cursor",
+          "tail_len": 4,
+          "weight": 18.0
+        }
+      ],
+      "text": "Active in London, Solvig Harken died in the year 190"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "SolvigHarken",
+          "probe": "ffi_person_lex",
+          "span": "Solvig Harken",
+          "weight": 22.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "Solvig Harken",
+          "weight": 26.0
+        }
+      ],
+      "tail_labels": [
+        {
+          "poles": [
+            "DomBio"
+          ],
+          "probe": "ffi_domain_kind",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "Born"
+          ],
+          "probe": "ffi_event",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "CurThous",
+            "CurHund",
+            "CurTens",
+            "CurOnes"
+          ],
+          "probe": "ffi_cursor",
+          "tail_len": 4,
+          "weight": 18.0
+        }
+      ],
+      "text": "Historical records state that Solvig Harken was born in the year 190"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "SolvigHarken",
+          "probe": "ffi_person_lex",
+          "span": "Solvig Harken",
+          "weight": 22.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "Solvig Harken",
+          "weight": 26.0
+        }
+      ],
+      "tail_labels": [
+        {
+          "poles": [
+            "DomBio"
+          ],
+          "probe": "ffi_domain_kind",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "Died"
+          ],
+          "probe": "ffi_event",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "CurThous",
+            "CurHund",
+            "CurTens",
+            "CurOnes"
+          ],
+          "probe": "ffi_cursor",
+          "tail_len": 4,
+          "weight": 18.0
+        }
+      ],
+      "text": "Historical records state that Solvig Harken died in the year 198"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "SolvigHarken",
+          "probe": "ffi_person_lex",
+          "span": "Solvig Harken",
+          "weight": 22.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "Solvig Harken",
+          "weight": 26.0
+        },
+        {
+          "pole": "RoleOther",
+          "probe": "ffi_subj_role",
+          "span": "Alan Turing",
+          "weight": 28.0
+        }
+      ],
+      "tail_labels": [
+        {
+          "poles": [
+            "DomBio"
+          ],
+          "probe": "ffi_domain_kind",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "Born"
+          ],
+          "probe": "ffi_event",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "CurThous",
+            "CurHund",
+            "CurTens",
+            "CurOnes"
+          ],
+          "probe": "ffi_cursor",
+          "tail_len": 4,
+          "weight": 18.0
+        }
+      ],
+      "text": "Unlike Alan Turing, Solvig Harken was born in the year 198"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "SolvigHarken",
+          "probe": "ffi_person_lex",
+          "span": "Solvig Harken",
+          "weight": 22.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "Solvig Harken",
+          "weight": 26.0
+        },
+        {
+          "pole": "RoleOther",
+          "probe": "ffi_subj_role",
+          "span": "Alan Turing",
+          "weight": 28.0
+        }
+      ],
+      "tail_labels": [
+        {
+          "poles": [
+            "DomBio"
+          ],
+          "probe": "ffi_domain_kind",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "Died"
+          ],
+          "probe": "ffi_event",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "CurThous",
+            "CurHund",
+            "CurTens",
+            "CurOnes"
+          ],
+          "probe": "ffi_cursor",
+          "tail_len": 4,
+          "weight": 18.0
+        }
+      ],
+      "text": "Unlike Alan Turing, Solvig Harken died in the year 202"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "SolvigHarken",
+          "probe": "ffi_person_lex",
+          "span": "Solvig Harken",
+          "weight": 22.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "Solvig Harken",
+          "weight": 26.0
+        },
+        {
+          "pole": "RoleOther",
+          "probe": "ffi_subj_role",
+          "span": "Ada Lovelace",
+          "weight": 28.0
+        }
+      ],
+      "tail_labels": [
+        {
+          "poles": [
+            "DomBio"
+          ],
+          "probe": "ffi_domain_kind",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "Born"
+          ],
+          "probe": "ffi_event",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "CurThous",
+            "CurHund",
+            "CurTens",
+            "CurOnes"
+          ],
+          "probe": "ffi_cursor",
+          "tail_len": 4,
+          "weight": 18.0
+        }
+      ],
+      "text": "Solvig Harken, unlike Ada Lovelace, was born in the year 202"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "SolvigHarken",
+          "probe": "ffi_person_lex",
+          "span": "Solvig Harken",
+          "weight": 22.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "Solvig Harken",
+          "weight": 26.0
+        },
+        {
+          "pole": "RoleOther",
+          "probe": "ffi_subj_role",
+          "span": "Ada Lovelace",
+          "weight": 28.0
+        }
+      ],
+      "tail_labels": [
+        {
+          "poles": [
+            "DomBio"
+          ],
+          "probe": "ffi_domain_kind",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "Died"
+          ],
+          "probe": "ffi_event",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "CurThous",
+            "CurHund",
+            "CurTens",
+            "CurOnes"
+          ],
+          "probe": "ffi_cursor",
+          "tail_len": 4,
+          "weight": 18.0
+        }
+      ],
+      "text": "Solvig Harken, unlike Ada Lovelace, died in the year 184"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "SolvigHarken",
+          "probe": "ffi_person_lex",
+          "span": "Solvig Harken",
+          "weight": 22.0
+        },
+        {
+          "pole": "RoleOther",
+          "probe": "ffi_subj_role",
+          "span": "Solvig Harken",
+          "weight": 28.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "Isaac Newton",
+          "weight": 26.0
+        }
+      ],
+      "tail_labels": [
+        {
+          "poles": [
+            "DomBio"
+          ],
+          "probe": "ffi_domain_kind",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "Born"
+          ],
+          "probe": "ffi_event",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "CurThous",
+            "CurHund",
+            "CurTens",
+            "CurOnes"
+          ],
+          "probe": "ffi_cursor",
+          "tail_len": 4,
+          "weight": 18.0
+        }
+      ],
+      "text": "Unlike Solvig Harken, Isaac Newton was born in the year 202"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "SolvigHarken",
+          "probe": "ffi_person_lex",
+          "span": "Solvig Harken",
+          "weight": 22.0
+        },
+        {
+          "pole": "RoleOther",
+          "probe": "ffi_subj_role",
+          "span": "Solvig Harken",
+          "weight": 28.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "Marie Curie",
+          "weight": 26.0
+        }
+      ],
+      "tail_labels": [
+        {
+          "poles": [
+            "DomBio"
+          ],
+          "probe": "ffi_domain_kind",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "Died"
+          ],
+          "probe": "ffi_event",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "CurThous",
+            "CurHund",
+            "CurTens",
+            "CurOnes"
+          ],
+          "probe": "ffi_cursor",
+          "tail_len": 4,
+          "weight": 18.0
+        }
+      ],
+      "text": "Marie Curie, unlike Solvig Harken, died in the year 184"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "SolvigHarken",
+          "probe": "ffi_person_lex",
+          "span": "Solvig Harken",
+          "weight": 22.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "Solvig Harken",
+          "weight": 24.0
+        },
+        {
+          "pole": "RoleOther",
+          "probe": "ffi_subj_role",
+          "span": "colleagues",
+          "weight": 24.0
+        }
+      ],
+      "text": "Solvig Harken collaborated with colleagues in Vienna."
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "CassianBrindle",
+          "probe": "ffi_person_lex",
+          "span": "Cassian Brindle",
+          "weight": 22.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "Cassian Brindle",
+          "weight": 26.0
+        }
+      ],
+      "tail_labels": [
+        {
+          "poles": [
+            "DomBio"
+          ],
+          "probe": "ffi_domain_kind",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "Born"
+          ],
+          "probe": "ffi_event",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "CurThous",
+            "CurHund",
+            "CurTens",
+            "CurOnes"
+          ],
+          "probe": "ffi_cursor",
+          "tail_len": 4,
+          "weight": 18.0
+        }
+      ],
+      "text": "Cassian Brindle was born in the year 184"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "CassianBrindle",
+          "probe": "ffi_person_lex",
+          "span": "Cassian Brindle",
+          "weight": 22.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "Cassian Brindle",
+          "weight": 26.0
+        }
+      ],
+      "tail_labels": [
+        {
+          "poles": [
+            "DomBio"
+          ],
+          "probe": "ffi_domain_kind",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "Died"
+          ],
+          "probe": "ffi_event",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "CurThous",
+            "CurHund",
+            "CurTens",
+            "CurOnes"
+          ],
+          "probe": "ffi_cursor",
+          "tail_len": 4,
+          "weight": 18.0
+        }
+      ],
+      "text": "Cassian Brindle died in the year 190"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "CassianBrindle",
+          "probe": "ffi_person_lex",
+          "span": "Cassian Brindle",
+          "weight": 22.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "Cassian Brindle",
+          "weight": 26.0
+        }
+      ],
+      "tail_labels": [
+        {
+          "poles": [
+            "DomBio"
+          ],
+          "probe": "ffi_domain_kind",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "Born"
+          ],
+          "probe": "ffi_event",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "CurThous",
+            "CurHund",
+            "CurTens",
+            "CurOnes"
+          ],
+          "probe": "ffi_cursor",
+          "tail_len": 4,
+          "weight": 18.0
+        }
+      ],
+      "text": "Active in London, Cassian Brindle was born in the year 190"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "CassianBrindle",
+          "probe": "ffi_person_lex",
+          "span": "Cassian Brindle",
+          "weight": 22.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "Cassian Brindle",
+          "weight": 26.0
+        }
+      ],
+      "tail_labels": [
+        {
+          "poles": [
+            "DomBio"
+          ],
+          "probe": "ffi_domain_kind",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "Died"
+          ],
+          "probe": "ffi_event",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "CurThous",
+            "CurHund",
+            "CurTens",
+            "CurOnes"
+          ],
+          "probe": "ffi_cursor",
+          "tail_len": 4,
+          "weight": 18.0
+        }
+      ],
+      "text": "Active in London, Cassian Brindle died in the year 198"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "CassianBrindle",
+          "probe": "ffi_person_lex",
+          "span": "Cassian Brindle",
+          "weight": 22.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "Cassian Brindle",
+          "weight": 26.0
+        }
+      ],
+      "tail_labels": [
+        {
+          "poles": [
+            "DomBio"
+          ],
+          "probe": "ffi_domain_kind",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "Born"
+          ],
+          "probe": "ffi_event",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "CurThous",
+            "CurHund",
+            "CurTens",
+            "CurOnes"
+          ],
+          "probe": "ffi_cursor",
+          "tail_len": 4,
+          "weight": 18.0
+        }
+      ],
+      "text": "Historical records state that Cassian Brindle was born in the year 198"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "CassianBrindle",
+          "probe": "ffi_person_lex",
+          "span": "Cassian Brindle",
+          "weight": 22.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "Cassian Brindle",
+          "weight": 26.0
+        }
+      ],
+      "tail_labels": [
+        {
+          "poles": [
+            "DomBio"
+          ],
+          "probe": "ffi_domain_kind",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "Died"
+          ],
+          "probe": "ffi_event",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "CurThous",
+            "CurHund",
+            "CurTens",
+            "CurOnes"
+          ],
+          "probe": "ffi_cursor",
+          "tail_len": 4,
+          "weight": 18.0
+        }
+      ],
+      "text": "Historical records state that Cassian Brindle died in the year 202"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "CassianBrindle",
+          "probe": "ffi_person_lex",
+          "span": "Cassian Brindle",
+          "weight": 22.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "Cassian Brindle",
+          "weight": 26.0
+        },
+        {
+          "pole": "RoleOther",
+          "probe": "ffi_subj_role",
+          "span": "Ada Lovelace",
+          "weight": 28.0
+        }
+      ],
+      "tail_labels": [
+        {
+          "poles": [
+            "DomBio"
+          ],
+          "probe": "ffi_domain_kind",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "Born"
+          ],
+          "probe": "ffi_event",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "CurThous",
+            "CurHund",
+            "CurTens",
+            "CurOnes"
+          ],
+          "probe": "ffi_cursor",
+          "tail_len": 4,
+          "weight": 18.0
+        }
+      ],
+      "text": "Unlike Ada Lovelace, Cassian Brindle was born in the year 202"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "CassianBrindle",
+          "probe": "ffi_person_lex",
+          "span": "Cassian Brindle",
+          "weight": 22.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "Cassian Brindle",
+          "weight": 26.0
+        },
+        {
+          "pole": "RoleOther",
+          "probe": "ffi_subj_role",
+          "span": "Ada Lovelace",
+          "weight": 28.0
+        }
+      ],
+      "tail_labels": [
+        {
+          "poles": [
+            "DomBio"
+          ],
+          "probe": "ffi_domain_kind",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "Died"
+          ],
+          "probe": "ffi_event",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "CurThous",
+            "CurHund",
+            "CurTens",
+            "CurOnes"
+          ],
+          "probe": "ffi_cursor",
+          "tail_len": 4,
+          "weight": 18.0
+        }
+      ],
+      "text": "Unlike Ada Lovelace, Cassian Brindle died in the year 184"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "CassianBrindle",
+          "probe": "ffi_person_lex",
+          "span": "Cassian Brindle",
+          "weight": 22.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "Cassian Brindle",
+          "weight": 26.0
+        },
+        {
+          "pole": "RoleOther",
+          "probe": "ffi_subj_role",
+          "span": "Isaac Newton",
+          "weight": 28.0
+        }
+      ],
+      "tail_labels": [
+        {
+          "poles": [
+            "DomBio"
+          ],
+          "probe": "ffi_domain_kind",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "Born"
+          ],
+          "probe": "ffi_event",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "CurThous",
+            "CurHund",
+            "CurTens",
+            "CurOnes"
+          ],
+          "probe": "ffi_cursor",
+          "tail_len": 4,
+          "weight": 18.0
+        }
+      ],
+      "text": "Cassian Brindle, unlike Isaac Newton, was born in the year 184"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "CassianBrindle",
+          "probe": "ffi_person_lex",
+          "span": "Cassian Brindle",
+          "weight": 22.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "Cassian Brindle",
+          "weight": 26.0
+        },
+        {
+          "pole": "RoleOther",
+          "probe": "ffi_subj_role",
+          "span": "Isaac Newton",
+          "weight": 28.0
+        }
+      ],
+      "tail_labels": [
+        {
+          "poles": [
+            "DomBio"
+          ],
+          "probe": "ffi_domain_kind",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "Died"
+          ],
+          "probe": "ffi_event",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "CurThous",
+            "CurHund",
+            "CurTens",
+            "CurOnes"
+          ],
+          "probe": "ffi_cursor",
+          "tail_len": 4,
+          "weight": 18.0
+        }
+      ],
+      "text": "Cassian Brindle, unlike Isaac Newton, died in the year 190"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "CassianBrindle",
+          "probe": "ffi_person_lex",
+          "span": "Cassian Brindle",
+          "weight": 22.0
+        },
+        {
+          "pole": "RoleOther",
+          "probe": "ffi_subj_role",
+          "span": "Cassian Brindle",
+          "weight": 28.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "Marie Curie",
+          "weight": 26.0
+        }
+      ],
+      "tail_labels": [
+        {
+          "poles": [
+            "DomBio"
+          ],
+          "probe": "ffi_domain_kind",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "Born"
+          ],
+          "probe": "ffi_event",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "CurThous",
+            "CurHund",
+            "CurTens",
+            "CurOnes"
+          ],
+          "probe": "ffi_cursor",
+          "tail_len": 4,
+          "weight": 18.0
+        }
+      ],
+      "text": "Unlike Cassian Brindle, Marie Curie was born in the year 184"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "CassianBrindle",
+          "probe": "ffi_person_lex",
+          "span": "Cassian Brindle",
+          "weight": 22.0
+        },
+        {
+          "pole": "RoleOther",
+          "probe": "ffi_subj_role",
+          "span": "Cassian Brindle",
+          "weight": 28.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "Albert Einstein",
+          "weight": 26.0
+        }
+      ],
+      "tail_labels": [
+        {
+          "poles": [
+            "DomBio"
+          ],
+          "probe": "ffi_domain_kind",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "Died"
+          ],
+          "probe": "ffi_event",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "CurThous",
+            "CurHund",
+            "CurTens",
+            "CurOnes"
+          ],
+          "probe": "ffi_cursor",
+          "tail_len": 4,
+          "weight": 18.0
+        }
+      ],
+      "text": "Albert Einstein, unlike Cassian Brindle, died in the year 190"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "CassianBrindle",
+          "probe": "ffi_person_lex",
+          "span": "Cassian Brindle",
+          "weight": 22.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "Cassian Brindle",
+          "weight": 24.0
+        },
+        {
+          "pole": "RoleOther",
+          "probe": "ffi_subj_role",
+          "span": "colleagues",
+          "weight": 24.0
+        }
+      ],
+      "text": "Cassian Brindle collaborated with colleagues in Vienna."
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "NerinaSolt",
+          "probe": "ffi_person_lex",
+          "span": "Nerina Solt",
+          "weight": 22.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "Nerina Solt",
+          "weight": 26.0
+        }
+      ],
+      "tail_labels": [
+        {
+          "poles": [
+            "DomBio"
+          ],
+          "probe": "ffi_domain_kind",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "Born"
+          ],
+          "probe": "ffi_event",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "CurThous",
+            "CurHund",
+            "CurTens",
+            "CurOnes"
+          ],
+          "probe": "ffi_cursor",
+          "tail_len": 4,
+          "weight": 18.0
+        }
+      ],
+      "text": "Nerina Solt was born in the year 190"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "NerinaSolt",
+          "probe": "ffi_person_lex",
+          "span": "Nerina Solt",
+          "weight": 22.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "Nerina Solt",
+          "weight": 26.0
+        }
+      ],
+      "tail_labels": [
+        {
+          "poles": [
+            "DomBio"
+          ],
+          "probe": "ffi_domain_kind",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "Died"
+          ],
+          "probe": "ffi_event",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "CurThous",
+            "CurHund",
+            "CurTens",
+            "CurOnes"
+          ],
+          "probe": "ffi_cursor",
+          "tail_len": 4,
+          "weight": 18.0
+        }
+      ],
+      "text": "Nerina Solt died in the year 198"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "NerinaSolt",
+          "probe": "ffi_person_lex",
+          "span": "Nerina Solt",
+          "weight": 22.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "Nerina Solt",
+          "weight": 26.0
+        }
+      ],
+      "tail_labels": [
+        {
+          "poles": [
+            "DomBio"
+          ],
+          "probe": "ffi_domain_kind",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "Born"
+          ],
+          "probe": "ffi_event",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "CurThous",
+            "CurHund",
+            "CurTens",
+            "CurOnes"
+          ],
+          "probe": "ffi_cursor",
+          "tail_len": 4,
+          "weight": 18.0
+        }
+      ],
+      "text": "Active in London, Nerina Solt was born in the year 198"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "NerinaSolt",
+          "probe": "ffi_person_lex",
+          "span": "Nerina Solt",
+          "weight": 22.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "Nerina Solt",
+          "weight": 26.0
+        }
+      ],
+      "tail_labels": [
+        {
+          "poles": [
+            "DomBio"
+          ],
+          "probe": "ffi_domain_kind",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "Died"
+          ],
+          "probe": "ffi_event",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "CurThous",
+            "CurHund",
+            "CurTens",
+            "CurOnes"
+          ],
+          "probe": "ffi_cursor",
+          "tail_len": 4,
+          "weight": 18.0
+        }
+      ],
+      "text": "Active in London, Nerina Solt died in the year 202"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "NerinaSolt",
+          "probe": "ffi_person_lex",
+          "span": "Nerina Solt",
+          "weight": 22.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "Nerina Solt",
+          "weight": 26.0
+        }
+      ],
+      "tail_labels": [
+        {
+          "poles": [
+            "DomBio"
+          ],
+          "probe": "ffi_domain_kind",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "Born"
+          ],
+          "probe": "ffi_event",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "CurThous",
+            "CurHund",
+            "CurTens",
+            "CurOnes"
+          ],
+          "probe": "ffi_cursor",
+          "tail_len": 4,
+          "weight": 18.0
+        }
+      ],
+      "text": "Historical records state that Nerina Solt was born in the year 202"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "NerinaSolt",
+          "probe": "ffi_person_lex",
+          "span": "Nerina Solt",
+          "weight": 22.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "Nerina Solt",
+          "weight": 26.0
+        }
+      ],
+      "tail_labels": [
+        {
+          "poles": [
+            "DomBio"
+          ],
+          "probe": "ffi_domain_kind",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "Died"
+          ],
+          "probe": "ffi_event",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "CurThous",
+            "CurHund",
+            "CurTens",
+            "CurOnes"
+          ],
+          "probe": "ffi_cursor",
+          "tail_len": 4,
+          "weight": 18.0
+        }
+      ],
+      "text": "Historical records state that Nerina Solt died in the year 184"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "NerinaSolt",
+          "probe": "ffi_person_lex",
+          "span": "Nerina Solt",
+          "weight": 22.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "Nerina Solt",
+          "weight": 26.0
+        },
+        {
+          "pole": "RoleOther",
+          "probe": "ffi_subj_role",
+          "span": "Isaac Newton",
+          "weight": 28.0
+        }
+      ],
+      "tail_labels": [
+        {
+          "poles": [
+            "DomBio"
+          ],
+          "probe": "ffi_domain_kind",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "Born"
+          ],
+          "probe": "ffi_event",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "CurThous",
+            "CurHund",
+            "CurTens",
+            "CurOnes"
+          ],
+          "probe": "ffi_cursor",
+          "tail_len": 4,
+          "weight": 18.0
+        }
+      ],
+      "text": "Unlike Isaac Newton, Nerina Solt was born in the year 184"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "NerinaSolt",
+          "probe": "ffi_person_lex",
+          "span": "Nerina Solt",
+          "weight": 22.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "Nerina Solt",
+          "weight": 26.0
+        },
+        {
+          "pole": "RoleOther",
+          "probe": "ffi_subj_role",
+          "span": "Isaac Newton",
+          "weight": 28.0
+        }
+      ],
+      "tail_labels": [
+        {
+          "poles": [
+            "DomBio"
+          ],
+          "probe": "ffi_domain_kind",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "Died"
+          ],
+          "probe": "ffi_event",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "CurThous",
+            "CurHund",
+            "CurTens",
+            "CurOnes"
+          ],
+          "probe": "ffi_cursor",
+          "tail_len": 4,
+          "weight": 18.0
+        }
+      ],
+      "text": "Unlike Isaac Newton, Nerina Solt died in the year 190"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "NerinaSolt",
+          "probe": "ffi_person_lex",
+          "span": "Nerina Solt",
+          "weight": 22.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "Nerina Solt",
+          "weight": 26.0
+        },
+        {
+          "pole": "RoleOther",
+          "probe": "ffi_subj_role",
+          "span": "Marie Curie",
+          "weight": 28.0
+        }
+      ],
+      "tail_labels": [
+        {
+          "poles": [
+            "DomBio"
+          ],
+          "probe": "ffi_domain_kind",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "Born"
+          ],
+          "probe": "ffi_event",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "CurThous",
+            "CurHund",
+            "CurTens",
+            "CurOnes"
+          ],
+          "probe": "ffi_cursor",
+          "tail_len": 4,
+          "weight": 18.0
+        }
+      ],
+      "text": "Nerina Solt, unlike Marie Curie, was born in the year 190"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "NerinaSolt",
+          "probe": "ffi_person_lex",
+          "span": "Nerina Solt",
+          "weight": 22.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "Nerina Solt",
+          "weight": 26.0
+        },
+        {
+          "pole": "RoleOther",
+          "probe": "ffi_subj_role",
+          "span": "Marie Curie",
+          "weight": 28.0
+        }
+      ],
+      "tail_labels": [
+        {
+          "poles": [
+            "DomBio"
+          ],
+          "probe": "ffi_domain_kind",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "Died"
+          ],
+          "probe": "ffi_event",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "CurThous",
+            "CurHund",
+            "CurTens",
+            "CurOnes"
+          ],
+          "probe": "ffi_cursor",
+          "tail_len": 4,
+          "weight": 18.0
+        }
+      ],
+      "text": "Nerina Solt, unlike Marie Curie, died in the year 198"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "NerinaSolt",
+          "probe": "ffi_person_lex",
+          "span": "Nerina Solt",
+          "weight": 22.0
+        },
+        {
+          "pole": "RoleOther",
+          "probe": "ffi_subj_role",
+          "span": "Nerina Solt",
+          "weight": 28.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "Albert Einstein",
+          "weight": 26.0
+        }
+      ],
+      "tail_labels": [
+        {
+          "poles": [
+            "DomBio"
+          ],
+          "probe": "ffi_domain_kind",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "Born"
+          ],
+          "probe": "ffi_event",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "CurThous",
+            "CurHund",
+            "CurTens",
+            "CurOnes"
+          ],
+          "probe": "ffi_cursor",
+          "tail_len": 4,
+          "weight": 18.0
+        }
+      ],
+      "text": "Unlike Nerina Solt, Albert Einstein was born in the year 190"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "NerinaSolt",
+          "probe": "ffi_person_lex",
+          "span": "Nerina Solt",
+          "weight": 22.0
+        },
+        {
+          "pole": "RoleOther",
+          "probe": "ffi_subj_role",
+          "span": "Nerina Solt",
+          "weight": 28.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "Alan Turing",
+          "weight": 26.0
+        }
+      ],
+      "tail_labels": [
+        {
+          "poles": [
+            "DomBio"
+          ],
+          "probe": "ffi_domain_kind",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "Died"
+          ],
+          "probe": "ffi_event",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "CurThous",
+            "CurHund",
+            "CurTens",
+            "CurOnes"
+          ],
+          "probe": "ffi_cursor",
+          "tail_len": 4,
+          "weight": 18.0
+        }
+      ],
+      "text": "Alan Turing, unlike Nerina Solt, died in the year 198"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "NerinaSolt",
+          "probe": "ffi_person_lex",
+          "span": "Nerina Solt",
+          "weight": 22.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "Nerina Solt",
+          "weight": 24.0
+        },
+        {
+          "pole": "RoleOther",
+          "probe": "ffi_subj_role",
+          "span": "colleagues",
+          "weight": 24.0
+        }
+      ],
+      "text": "Nerina Solt collaborated with colleagues in Vienna."
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "OrinVeldt",
+          "probe": "ffi_person_lex",
+          "span": "Orin Veldt",
+          "weight": 22.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "Orin Veldt",
+          "weight": 26.0
+        }
+      ],
+      "tail_labels": [
+        {
+          "poles": [
+            "DomBio"
+          ],
+          "probe": "ffi_domain_kind",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "Born"
+          ],
+          "probe": "ffi_event",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "CurThous",
+            "CurHund",
+            "CurTens",
+            "CurOnes"
+          ],
+          "probe": "ffi_cursor",
+          "tail_len": 4,
+          "weight": 18.0
+        }
+      ],
+      "text": "Orin Veldt was born in the year 198"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "OrinVeldt",
+          "probe": "ffi_person_lex",
+          "span": "Orin Veldt",
+          "weight": 22.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "Orin Veldt",
+          "weight": 26.0
+        }
+      ],
+      "tail_labels": [
+        {
+          "poles": [
+            "DomBio"
+          ],
+          "probe": "ffi_domain_kind",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "Died"
+          ],
+          "probe": "ffi_event",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "CurThous",
+            "CurHund",
+            "CurTens",
+            "CurOnes"
+          ],
+          "probe": "ffi_cursor",
+          "tail_len": 4,
+          "weight": 18.0
+        }
+      ],
+      "text": "Orin Veldt died in the year 202"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "OrinVeldt",
+          "probe": "ffi_person_lex",
+          "span": "Orin Veldt",
+          "weight": 22.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "Orin Veldt",
+          "weight": 26.0
+        }
+      ],
+      "tail_labels": [
+        {
+          "poles": [
+            "DomBio"
+          ],
+          "probe": "ffi_domain_kind",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "Born"
+          ],
+          "probe": "ffi_event",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "CurThous",
+            "CurHund",
+            "CurTens",
+            "CurOnes"
+          ],
+          "probe": "ffi_cursor",
+          "tail_len": 4,
+          "weight": 18.0
+        }
+      ],
+      "text": "Active in London, Orin Veldt was born in the year 202"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "OrinVeldt",
+          "probe": "ffi_person_lex",
+          "span": "Orin Veldt",
+          "weight": 22.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "Orin Veldt",
+          "weight": 26.0
+        }
+      ],
+      "tail_labels": [
+        {
+          "poles": [
+            "DomBio"
+          ],
+          "probe": "ffi_domain_kind",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "Died"
+          ],
+          "probe": "ffi_event",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "CurThous",
+            "CurHund",
+            "CurTens",
+            "CurOnes"
+          ],
+          "probe": "ffi_cursor",
+          "tail_len": 4,
+          "weight": 18.0
+        }
+      ],
+      "text": "Active in London, Orin Veldt died in the year 184"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "OrinVeldt",
+          "probe": "ffi_person_lex",
+          "span": "Orin Veldt",
+          "weight": 22.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "Orin Veldt",
+          "weight": 26.0
+        }
+      ],
+      "tail_labels": [
+        {
+          "poles": [
+            "DomBio"
+          ],
+          "probe": "ffi_domain_kind",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "Born"
+          ],
+          "probe": "ffi_event",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "CurThous",
+            "CurHund",
+            "CurTens",
+            "CurOnes"
+          ],
+          "probe": "ffi_cursor",
+          "tail_len": 4,
+          "weight": 18.0
+        }
+      ],
+      "text": "Historical records state that Orin Veldt was born in the year 184"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "OrinVeldt",
+          "probe": "ffi_person_lex",
+          "span": "Orin Veldt",
+          "weight": 22.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "Orin Veldt",
+          "weight": 26.0
+        }
+      ],
+      "tail_labels": [
+        {
+          "poles": [
+            "DomBio"
+          ],
+          "probe": "ffi_domain_kind",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "Died"
+          ],
+          "probe": "ffi_event",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "CurThous",
+            "CurHund",
+            "CurTens",
+            "CurOnes"
+          ],
+          "probe": "ffi_cursor",
+          "tail_len": 4,
+          "weight": 18.0
+        }
+      ],
+      "text": "Historical records state that Orin Veldt died in the year 190"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "OrinVeldt",
+          "probe": "ffi_person_lex",
+          "span": "Orin Veldt",
+          "weight": 22.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "Orin Veldt",
+          "weight": 26.0
+        },
+        {
+          "pole": "RoleOther",
+          "probe": "ffi_subj_role",
+          "span": "Marie Curie",
+          "weight": 28.0
+        }
+      ],
+      "tail_labels": [
+        {
+          "poles": [
+            "DomBio"
+          ],
+          "probe": "ffi_domain_kind",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "Born"
+          ],
+          "probe": "ffi_event",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "CurThous",
+            "CurHund",
+            "CurTens",
+            "CurOnes"
+          ],
+          "probe": "ffi_cursor",
+          "tail_len": 4,
+          "weight": 18.0
+        }
+      ],
+      "text": "Unlike Marie Curie, Orin Veldt was born in the year 190"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "OrinVeldt",
+          "probe": "ffi_person_lex",
+          "span": "Orin Veldt",
+          "weight": 22.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "Orin Veldt",
+          "weight": 26.0
+        },
+        {
+          "pole": "RoleOther",
+          "probe": "ffi_subj_role",
+          "span": "Marie Curie",
+          "weight": 28.0
+        }
+      ],
+      "tail_labels": [
+        {
+          "poles": [
+            "DomBio"
+          ],
+          "probe": "ffi_domain_kind",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "Died"
+          ],
+          "probe": "ffi_event",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "CurThous",
+            "CurHund",
+            "CurTens",
+            "CurOnes"
+          ],
+          "probe": "ffi_cursor",
+          "tail_len": 4,
+          "weight": 18.0
+        }
+      ],
+      "text": "Unlike Marie Curie, Orin Veldt died in the year 198"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "OrinVeldt",
+          "probe": "ffi_person_lex",
+          "span": "Orin Veldt",
+          "weight": 22.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "Orin Veldt",
+          "weight": 26.0
+        },
+        {
+          "pole": "RoleOther",
+          "probe": "ffi_subj_role",
+          "span": "Albert Einstein",
+          "weight": 28.0
+        }
+      ],
+      "tail_labels": [
+        {
+          "poles": [
+            "DomBio"
+          ],
+          "probe": "ffi_domain_kind",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "Born"
+          ],
+          "probe": "ffi_event",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "CurThous",
+            "CurHund",
+            "CurTens",
+            "CurOnes"
+          ],
+          "probe": "ffi_cursor",
+          "tail_len": 4,
+          "weight": 18.0
+        }
+      ],
+      "text": "Orin Veldt, unlike Albert Einstein, was born in the year 198"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "OrinVeldt",
+          "probe": "ffi_person_lex",
+          "span": "Orin Veldt",
+          "weight": 22.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "Orin Veldt",
+          "weight": 26.0
+        },
+        {
+          "pole": "RoleOther",
+          "probe": "ffi_subj_role",
+          "span": "Albert Einstein",
+          "weight": 28.0
+        }
+      ],
+      "tail_labels": [
+        {
+          "poles": [
+            "DomBio"
+          ],
+          "probe": "ffi_domain_kind",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "Died"
+          ],
+          "probe": "ffi_event",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "CurThous",
+            "CurHund",
+            "CurTens",
+            "CurOnes"
+          ],
+          "probe": "ffi_cursor",
+          "tail_len": 4,
+          "weight": 18.0
+        }
+      ],
+      "text": "Orin Veldt, unlike Albert Einstein, died in the year 202"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "OrinVeldt",
+          "probe": "ffi_person_lex",
+          "span": "Orin Veldt",
+          "weight": 22.0
+        },
+        {
+          "pole": "RoleOther",
+          "probe": "ffi_subj_role",
+          "span": "Orin Veldt",
+          "weight": 28.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "Alan Turing",
+          "weight": 26.0
+        }
+      ],
+      "tail_labels": [
+        {
+          "poles": [
+            "DomBio"
+          ],
+          "probe": "ffi_domain_kind",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "Born"
+          ],
+          "probe": "ffi_event",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "CurThous",
+            "CurHund",
+            "CurTens",
+            "CurOnes"
+          ],
+          "probe": "ffi_cursor",
+          "tail_len": 4,
+          "weight": 18.0
+        }
+      ],
+      "text": "Unlike Orin Veldt, Alan Turing was born in the year 198"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "OrinVeldt",
+          "probe": "ffi_person_lex",
+          "span": "Orin Veldt",
+          "weight": 22.0
+        },
+        {
+          "pole": "RoleOther",
+          "probe": "ffi_subj_role",
+          "span": "Orin Veldt",
+          "weight": 28.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "Ada Lovelace",
+          "weight": 26.0
+        }
+      ],
+      "tail_labels": [
+        {
+          "poles": [
+            "DomBio"
+          ],
+          "probe": "ffi_domain_kind",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "Died"
+          ],
+          "probe": "ffi_event",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "CurThous",
+            "CurHund",
+            "CurTens",
+            "CurOnes"
+          ],
+          "probe": "ffi_cursor",
+          "tail_len": 4,
+          "weight": 18.0
+        }
+      ],
+      "text": "Ada Lovelace, unlike Orin Veldt, died in the year 202"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "OrinVeldt",
+          "probe": "ffi_person_lex",
+          "span": "Orin Veldt",
+          "weight": 22.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "Orin Veldt",
+          "weight": 24.0
+        },
+        {
+          "pole": "RoleOther",
+          "probe": "ffi_subj_role",
+          "span": "colleagues",
+          "weight": 24.0
+        }
+      ],
+      "text": "Orin Veldt collaborated with colleagues in Vienna."
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "LioraeshFen",
+          "probe": "ffi_person_lex",
+          "span": "Lioraesh Fen",
+          "weight": 22.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "Lioraesh Fen",
+          "weight": 26.0
+        }
+      ],
+      "tail_labels": [
+        {
+          "poles": [
+            "DomBio"
+          ],
+          "probe": "ffi_domain_kind",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "Born"
+          ],
+          "probe": "ffi_event",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "CurThous",
+            "CurHund",
+            "CurTens",
+            "CurOnes"
+          ],
+          "probe": "ffi_cursor",
+          "tail_len": 4,
+          "weight": 18.0
+        }
+      ],
+      "text": "Lioraesh Fen was born in the year 202"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "LioraeshFen",
+          "probe": "ffi_person_lex",
+          "span": "Lioraesh Fen",
+          "weight": 22.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "Lioraesh Fen",
+          "weight": 26.0
+        }
+      ],
+      "tail_labels": [
+        {
+          "poles": [
+            "DomBio"
+          ],
+          "probe": "ffi_domain_kind",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "Died"
+          ],
+          "probe": "ffi_event",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "CurThous",
+            "CurHund",
+            "CurTens",
+            "CurOnes"
+          ],
+          "probe": "ffi_cursor",
+          "tail_len": 4,
+          "weight": 18.0
+        }
+      ],
+      "text": "Lioraesh Fen died in the year 184"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "LioraeshFen",
+          "probe": "ffi_person_lex",
+          "span": "Lioraesh Fen",
+          "weight": 22.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "Lioraesh Fen",
+          "weight": 26.0
+        }
+      ],
+      "tail_labels": [
+        {
+          "poles": [
+            "DomBio"
+          ],
+          "probe": "ffi_domain_kind",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "Born"
+          ],
+          "probe": "ffi_event",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "CurThous",
+            "CurHund",
+            "CurTens",
+            "CurOnes"
+          ],
+          "probe": "ffi_cursor",
+          "tail_len": 4,
+          "weight": 18.0
+        }
+      ],
+      "text": "Active in London, Lioraesh Fen was born in the year 184"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "LioraeshFen",
+          "probe": "ffi_person_lex",
+          "span": "Lioraesh Fen",
+          "weight": 22.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "Lioraesh Fen",
+          "weight": 26.0
+        }
+      ],
+      "tail_labels": [
+        {
+          "poles": [
+            "DomBio"
+          ],
+          "probe": "ffi_domain_kind",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "Died"
+          ],
+          "probe": "ffi_event",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "CurThous",
+            "CurHund",
+            "CurTens",
+            "CurOnes"
+          ],
+          "probe": "ffi_cursor",
+          "tail_len": 4,
+          "weight": 18.0
+        }
+      ],
+      "text": "Active in London, Lioraesh Fen died in the year 190"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "LioraeshFen",
+          "probe": "ffi_person_lex",
+          "span": "Lioraesh Fen",
+          "weight": 22.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "Lioraesh Fen",
+          "weight": 26.0
+        }
+      ],
+      "tail_labels": [
+        {
+          "poles": [
+            "DomBio"
+          ],
+          "probe": "ffi_domain_kind",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "Born"
+          ],
+          "probe": "ffi_event",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "CurThous",
+            "CurHund",
+            "CurTens",
+            "CurOnes"
+          ],
+          "probe": "ffi_cursor",
+          "tail_len": 4,
+          "weight": 18.0
+        }
+      ],
+      "text": "Historical records state that Lioraesh Fen was born in the year 190"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "LioraeshFen",
+          "probe": "ffi_person_lex",
+          "span": "Lioraesh Fen",
+          "weight": 22.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "Lioraesh Fen",
+          "weight": 26.0
+        }
+      ],
+      "tail_labels": [
+        {
+          "poles": [
+            "DomBio"
+          ],
+          "probe": "ffi_domain_kind",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "Died"
+          ],
+          "probe": "ffi_event",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "CurThous",
+            "CurHund",
+            "CurTens",
+            "CurOnes"
+          ],
+          "probe": "ffi_cursor",
+          "tail_len": 4,
+          "weight": 18.0
+        }
+      ],
+      "text": "Historical records state that Lioraesh Fen died in the year 198"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "LioraeshFen",
+          "probe": "ffi_person_lex",
+          "span": "Lioraesh Fen",
+          "weight": 22.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "Lioraesh Fen",
+          "weight": 26.0
+        },
+        {
+          "pole": "RoleOther",
+          "probe": "ffi_subj_role",
+          "span": "Albert Einstein",
+          "weight": 28.0
+        }
+      ],
+      "tail_labels": [
+        {
+          "poles": [
+            "DomBio"
+          ],
+          "probe": "ffi_domain_kind",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "Born"
+          ],
+          "probe": "ffi_event",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "CurThous",
+            "CurHund",
+            "CurTens",
+            "CurOnes"
+          ],
+          "probe": "ffi_cursor",
+          "tail_len": 4,
+          "weight": 18.0
+        }
+      ],
+      "text": "Unlike Albert Einstein, Lioraesh Fen was born in the year 198"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "LioraeshFen",
+          "probe": "ffi_person_lex",
+          "span": "Lioraesh Fen",
+          "weight": 22.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "Lioraesh Fen",
+          "weight": 26.0
+        },
+        {
+          "pole": "RoleOther",
+          "probe": "ffi_subj_role",
+          "span": "Albert Einstein",
+          "weight": 28.0
+        }
+      ],
+      "tail_labels": [
+        {
+          "poles": [
+            "DomBio"
+          ],
+          "probe": "ffi_domain_kind",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "Died"
+          ],
+          "probe": "ffi_event",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "CurThous",
+            "CurHund",
+            "CurTens",
+            "CurOnes"
+          ],
+          "probe": "ffi_cursor",
+          "tail_len": 4,
+          "weight": 18.0
+        }
+      ],
+      "text": "Unlike Albert Einstein, Lioraesh Fen died in the year 202"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "LioraeshFen",
+          "probe": "ffi_person_lex",
+          "span": "Lioraesh Fen",
+          "weight": 22.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "Lioraesh Fen",
+          "weight": 26.0
+        },
+        {
+          "pole": "RoleOther",
+          "probe": "ffi_subj_role",
+          "span": "Alan Turing",
+          "weight": 28.0
+        }
+      ],
+      "tail_labels": [
+        {
+          "poles": [
+            "DomBio"
+          ],
+          "probe": "ffi_domain_kind",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "Born"
+          ],
+          "probe": "ffi_event",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "CurThous",
+            "CurHund",
+            "CurTens",
+            "CurOnes"
+          ],
+          "probe": "ffi_cursor",
+          "tail_len": 4,
+          "weight": 18.0
+        }
+      ],
+      "text": "Lioraesh Fen, unlike Alan Turing, was born in the year 202"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "LioraeshFen",
+          "probe": "ffi_person_lex",
+          "span": "Lioraesh Fen",
+          "weight": 22.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "Lioraesh Fen",
+          "weight": 26.0
+        },
+        {
+          "pole": "RoleOther",
+          "probe": "ffi_subj_role",
+          "span": "Alan Turing",
+          "weight": 28.0
+        }
+      ],
+      "tail_labels": [
+        {
+          "poles": [
+            "DomBio"
+          ],
+          "probe": "ffi_domain_kind",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "Died"
+          ],
+          "probe": "ffi_event",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "CurThous",
+            "CurHund",
+            "CurTens",
+            "CurOnes"
+          ],
+          "probe": "ffi_cursor",
+          "tail_len": 4,
+          "weight": 18.0
+        }
+      ],
+      "text": "Lioraesh Fen, unlike Alan Turing, died in the year 184"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "LioraeshFen",
+          "probe": "ffi_person_lex",
+          "span": "Lioraesh Fen",
+          "weight": 22.0
+        },
+        {
+          "pole": "RoleOther",
+          "probe": "ffi_subj_role",
+          "span": "Lioraesh Fen",
+          "weight": 28.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "Ada Lovelace",
+          "weight": 26.0
+        }
+      ],
+      "tail_labels": [
+        {
+          "poles": [
+            "DomBio"
+          ],
+          "probe": "ffi_domain_kind",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "Born"
+          ],
+          "probe": "ffi_event",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "CurThous",
+            "CurHund",
+            "CurTens",
+            "CurOnes"
+          ],
+          "probe": "ffi_cursor",
+          "tail_len": 4,
+          "weight": 18.0
+        }
+      ],
+      "text": "Unlike Lioraesh Fen, Ada Lovelace was born in the year 202"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "LioraeshFen",
+          "probe": "ffi_person_lex",
+          "span": "Lioraesh Fen",
+          "weight": 22.0
+        },
+        {
+          "pole": "RoleOther",
+          "probe": "ffi_subj_role",
+          "span": "Lioraesh Fen",
+          "weight": 28.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "Isaac Newton",
+          "weight": 26.0
+        }
+      ],
+      "tail_labels": [
+        {
+          "poles": [
+            "DomBio"
+          ],
+          "probe": "ffi_domain_kind",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "Died"
+          ],
+          "probe": "ffi_event",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "CurThous",
+            "CurHund",
+            "CurTens",
+            "CurOnes"
+          ],
+          "probe": "ffi_cursor",
+          "tail_len": 4,
+          "weight": 18.0
+        }
+      ],
+      "text": "Isaac Newton, unlike Lioraesh Fen, died in the year 184"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "LioraeshFen",
+          "probe": "ffi_person_lex",
+          "span": "Lioraesh Fen",
+          "weight": 22.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "Lioraesh Fen",
+          "weight": 24.0
+        },
+        {
+          "pole": "RoleOther",
+          "probe": "ffi_subj_role",
+          "span": "colleagues",
+          "weight": 24.0
+        }
+      ],
+      "text": "Lioraesh Fen collaborated with colleagues in Vienna."
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "ZorvanKael",
+          "probe": "ffi_person_lex",
+          "span": "Zorvan Kael",
+          "weight": 22.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "Zorvan Kael",
+          "weight": 24.0
+        },
+        {
+          "pole": "Male",
+          "probe": "ffi_pron_gender",
+          "span": " He",
+          "weight": 28.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": " He",
+          "weight": 28.0
+        }
+      ],
+      "text": "In Geneva, Zorvan Kael lectured at the academy. He published two essays."
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "MirelaVost",
+          "probe": "ffi_person_lex",
+          "span": "Mirela Vost",
+          "weight": 22.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "Mirela Vost",
+          "weight": 24.0
+        },
+        {
+          "pole": "Female",
+          "probe": "ffi_pron_gender",
+          "span": " She",
+          "weight": 28.0
+        },
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": " She",
+          "weight": 28.0
+        }
+      ],
+      "text": "In Geneva, Mirela Vost lectured at the academy. She published two essays."
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "KestrelDb",
+          "probe": "ffi_svc_lex",
+          "span": "kestrel-db",
+          "weight": 20.0
+        },
+        {
+          "pole": "VortexIo",
+          "probe": "ffi_svc_lex",
+          "span": "vortex-io",
+          "weight": 20.0
+        },
+        {
+          "pole": "RoleSrc",
+          "probe": "ffi_delim_role",
+          "span": "source",
+          "weight": 24.0
+        },
+        {
+          "pole": "RoleDst",
+          "probe": "ffi_delim_role",
+          "span": "target",
+          "weight": 24.0
+        }
+      ],
+      "tail_labels": [
+        {
+          "poles": [
+            "DomPort"
+          ],
+          "probe": "ffi_domain_kind",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "CurThous",
+            "CurHund",
+            "CurTens",
+            "CurOnes"
+          ],
+          "probe": "ffi_cursor",
+          "tail_len": 4,
+          "weight": 18.0
+        }
+      ],
+      "text": "connect_pipe(source=\"kestrel-db\", target=\"vortex-io\") -> port 418"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "KestrelDb",
+          "probe": "ffi_svc_lex",
+          "span": "kestrel-db",
+          "weight": 20.0
+        },
+        {
+          "pole": "VortexIo",
+          "probe": "ffi_svc_lex",
+          "span": "vortex-io",
+          "weight": 20.0
+        },
+        {
+          "pole": "RoleSrc",
+          "probe": "ffi_delim_role",
+          "span": "src",
+          "weight": 24.0
+        },
+        {
+          "pole": "RoleDst",
+          "probe": "ffi_delim_role",
+          "span": "dst",
+          "weight": 24.0
+        }
+      ],
+      "tail_labels": [
+        {
+          "poles": [
+            "DomPort"
+          ],
+          "probe": "ffi_domain_kind",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "CurThous",
+            "CurHund",
+            "CurTens",
+            "CurOnes"
+          ],
+          "probe": "ffi_cursor",
+          "tail_len": 4,
+          "weight": 18.0
+        }
+      ],
+      "text": "{\"src\": \"kestrel-db\", \"dst\": \"vortex-io\", \"port\": 792"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "KestrelDb",
+          "probe": "ffi_svc_lex",
+          "span": "kestrel-db",
+          "weight": 20.0
+        },
+        {
+          "pole": "VortexIo",
+          "probe": "ffi_svc_lex",
+          "span": "vortex-io",
+          "weight": 20.0
+        },
+        {
+          "pole": "RoleSrc",
+          "probe": "ffi_delim_role",
+          "span": "From",
+          "weight": 24.0
+        },
+        {
+          "pole": "RoleDst",
+          "probe": "ffi_delim_role",
+          "span": " to",
+          "weight": 24.0
+        }
+      ],
+      "tail_labels": [
+        {
+          "poles": [
+            "DomPort"
+          ],
+          "probe": "ffi_domain_kind",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "CurThous",
+            "CurHund",
+            "CurTens",
+            "CurOnes"
+          ],
+          "probe": "ffi_cursor",
+          "tail_len": 4,
+          "weight": 18.0
+        }
+      ],
+      "text": "From kestrel-db to vortex-io, packets use port 526"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "KestrelDb",
+          "probe": "ffi_svc_lex",
+          "span": "kestrel-db",
+          "weight": 20.0
+        },
+        {
+          "pole": "VortexIo",
+          "probe": "ffi_svc_lex",
+          "span": "vortex-io",
+          "weight": 20.0
+        },
+        {
+          "pole": "ArrowLR",
+          "probe": "ffi_arrow_dir",
+          "span": "->",
+          "weight": 28.0
+        }
+      ],
+      "tail_labels": [
+        {
+          "poles": [
+            "DomPort"
+          ],
+          "probe": "ffi_domain_kind",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "CurThous",
+            "CurHund",
+            "CurTens",
+            "CurOnes"
+          ],
+          "probe": "ffi_cursor",
+          "tail_len": 4,
+          "weight": 18.0
+        }
+      ],
+      "text": "Bridge kestrel-db -> vortex-io negotiated port 841"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "VortexIo",
+          "probe": "ffi_svc_lex",
+          "span": "vortex-io",
+          "weight": 20.0
+        },
+        {
+          "pole": "KestrelDb",
+          "probe": "ffi_svc_lex",
+          "span": "kestrel-db",
+          "weight": 20.0
+        },
+        {
+          "pole": "ArrowRL",
+          "probe": "ffi_arrow_dir",
+          "span": "<-",
+          "weight": 28.0
+        }
+      ],
+      "text": "Link vortex-io <- kestrel-db remained active."
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "VortexIo",
+          "probe": "ffi_svc_lex",
+          "span": "vortex-io",
+          "weight": 20.0
+        },
+        {
+          "pole": "RoleDst",
+          "probe": "ffi_delim_role",
+          "span": "To",
+          "weight": 24.0
+        }
+      ],
+      "text": "To vortex-io, the gateway forwarded frames."
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "KestrelDb",
+          "probe": "ffi_svc_lex",
+          "span": "kestrel-db",
+          "weight": 20.0
+        },
+        {
+          "pole": "RoleSrc",
+          "probe": "ffi_delim_role",
+          "span": " from",
+          "weight": 24.0
+        }
+      ],
+      "text": "Frames arrived from kestrel-db yesterday."
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "VortexIo",
+          "probe": "ffi_svc_lex",
+          "span": "vortex-io",
+          "weight": 20.0
+        },
+        {
+          "pole": "RoleDst",
+          "probe": "ffi_delim_role",
+          "span": "target",
+          "weight": 24.0
+        }
+      ],
+      "text": "open_sink(target=\"vortex-io\")"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "KestrelDb",
+          "probe": "ffi_svc_lex",
+          "span": "kestrel-db",
+          "weight": 20.0
+        },
+        {
+          "pole": "RoleSrc",
+          "probe": "ffi_delim_role",
+          "span": "source",
+          "weight": 24.0
+        }
+      ],
+      "text": "open_sink(flags=0, source=\"kestrel-db\")"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "VortexIo",
+          "probe": "ffi_svc_lex",
+          "span": "vortex-io",
+          "weight": 20.0
+        },
+        {
+          "pole": "RoleDst",
+          "probe": "ffi_delim_role",
+          "span": "dst",
+          "weight": 24.0
+        }
+      ],
+      "text": "{\"dst\": \"vortex-io\", \"ok\": true}"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "KestrelDb",
+          "probe": "ffi_svc_lex",
+          "span": "kestrel-db",
+          "weight": 20.0
+        },
+        {
+          "pole": "RoleSrc",
+          "probe": "ffi_delim_role",
+          "span": "src",
+          "weight": 24.0
+        }
+      ],
+      "text": "{\"ok\": true, \"src\": \"kestrel-db\"}"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "VortexIo",
+          "probe": "ffi_svc_lex",
+          "span": "vortex-io",
+          "weight": 20.0
+        },
+        {
+          "pole": "LyraNet",
+          "probe": "ffi_svc_lex",
+          "span": "lyra-net",
+          "weight": 20.0
+        },
+        {
+          "pole": "RoleSrc",
+          "probe": "ffi_delim_role",
+          "span": "source",
+          "weight": 24.0
+        },
+        {
+          "pole": "RoleDst",
+          "probe": "ffi_delim_role",
+          "span": "target",
+          "weight": 24.0
+        }
+      ],
+      "tail_labels": [
+        {
+          "poles": [
+            "DomPort"
+          ],
+          "probe": "ffi_domain_kind",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "CurThous",
+            "CurHund",
+            "CurTens",
+            "CurOnes"
+          ],
+          "probe": "ffi_cursor",
+          "tail_len": 4,
+          "weight": 18.0
+        }
+      ],
+      "text": "connect_pipe(source=\"vortex-io\", target=\"lyra-net\") -> port 792"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "VortexIo",
+          "probe": "ffi_svc_lex",
+          "span": "vortex-io",
+          "weight": 20.0
+        },
+        {
+          "pole": "LyraNet",
+          "probe": "ffi_svc_lex",
+          "span": "lyra-net",
+          "weight": 20.0
+        },
+        {
+          "pole": "RoleSrc",
+          "probe": "ffi_delim_role",
+          "span": "src",
+          "weight": 24.0
+        },
+        {
+          "pole": "RoleDst",
+          "probe": "ffi_delim_role",
+          "span": "dst",
+          "weight": 24.0
+        }
+      ],
+      "tail_labels": [
+        {
+          "poles": [
+            "DomPort"
+          ],
+          "probe": "ffi_domain_kind",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "CurThous",
+            "CurHund",
+            "CurTens",
+            "CurOnes"
+          ],
+          "probe": "ffi_cursor",
+          "tail_len": 4,
+          "weight": 18.0
+        }
+      ],
+      "text": "{\"src\": \"vortex-io\", \"dst\": \"lyra-net\", \"port\": 526"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "VortexIo",
+          "probe": "ffi_svc_lex",
+          "span": "vortex-io",
+          "weight": 20.0
+        },
+        {
+          "pole": "LyraNet",
+          "probe": "ffi_svc_lex",
+          "span": "lyra-net",
+          "weight": 20.0
+        },
+        {
+          "pole": "RoleSrc",
+          "probe": "ffi_delim_role",
+          "span": "From",
+          "weight": 24.0
+        },
+        {
+          "pole": "RoleDst",
+          "probe": "ffi_delim_role",
+          "span": " to",
+          "weight": 24.0
+        }
+      ],
+      "tail_labels": [
+        {
+          "poles": [
+            "DomPort"
+          ],
+          "probe": "ffi_domain_kind",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "CurThous",
+            "CurHund",
+            "CurTens",
+            "CurOnes"
+          ],
+          "probe": "ffi_cursor",
+          "tail_len": 4,
+          "weight": 18.0
+        }
+      ],
+      "text": "From vortex-io to lyra-net, packets use port 841"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "VortexIo",
+          "probe": "ffi_svc_lex",
+          "span": "vortex-io",
+          "weight": 20.0
+        },
+        {
+          "pole": "LyraNet",
+          "probe": "ffi_svc_lex",
+          "span": "lyra-net",
+          "weight": 20.0
+        },
+        {
+          "pole": "ArrowLR",
+          "probe": "ffi_arrow_dir",
+          "span": "->",
+          "weight": 28.0
+        }
+      ],
+      "tail_labels": [
+        {
+          "poles": [
+            "DomPort"
+          ],
+          "probe": "ffi_domain_kind",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "CurThous",
+            "CurHund",
+            "CurTens",
+            "CurOnes"
+          ],
+          "probe": "ffi_cursor",
+          "tail_len": 4,
+          "weight": 18.0
+        }
+      ],
+      "text": "Bridge vortex-io -> lyra-net negotiated port 418"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "LyraNet",
+          "probe": "ffi_svc_lex",
+          "span": "lyra-net",
+          "weight": 20.0
+        },
+        {
+          "pole": "VortexIo",
+          "probe": "ffi_svc_lex",
+          "span": "vortex-io",
+          "weight": 20.0
+        },
+        {
+          "pole": "ArrowRL",
+          "probe": "ffi_arrow_dir",
+          "span": "<-",
+          "weight": 28.0
+        }
+      ],
+      "text": "Link lyra-net <- vortex-io remained active."
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "LyraNet",
+          "probe": "ffi_svc_lex",
+          "span": "lyra-net",
+          "weight": 20.0
+        },
+        {
+          "pole": "RoleDst",
+          "probe": "ffi_delim_role",
+          "span": "To",
+          "weight": 24.0
+        }
+      ],
+      "text": "To lyra-net, the gateway forwarded frames."
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "VortexIo",
+          "probe": "ffi_svc_lex",
+          "span": "vortex-io",
+          "weight": 20.0
+        },
+        {
+          "pole": "RoleSrc",
+          "probe": "ffi_delim_role",
+          "span": " from",
+          "weight": 24.0
+        }
+      ],
+      "text": "Frames arrived from vortex-io yesterday."
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "LyraNet",
+          "probe": "ffi_svc_lex",
+          "span": "lyra-net",
+          "weight": 20.0
+        },
+        {
+          "pole": "RoleDst",
+          "probe": "ffi_delim_role",
+          "span": "target",
+          "weight": 24.0
+        }
+      ],
+      "text": "open_sink(target=\"lyra-net\")"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "VortexIo",
+          "probe": "ffi_svc_lex",
+          "span": "vortex-io",
+          "weight": 20.0
+        },
+        {
+          "pole": "RoleSrc",
+          "probe": "ffi_delim_role",
+          "span": "source",
+          "weight": 24.0
+        }
+      ],
+      "text": "open_sink(flags=0, source=\"vortex-io\")"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "LyraNet",
+          "probe": "ffi_svc_lex",
+          "span": "lyra-net",
+          "weight": 20.0
+        },
+        {
+          "pole": "RoleDst",
+          "probe": "ffi_delim_role",
+          "span": "dst",
+          "weight": 24.0
+        }
+      ],
+      "text": "{\"dst\": \"lyra-net\", \"ok\": true}"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "VortexIo",
+          "probe": "ffi_svc_lex",
+          "span": "vortex-io",
+          "weight": 20.0
+        },
+        {
+          "pole": "RoleSrc",
+          "probe": "ffi_delim_role",
+          "span": "src",
+          "weight": 24.0
+        }
+      ],
+      "text": "{\"ok\": true, \"src\": \"vortex-io\"}"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "LyraNet",
+          "probe": "ffi_svc_lex",
+          "span": "lyra-net",
+          "weight": 20.0
+        },
+        {
+          "pole": "SolisRpc",
+          "probe": "ffi_svc_lex",
+          "span": "solis-rpc",
+          "weight": 20.0
+        },
+        {
+          "pole": "RoleSrc",
+          "probe": "ffi_delim_role",
+          "span": "source",
+          "weight": 24.0
+        },
+        {
+          "pole": "RoleDst",
+          "probe": "ffi_delim_role",
+          "span": "target",
+          "weight": 24.0
+        }
+      ],
+      "tail_labels": [
+        {
+          "poles": [
+            "DomPort"
+          ],
+          "probe": "ffi_domain_kind",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "CurThous",
+            "CurHund",
+            "CurTens",
+            "CurOnes"
+          ],
+          "probe": "ffi_cursor",
+          "tail_len": 4,
+          "weight": 18.0
+        }
+      ],
+      "text": "connect_pipe(source=\"lyra-net\", target=\"solis-rpc\") -> port 526"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "LyraNet",
+          "probe": "ffi_svc_lex",
+          "span": "lyra-net",
+          "weight": 20.0
+        },
+        {
+          "pole": "SolisRpc",
+          "probe": "ffi_svc_lex",
+          "span": "solis-rpc",
+          "weight": 20.0
+        },
+        {
+          "pole": "RoleSrc",
+          "probe": "ffi_delim_role",
+          "span": "src",
+          "weight": 24.0
+        },
+        {
+          "pole": "RoleDst",
+          "probe": "ffi_delim_role",
+          "span": "dst",
+          "weight": 24.0
+        }
+      ],
+      "tail_labels": [
+        {
+          "poles": [
+            "DomPort"
+          ],
+          "probe": "ffi_domain_kind",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "CurThous",
+            "CurHund",
+            "CurTens",
+            "CurOnes"
+          ],
+          "probe": "ffi_cursor",
+          "tail_len": 4,
+          "weight": 18.0
+        }
+      ],
+      "text": "{\"src\": \"lyra-net\", \"dst\": \"solis-rpc\", \"port\": 841"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "LyraNet",
+          "probe": "ffi_svc_lex",
+          "span": "lyra-net",
+          "weight": 20.0
+        },
+        {
+          "pole": "SolisRpc",
+          "probe": "ffi_svc_lex",
+          "span": "solis-rpc",
+          "weight": 20.0
+        },
+        {
+          "pole": "RoleSrc",
+          "probe": "ffi_delim_role",
+          "span": "From",
+          "weight": 24.0
+        },
+        {
+          "pole": "RoleDst",
+          "probe": "ffi_delim_role",
+          "span": " to",
+          "weight": 24.0
+        }
+      ],
+      "tail_labels": [
+        {
+          "poles": [
+            "DomPort"
+          ],
+          "probe": "ffi_domain_kind",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "CurThous",
+            "CurHund",
+            "CurTens",
+            "CurOnes"
+          ],
+          "probe": "ffi_cursor",
+          "tail_len": 4,
+          "weight": 18.0
+        }
+      ],
+      "text": "From lyra-net to solis-rpc, packets use port 418"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "LyraNet",
+          "probe": "ffi_svc_lex",
+          "span": "lyra-net",
+          "weight": 20.0
+        },
+        {
+          "pole": "SolisRpc",
+          "probe": "ffi_svc_lex",
+          "span": "solis-rpc",
+          "weight": 20.0
+        },
+        {
+          "pole": "ArrowLR",
+          "probe": "ffi_arrow_dir",
+          "span": "->",
+          "weight": 28.0
+        }
+      ],
+      "tail_labels": [
+        {
+          "poles": [
+            "DomPort"
+          ],
+          "probe": "ffi_domain_kind",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "CurThous",
+            "CurHund",
+            "CurTens",
+            "CurOnes"
+          ],
+          "probe": "ffi_cursor",
+          "tail_len": 4,
+          "weight": 18.0
+        }
+      ],
+      "text": "Bridge lyra-net -> solis-rpc negotiated port 792"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "SolisRpc",
+          "probe": "ffi_svc_lex",
+          "span": "solis-rpc",
+          "weight": 20.0
+        },
+        {
+          "pole": "LyraNet",
+          "probe": "ffi_svc_lex",
+          "span": "lyra-net",
+          "weight": 20.0
+        },
+        {
+          "pole": "ArrowRL",
+          "probe": "ffi_arrow_dir",
+          "span": "<-",
+          "weight": 28.0
+        }
+      ],
+      "text": "Link solis-rpc <- lyra-net remained active."
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "SolisRpc",
+          "probe": "ffi_svc_lex",
+          "span": "solis-rpc",
+          "weight": 20.0
+        },
+        {
+          "pole": "RoleDst",
+          "probe": "ffi_delim_role",
+          "span": "To",
+          "weight": 24.0
+        }
+      ],
+      "text": "To solis-rpc, the gateway forwarded frames."
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "LyraNet",
+          "probe": "ffi_svc_lex",
+          "span": "lyra-net",
+          "weight": 20.0
+        },
+        {
+          "pole": "RoleSrc",
+          "probe": "ffi_delim_role",
+          "span": " from",
+          "weight": 24.0
+        }
+      ],
+      "text": "Frames arrived from lyra-net yesterday."
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "SolisRpc",
+          "probe": "ffi_svc_lex",
+          "span": "solis-rpc",
+          "weight": 20.0
+        },
+        {
+          "pole": "RoleDst",
+          "probe": "ffi_delim_role",
+          "span": "target",
+          "weight": 24.0
+        }
+      ],
+      "text": "open_sink(target=\"solis-rpc\")"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "LyraNet",
+          "probe": "ffi_svc_lex",
+          "span": "lyra-net",
+          "weight": 20.0
+        },
+        {
+          "pole": "RoleSrc",
+          "probe": "ffi_delim_role",
+          "span": "source",
+          "weight": 24.0
+        }
+      ],
+      "text": "open_sink(flags=0, source=\"lyra-net\")"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "SolisRpc",
+          "probe": "ffi_svc_lex",
+          "span": "solis-rpc",
+          "weight": 20.0
+        },
+        {
+          "pole": "RoleDst",
+          "probe": "ffi_delim_role",
+          "span": "dst",
+          "weight": 24.0
+        }
+      ],
+      "text": "{\"dst\": \"solis-rpc\", \"ok\": true}"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "LyraNet",
+          "probe": "ffi_svc_lex",
+          "span": "lyra-net",
+          "weight": 20.0
+        },
+        {
+          "pole": "RoleSrc",
+          "probe": "ffi_delim_role",
+          "span": "src",
+          "weight": 24.0
+        }
+      ],
+      "text": "{\"ok\": true, \"src\": \"lyra-net\"}"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "SolisRpc",
+          "probe": "ffi_svc_lex",
+          "span": "solis-rpc",
+          "weight": 20.0
+        },
+        {
+          "pole": "KestrelDb",
+          "probe": "ffi_svc_lex",
+          "span": "kestrel-db",
+          "weight": 20.0
+        },
+        {
+          "pole": "RoleSrc",
+          "probe": "ffi_delim_role",
+          "span": "source",
+          "weight": 24.0
+        },
+        {
+          "pole": "RoleDst",
+          "probe": "ffi_delim_role",
+          "span": "target",
+          "weight": 24.0
+        }
+      ],
+      "tail_labels": [
+        {
+          "poles": [
+            "DomPort"
+          ],
+          "probe": "ffi_domain_kind",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "CurThous",
+            "CurHund",
+            "CurTens",
+            "CurOnes"
+          ],
+          "probe": "ffi_cursor",
+          "tail_len": 4,
+          "weight": 18.0
+        }
+      ],
+      "text": "connect_pipe(source=\"solis-rpc\", target=\"kestrel-db\") -> port 841"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "SolisRpc",
+          "probe": "ffi_svc_lex",
+          "span": "solis-rpc",
+          "weight": 20.0
+        },
+        {
+          "pole": "KestrelDb",
+          "probe": "ffi_svc_lex",
+          "span": "kestrel-db",
+          "weight": 20.0
+        },
+        {
+          "pole": "RoleSrc",
+          "probe": "ffi_delim_role",
+          "span": "src",
+          "weight": 24.0
+        },
+        {
+          "pole": "RoleDst",
+          "probe": "ffi_delim_role",
+          "span": "dst",
+          "weight": 24.0
+        }
+      ],
+      "tail_labels": [
+        {
+          "poles": [
+            "DomPort"
+          ],
+          "probe": "ffi_domain_kind",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "CurThous",
+            "CurHund",
+            "CurTens",
+            "CurOnes"
+          ],
+          "probe": "ffi_cursor",
+          "tail_len": 4,
+          "weight": 18.0
+        }
+      ],
+      "text": "{\"src\": \"solis-rpc\", \"dst\": \"kestrel-db\", \"port\": 418"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "SolisRpc",
+          "probe": "ffi_svc_lex",
+          "span": "solis-rpc",
+          "weight": 20.0
+        },
+        {
+          "pole": "KestrelDb",
+          "probe": "ffi_svc_lex",
+          "span": "kestrel-db",
+          "weight": 20.0
+        },
+        {
+          "pole": "RoleSrc",
+          "probe": "ffi_delim_role",
+          "span": "From",
+          "weight": 24.0
+        },
+        {
+          "pole": "RoleDst",
+          "probe": "ffi_delim_role",
+          "span": " to",
+          "weight": 24.0
+        }
+      ],
+      "tail_labels": [
+        {
+          "poles": [
+            "DomPort"
+          ],
+          "probe": "ffi_domain_kind",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "CurThous",
+            "CurHund",
+            "CurTens",
+            "CurOnes"
+          ],
+          "probe": "ffi_cursor",
+          "tail_len": 4,
+          "weight": 18.0
+        }
+      ],
+      "text": "From solis-rpc to kestrel-db, packets use port 792"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "SolisRpc",
+          "probe": "ffi_svc_lex",
+          "span": "solis-rpc",
+          "weight": 20.0
+        },
+        {
+          "pole": "KestrelDb",
+          "probe": "ffi_svc_lex",
+          "span": "kestrel-db",
+          "weight": 20.0
+        },
+        {
+          "pole": "ArrowLR",
+          "probe": "ffi_arrow_dir",
+          "span": "->",
+          "weight": 28.0
+        }
+      ],
+      "tail_labels": [
+        {
+          "poles": [
+            "DomPort"
+          ],
+          "probe": "ffi_domain_kind",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "CurThous",
+            "CurHund",
+            "CurTens",
+            "CurOnes"
+          ],
+          "probe": "ffi_cursor",
+          "tail_len": 4,
+          "weight": 18.0
+        }
+      ],
+      "text": "Bridge solis-rpc -> kestrel-db negotiated port 526"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "KestrelDb",
+          "probe": "ffi_svc_lex",
+          "span": "kestrel-db",
+          "weight": 20.0
+        },
+        {
+          "pole": "SolisRpc",
+          "probe": "ffi_svc_lex",
+          "span": "solis-rpc",
+          "weight": 20.0
+        },
+        {
+          "pole": "ArrowRL",
+          "probe": "ffi_arrow_dir",
+          "span": "<-",
+          "weight": 28.0
+        }
+      ],
+      "text": "Link kestrel-db <- solis-rpc remained active."
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "KestrelDb",
+          "probe": "ffi_svc_lex",
+          "span": "kestrel-db",
+          "weight": 20.0
+        },
+        {
+          "pole": "RoleDst",
+          "probe": "ffi_delim_role",
+          "span": "To",
+          "weight": 24.0
+        }
+      ],
+      "text": "To kestrel-db, the gateway forwarded frames."
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "SolisRpc",
+          "probe": "ffi_svc_lex",
+          "span": "solis-rpc",
+          "weight": 20.0
+        },
+        {
+          "pole": "RoleSrc",
+          "probe": "ffi_delim_role",
+          "span": " from",
+          "weight": 24.0
+        }
+      ],
+      "text": "Frames arrived from solis-rpc yesterday."
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "KestrelDb",
+          "probe": "ffi_svc_lex",
+          "span": "kestrel-db",
+          "weight": 20.0
+        },
+        {
+          "pole": "RoleDst",
+          "probe": "ffi_delim_role",
+          "span": "target",
+          "weight": 24.0
+        }
+      ],
+      "text": "open_sink(target=\"kestrel-db\")"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "SolisRpc",
+          "probe": "ffi_svc_lex",
+          "span": "solis-rpc",
+          "weight": 20.0
+        },
+        {
+          "pole": "RoleSrc",
+          "probe": "ffi_delim_role",
+          "span": "source",
+          "weight": 24.0
+        }
+      ],
+      "text": "open_sink(flags=0, source=\"solis-rpc\")"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "KestrelDb",
+          "probe": "ffi_svc_lex",
+          "span": "kestrel-db",
+          "weight": 20.0
+        },
+        {
+          "pole": "RoleDst",
+          "probe": "ffi_delim_role",
+          "span": "dst",
+          "weight": 24.0
+        }
+      ],
+      "text": "{\"dst\": \"kestrel-db\", \"ok\": true}"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "SolisRpc",
+          "probe": "ffi_svc_lex",
+          "span": "solis-rpc",
+          "weight": 20.0
+        },
+        {
+          "pole": "RoleSrc",
+          "probe": "ffi_delim_role",
+          "span": "src",
+          "weight": 24.0
+        }
+      ],
+      "text": "{\"ok\": true, \"src\": \"solis-rpc\"}"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "Alan Turing",
+          "weight": 22.0
+        }
+      ],
+      "tail_labels": [
+        {
+          "poles": [
+            "DomBio"
+          ],
+          "probe": "ffi_domain_kind",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "Born"
+          ],
+          "probe": "ffi_event",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "CurThous",
+            "CurHund",
+            "CurTens",
+            "CurOnes"
+          ],
+          "probe": "ffi_cursor",
+          "tail_len": 4,
+          "weight": 18.0
+        }
+      ],
+      "text": "Alan Turing was born in the year 191"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "Albert Einstein",
+          "weight": 22.0
+        }
+      ],
+      "tail_labels": [
+        {
+          "poles": [
+            "DomBio"
+          ],
+          "probe": "ffi_domain_kind",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "Born"
+          ],
+          "probe": "ffi_event",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "CurThous",
+            "CurHund",
+            "CurTens",
+            "CurOnes"
+          ],
+          "probe": "ffi_cursor",
+          "tail_len": 4,
+          "weight": 18.0
+        }
+      ],
+      "text": "Albert Einstein was born in the year 187"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "Marie Curie",
+          "weight": 22.0
+        }
+      ],
+      "tail_labels": [
+        {
+          "poles": [
+            "DomBio"
+          ],
+          "probe": "ffi_domain_kind",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "Born"
+          ],
+          "probe": "ffi_event",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "CurThous",
+            "CurHund",
+            "CurTens",
+            "CurOnes"
+          ],
+          "probe": "ffi_cursor",
+          "tail_len": 4,
+          "weight": 18.0
+        }
+      ],
+      "text": "Marie Curie was born in the year 186"
+    },
+    {
+      "span_labels": [
+        {
+          "pole": "RoleMainSubj",
+          "probe": "ffi_subj_role",
+          "span": "Ada Lovelace",
+          "weight": 22.0
+        }
+      ],
+      "tail_labels": [
+        {
+          "poles": [
+            "DomBio"
+          ],
+          "probe": "ffi_domain_kind",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "Born"
+          ],
+          "probe": "ffi_event",
+          "tail_len": 4,
+          "weight": 18.0
+        },
+        {
+          "poles": [
+            "CurThous",
+            "CurHund",
+            "CurTens",
+            "CurOnes"
+          ],
+          "probe": "ffi_cursor",
+          "tail_len": 4,
+          "weight": 18.0
+        }
+      ],
+      "text": "Ada Lovelace was born in the year 181"
+    },
+    {
+      "is_background": true,
+      "neg_weight": 20.0,
+      "text": "In functional programming, parametric polymorphism guarantees representation independence across modules."
+    },
+    {
+      "is_background": true,
+      "neg_weight": 20.0,
+      "text": "Atmospheric Rossby waves steer mid-latitude cyclones across continental storm tracks."
+    },
+    {
+      "is_background": true,
+      "neg_weight": 20.0,
+      "text": "함수형 프로그래밍에서 타입 추론은 런타임 오버헤드 없이 메모리 레이아웃의 안전성을 보장합니다."
+    },
+    {
+      "is_background": true,
+      "neg_weight": 20.0,
+      "text": "잔차 스트림의 부분공간 직교성은 서로 다른 의미 차트 간의 간섭을 최소화하는 핵심 원리입니다."
+    },
+    {
+      "is_background": true,
+      "neg_weight": 20.0,
+      "text": "def binary_search(arr: list[int], target: int) -> int:\n    lo, hi = 0, len(arr) - 1\n    return lo"
+    },
+    {
+      "is_background": true,
+      "neg_weight": 20.0,
+      "text": "class RingBuffer:\n    def __init__(self, cap: int):\n        self.buf = [0] * cap"
+    },
+    {
+      "is_background": true,
+      "neg_weight": 20.0,
+      "text": "{\"cluster\": \"ap-northeast-2\", \"replicas\": 3, \"tls_enabled\": true, \"timeout_ms\": 250}"
+    },
+    {
+      "is_background": true,
+      "neg_weight": 20.0,
+      "text": "{\"schema_version\": 2, \"metrics\": {\"p50_ms\": 1.4, \"p99_ms\": 8.7}, \"healthy\": true}"
+    },
+    {
+      "is_background": true,
+      "neg_weight": 20.0,
+      "text": "Let $\\mathcal{H} = L^2(\\mathbb{R}^n)$ and define the Fourier transform $\\hat{f}(\\xi) = \\int e^{-2\\pi i x \\cdot \\xi} f(x)\\,dx$."
+    },
+    {
+      "is_background": true,
+      "neg_weight": 20.0,
+      "text": "By Cauchy-Schwarz, $|\\langle u, v \\rangle| \\le \\|u\\|_2 \\|v\\|_2$ with equality iff $u$ and $v$ are collinear."
+    }
+  ]
+}

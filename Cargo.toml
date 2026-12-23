@@ -1,0 +1,46 @@
+[package]
+name = "minsky"
+version = "0.4.0"
+edition = "2021"
+rust-version = "1.80"
+license = "MIT OR Apache-2.0"
+readme = "README.md"
+repository = "https://github.com/mconcat/minsky"
+description = "Minsky (.msk) — Pure-Rust Geometric Lisp Compiler, Dependent Subspace Typechecker, and Transformer Weight-Space Engine"
+keywords = ["transformers", "compiler", "interpretability", "mechanistic", "safetensors"]
+categories = ["compilers", "science"]
+
+[lib]
+name = "minsky"
+path = "src/lib.rs"
+
+[[bin]]
+name = "minskyc"
+path = "src/main.rs"
+
+[features]
+default = []
+cuda = []
+
+[dependencies]
+anyhow = "1.0"
+bytemuck = "1.24"
+clap = { version = "4.5", features = ["derive"] }
+fancy-regex = "0.16"
+half = { version = "2.7", features = ["bytemuck"] }
+libc = "0.2"
+rayon = "1.11"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+sha2 = "0.10"
+unicode-normalization = "0.1"
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
+
+[lints.clippy]
+needless_range_loop = "allow"
+too_many_arguments = "allow"
+type_complexity = "allow"

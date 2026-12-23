@@ -1,0 +1,19 @@
+{
+  "name": "BioYearPureAttn_14Case_Canonical",
+  "cases": [
+    { "tokens": ["Alan", "Turing", "died", "in", "the", "year", "19", "5"], "expected": "4" },
+    { "tokens": ["Alan", "Turing", "was", "born", "in", "the", "year", "19", "1"], "expected": "2" },
+    { "tokens": ["Marie", "Cur", "ie", "was", "born", "in", "the", "year", "18", "6"], "expected": "7" },
+    { "tokens": ["Marie", "Cur", "ie", "died", "in", "the", "year", "19", "3"], "expected": "4" },
+    { "tokens": ["Unlike", "Alan", "Turing", ",", "Marie", "Cur", "ie", "died", "in", "the", "year", "19", "3"], "expected": "4" },
+    { "tokens": ["Unlike", "Marie", "Cur", "ie", ",", "Alan", "Turing", "was", "born", "in", "the", "year", "19", "1"], "expected": "2" },
+    { "tokens": ["John", "F", "Kennedy", "died", "in", "the", "year", "19", "6"], "expected": "3" },
+    { "tokens": ["Robert", "F", "Kennedy", "died", "in", "the", "year", "19", "6"], "expected": "8" },
+    { "tokens": ["Unlike", "John", "F", "Kennedy", ",", "Robert", "F", "Kennedy", "was", "born", "in", "the", "year", "19", "2"], "expected": "5" },
+    { "tokens": ["Albert", "Einstein", ",", "unlike", "Carl", "Sagan", ",", "was", "born", "in", "the", "year", "18", "7"], "expected": "9" },
+    { "tokens": ["Richard", "Feynman", "died", "in", "the", "year", "19", "8"], "expected": "8" },
+    { "tokens": ["Margaret", "Thatcher", "died", "in", "the", "year", "20", "1"], "expected": "3" },
+    { "tokens": ["Carl", "Sagan", "died", "in", "the", "year", "19", "9"], "expected": "6" },
+    { "tokens": ["Active", "in", "London", ",", "Margaret", "Thatcher", "was", "born", "in", "the", "year", "19", "2"], "expected": "5" }
+  ]
+}

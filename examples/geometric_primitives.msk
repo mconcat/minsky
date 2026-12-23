@@ -1,0 +1,105 @@
+;; ============================================================================
+;; Minsky v0.4 — Geometric Primitives & `:in-span` Physical Pinning Verification
+;;
+;; Exercises in ONE compiled `Qwen3ForCausalLM` (.safetensors) model:
+;;   1. `:in-span` External `.safetensors` Physical Subspace Pinning (`defatlas`)
+;;   2. `defsymbol` (\forall a) Dynamic Variable Environment Lookup via `(sym= qVar kVar)`
+;;   3. `defcycle` (`SO(2)^2` Z_7 Weekday Group) Exact Rotation `(rotate day +3)` / `(-2)`
+;;   4. `defscalar` Affine `(slide ...)` + Compile-Time Verified SwiGLU `(spline ...)`
+;; ============================================================================
+
+(defmodule GeometricPrimitivesLab
+  (:target qwen3-dense
+    :vocab-size 48
+    :d-model 128
+    :num-layers 3
+    :num-heads 4
+    :num-kv-heads 2
+    :head-dim 64
+    :intermediate-size 512))
+
+(defatlas ExtAtlas "data/pinned_weekday_atlas.safetensors")
+
+;; 1. Geometric Charts: Simplex, Cycle SO(2)^2, Continuous 1D Scalar, Polymorphic Symbol (\forall a)
+(defsimplex TokMode   (Filler BindVal QueryPlus3 QueryMinus2 QueryScalar))
+(defcycle   Weekday7  (:periods (7 7)) (Mon Tue Wed Thu Fri Sat Sun))
+(defscalar  MeterVal  (:lo -4.0 :hi 8.0))
+(defsymbol  VarSym    (:dim 10))
+
+;; 2. Residual Schema (`fetchedDay` is physically pinned to `ExtAtlas` "L0.weekday_span" [128, 5]!)
+(defschema
+  (req mode        TokMode  :gain 1.2)
+  (opt bindSym     VarSym   :gain 1.2)
+  (opt querySym    VarSym   :gain 1.2)
+  (opt dayInit     Weekday7 :gain 1.2)
+  (opt fetchedDay  Weekday7 :gain 1.4 :in-span (:atlas ExtAtlas "L0.weekday_span"))
+  (opt outDay      Weekday7 :gain 2.0)
+  (opt meterIn     MeterVal :gain 1.2)
+  (opt meterSlid   MeterVal :gain 1.2)
+  (opt outMeter    MeterVal :gain 2.0))
+
+;; 3. Declarative Vocabulary (`@sym` runtime JL symbols + scalar coordinates + cycle poles)
+(defvocab
+  (:bos "<bos>" :default ((mode Filler)))
+  (("," ";" "=" "->") ((mode Filler)))
+  ;; Variable binding tokens (`x=Mon`, `y=Sat`, etc.) — `VarSym` is NEVER stored in any MLP table!
+  ("x=Mon" ((mode BindVal) (bindSym (@sym "var_x")) (dayInit Mon)))
+  ("x=Wed" ((mode BindVal) (bindSym (@sym "var_x")) (dayInit Wed)))
+  ("x=Fri" ((mode BindVal) (bindSym (@sym "var_x")) (dayInit Fri)))
+  ("y=Tue" ((mode BindVal) (bindSym (@sym "var_y")) (dayInit Tue)))
+  ("y=Sat" ((mode BindVal) (bindSym (@sym "var_y")) (dayInit Sat)))
+  ("z=Sun" ((mode BindVal) (bindSym (@sym "var_z")) (dayInit Sun)))
+  ;; Dynamic variable query cursors (`?x+3` asks `(lookup_env x) rotated by +3`, `?y-2` rotated by `-2`)
+  ("?x+3" ((mode QueryPlus3)  (querySym (@sym "var_x"))))
+  ("?y+3" ((mode QueryPlus3)  (querySym (@sym "var_y"))))
+  ("?z+3" ((mode QueryPlus3)  (querySym (@sym "var_z"))))
+  ("?x-2" ((mode QueryMinus2) (querySym (@sym "var_x"))))
+  ("?y-2" ((mode QueryMinus2) (querySym (@sym "var_y"))))
+  ("?z-2" ((mode QueryMinus2) (querySym (@sym "var_z"))))
+  ;; Scalar input query cursors (`s(-2)` .. `s(3)`): tests `slide (2*x + 1)` followed by clamped `spline`!
+  ("s(-2)" ((mode QueryScalar) (meterIn -2.0)))
+  ("s(0)"  ((mode QueryScalar) (meterIn  0.0)))
+  ("s(1)"  ((mode QueryScalar) (meterIn  1.0)))
+  ("s(3)"  ((mode QueryScalar) (meterIn  3.0)))
+  ;; Output vocabulary tokens for Weekday7 and MeterVal buckets
+  ("Mon" ((mode Filler))) ("Tue" ((mode Filler))) ("Wed" ((mode Filler)))
+  ("Thu" ((mode Filler))) ("Fri" ((mode Filler))) ("Sat" ((mode Filler))) ("Sun" ((mode Filler)))
+  ("M_0" ((mode Filler))) ("M_1" ((mode Filler))) ("M_3" ((mode Filler))) ("M_4" ((mode Filler))))
+
+(defunembed
+  (:slot outDay :scale 26.0
+   ((Mon "Mon") (Tue "Tue") (Wed "Wed") (Thu "Thu") (Fri "Fri") (Sat "Sat") (Sun "Sun")))
+  (:slot outMeter :scale 22.0
+   ((0.0 "M_0") (1.0 "M_1") (3.0 "M_3") (4.0 "M_4"))))
+
+;; Layer 0: Dynamic `\forall a` Symbol Unification (`sym=`) into `:in-span` Pinned `fetchedDay`,
+;;          plus 1D Scalar Affine `slide` (`y = 2.0 * x + 1.0`)!
+(layer 0
+  (:attn
+    (init-when (just? querySym) fetchedDay
+      (attend :match (and (pole= mode BindVal) (sym= querySym bindSym))
+              :where global
+              :extract (slot dayInit)
+              :sharp 16.0)))
+  (:mlp
+    (init-when (pole= mode QueryScalar) meterSlid
+      (slide meterIn :scale 2.0 :shift 1.0))))
+
+;; Layer 1: `SO(2)^2` Harmonic Group Rotations (`+3` and `-2` on pinned `fetchedDay`)
+;;          + Compile-Time Contract-Checked Piecewise-Linear SwiGLU `spline` (`clamp(u, 0.0, 4.0)`)!
+(layer 1
+  (:attn)
+  (:mlp
+    (match
+      ((and (pole= mode QueryPlus3) (just? fetchedDay))
+       (init outDay (rotate fetchedDay 3)))
+      ((and (pole= mode QueryMinus2) (just? fetchedDay))
+       (init outDay (rotate fetchedDay -2)))
+      ((and (pole= mode QueryScalar) (just? meterSlid))
+       (init outMeter
+         (spline meterSlid ((-4.0 0.0) (0.0 0.0) (4.0 4.0) (8.0 4.0)) :max-error 0.04))))))
+
+;; Layer 2: Identity pass-through verifying multi-layer residual preservation of `Cycle` & `Scalar`
+(layer 2
+  (:attn)
+  (:mlp))

@@ -1,0 +1,10 @@
+# Rust / Cargo build outputs
+/target/
+
+# Compiled model checkpoints & benchmark outputs
+/build/
+*.safetensors
+*.safetensors.tmp
+
+# Keep tracked small test fixture atlases under examples/data/
+!examples/data/*.safetensors

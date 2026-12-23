@@ -1,0 +1,82 @@
+;; ============================================================================
+;; Minsky Standard Library (`std/ffi.msk`)
+;; Algebraic `defmacro` reductions of `deref-role` Relational Topologies into
+;; the 2 hardware-isomorphic Transformer primitives:
+;;   1. `(attend :match <QK> :where <RoPE> :extract <OV>)`
+;;   2. `(match (<SwiGLU-guard> (<init|replace|accum> ...)))`
+;; ============================================================================
+
+;; Topology 1 (`CoreRole`): Clause-bounded core grammatical role (`MainSubject`, etc.)
+(defmacro deref-core-role (role-slot role-pole val-slot out-slot)
+  `(init ,out-slot
+     (attend :match (and (pole= ,role-slot ,role-pole) (just? ,val-slot))
+             :where (nearest :slope 0.35)
+             :extract (slot ,val-slot)
+             :sharp 14.0)))
+
+;; Topology 2 (`AfterDelimiter`): 2-Stage Preposition / Keyword / JSON-Key Argument Binding
+;; Stage A (`L_bind.attn`): Each argument token latches its nearest preceding delimiter role.
+(defmacro bind-after-delimiter (delim-slot arg-slot out-role-slot)
+  `(init-when (just? ,arg-slot) ,out-role-slot
+     (attend :match (just? ,delim-slot)
+             :where (nearest :slope 1.0)
+             :extract (slot ,delim-slot)
+             :sharp 14.0)))
+
+;; Stage B (`L_deref.attn`): Downstream cursor dereferences the argument tagged with `role-pole`.
+(defmacro deref-bound-role (bound-role-slot role-pole arg-slot out-slot)
+  `(init ,out-slot
+     (attend :match (and (pole= ,bound-role-slot ,role-pole) (just? ,arg-slot))
+             :where global
+             :extract (slot ,arg-slot)
+             :sharp 16.0)))
+
+;; Topology 3 (`InfixFrame`): Causal Right-Operand Frame Assembly (`A -> B` and `B <- A`!)
+;; Because causal masking prevents left operand `X` from seeing infix operator `<-` to its right,
+;; right operand `Y` gathers `(op, X)` via local RoPE kernels and emits `(frameSrc, frameDst)`.
+(defmacro bind-infix-frame-attn (op-slot arg-slot local-op-slot prev-arg-slot)
+  `(init-when (just? ,arg-slot) ,local-op-slot
+     (attend :match (just? ,op-slot)
+             :where (window 1 6)
+             :extract (slot ,op-slot)
+             :sharp 14.0))
+  `(init-when (just? ,arg-slot) ,prev-arg-slot
+     (attend :match (just? ,arg-slot)
+             :where (nearest-excl-self :max-d 8)
+             :extract (slot ,arg-slot)
+             :sharp 14.0)))
+
+(defmacro bind-infix-frame-mlp (lr-pole rl-pole local-op-slot prev-arg-slot curr-arg-slot frame-src-slot frame-dst-slot)
+  `(match
+     ((and (pole= ,local-op-slot ,lr-pole) (just? ,prev-arg-slot) (just? ,curr-arg-slot))
+      (init ,frame-src-slot (copy ,prev-arg-slot)))
+     ((and (pole= ,local-op-slot ,rl-pole) (just? ,prev-arg-slot) (just? ,curr-arg-slot))
+      (init ,frame-src-slot (copy ,curr-arg-slot))))
+  `(match
+     ((and (pole= ,local-op-slot ,lr-pole) (just? ,prev-arg-slot) (just? ,curr-arg-slot))
+      (init ,frame-dst-slot (copy ,curr-arg-slot)))
+     ((and (pole= ,local-op-slot ,rl-pole) (just? ,prev-arg-slot) (just? ,curr-arg-slot))
+      (init ,frame-dst-slot (copy ,prev-arg-slot)))))
+
+(defmacro deref-infix-frame (frame-slot out-slot)
+  `(init ,out-slot
+     (attend :match (just? ,frame-slot)
+             :where global
+             :extract (slot ,frame-slot)
+             :sharp 16.0)))
+
+;; Topology 4 (`UnifyTrait`): Symmetric Bilinear QK Trait Unification (`"He"/"She"` Coreference)
+(defmacro deref-unify-trait (q-trait-slot k-trait-slot val-slot out-slot)
+  `(init-when (just? ,q-trait-slot) ,out-slot
+     (attend :match (and (chart= ,q-trait-slot ,k-trait-slot) (just? ,val-slot))
+             :where global
+             :extract (slot ,val-slot)
+             :sharp 14.0)))
+
+;; Topology 5 (`GlobalLex`): Clause-wide causal broadcast of an unconfounded lexical chart token
+(defmacro deref-lex (val-slot out-slot)
+  `(init ,out-slot
+     (attend :match (just? ,val-slot)
+             :where (nearest :slope 0.35)
+             :extract (slot ,val-slot)
+             :sharp 16.0)))
